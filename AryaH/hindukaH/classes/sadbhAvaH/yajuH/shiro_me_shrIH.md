@@ -14,13 +14,26 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ मित्रोऽसि</summary>
 
 मित्रो᳙ऽसि व᳓रुणोऽसि ।  
 स᳓महव्ँ᳓वि᳓श्वैर्देवैः᳓ ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+You are Mitra, you are Varuṇa.  
+I \[am united\] with all the gods.  
+You are the navel of regal power;  
+you are the womb of regal power.  
+Sit down on the comfortable \[seat\];  
+sit down on the easy-to-sit-on \[seat\].  
+May it not harm you;  
+may it not harm me.  
+Varuṇa, whose ordinances are steadfast,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -47,13 +60,20 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ क्षत्रस्य</summary>
 
 क्षत्र᳓स्य ना᳓भिरसि ।  
 क्षत्र᳓स्य यो᳓निरसि ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+has sat down among the dwellings,
+
+well-disposed for universal sovereignty.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -80,13 +100,19 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ स्योनामा सीद</summary>
 
 स्योना᳓मा᳓ सीद ।  
 सुष᳓दामा᳓ सीद ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+At the impulse of the divine Savitṛ,  
+with the arms of the Aśvins,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -105,13 +131,19 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ मा त्वा</summary>
 
 मा᳓ त्वा हिँसीत् ।  
 मा᳓ मा हिँसीत् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the hands of Pūṣan,  
+with the healing power of the Aśvins,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -138,7 +170,7 @@ unicode_script: devanagari
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ निषसाद धृतव्रतो</summary>
 
 नि᳓षसाद धृत᳓व्रतो व᳓रुणः ।  
 पस्त्या᳙स्वा ॥20॥  
@@ -264,24 +296,7 @@ sukrátuḥ ← sukrátu- (nominal stem)
 नीति॑ । स॒सा॒द॒ । धृ॒तव्र॑त॒ इति॑ धृ॒त-व्र॒तः॒ । वरु॑णः । प॒स्त्या॑सु । एति॑ । साम्रा॑ज्या॒येति॒ साम्-रा॒ज्या॒य॒ । सु॒क्रतु॒रिति॑ सु-क्रतुः॑ ।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
-
-नि᳓ । ससाद । धृत᳓-व्रतः । व᳓रुणः । पस्त्या᳙सु । आ । सा᳓म्-राज्याय । सु-क्र᳓तुः ।
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - मैत्रायणीयम्)</summary>
-
-- नि᳓ (*TS*-125, *RV*-482, *TB*-86, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-47, *VS-K*-35, *KS*-78)
-- ससाद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-6, *TB*-2, *SB-M*-6, *SB-K*-6, *VS-M*-2, *KS*-4)
-- धृत᳓-व्रतः (*TS*-2/3, *RV*-9/13, *TB*-2/4, *AV*-2, *SB-M*-4/6, *SB-K*-3/4, *VS-M*-2/3, *VS-K*-2/3, *KS*-6)
-- व᳓रुणः (*TS*-55/118, *RV*-169/308, *TB*-37/85, *TK*-0/1, *AV*-52/113, *SB-M*-97/153, *SB-K*-102/152, *VS-M*-42/84, *VS-K*-39/82, *KS*-41/72)
-- पस्त्या᳙सु (*TS*-2, *RV*-3, *TB*-2, *SB-M*-3, *SB-K*-3, *VS-K*-1, *KS*-2)
-- आ᳓ (*TS*-1105, *RV*-2810, *TB*-641, *TK*-36, *AV*-1040, *SB-M*-2157, *SB-K*-2120, *VS-M*-461, *VS-K*-379, *KS*-316)
-- सा᳓म्-राज्याय (*TS*-1/10, *RV*-3, *TB*-2/3, *AV*-0/1, *SB-M*-6/19, *SB-K*-5/18, *VS-M*-2/3, *VS-K*-4/5, *KS*-4)
-- सु-क्र᳓तुः (*TS*-3/4, *RV*-33/44, *TB*-3/6, *AV*-1/2, *SB-M*-5/7, *SB-K*-4/6, *VS-M*-3/4, *VS-K*-3/4, *KS*-5)
-</details>
-
-<details><summary>पद-पाठः (यान्त्रिकः - काठकम्)</summary>
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/9 व्यत्यस्त-स्वराः)</summary>
 
 - नि᳓ (*MS*-193, *TS*-125, *RV*-482, *TB*-86, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-46, *VS-K*-36)
 - ससाद (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-3, *RV*-6, *TB*-2, *SB-M*-6, *SB-K*-6, *VS-M*-2, *MS*-5)
@@ -731,13 +746,19 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ कोऽसि कतमोऽसि</summary>
 
 को᳙ऽसि कतमो᳙ऽसि ।  
 क᳓स्मै त्वा का᳓य त्वा ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the hands of Pūṣan,  
+with the healing power of Sarasvatī,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -764,12 +785,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ सुश्लोकाँ</summary>
 
 सु᳓श्लोकाँ᳓ (4) सु᳓मङ्गलाँ᳓ (4) स᳓त्यराजा᳓ ३न् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+I perform your royal unction for heroic power, for the eating of food.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -795,12 +821,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ शिरो मे</summary>
 
 शि᳓रो मे श्रीः᳓ ॥22॥  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+At the impulse of the divine Savitṛ,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -818,12 +849,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ यशो मुखम्</summary>
 
 य᳓शो मु᳓खम् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the arms of the Aśvins,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -841,12 +877,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० त्विषि केशाश्च</summary>
 
 त्वि᳓षिᳶ+++(=कान्तिः)+++ के᳓शाश्च श्म᳓श्रूणि ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+with the hands of Pūṣan,  
+with the sensory power of Indra,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -864,12 +906,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ राजा मे</summary>
 
 रा᳓जा मे प्राणो᳙ऽमृ᳓तम् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+I perform your royal unction for glory, for fame, for strength.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -887,12 +934,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ सम्राट् चक्षुः</summary>
 
 सम्रा᳓ट् च᳓क्षुः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Who are you? Which one are you?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -910,12 +962,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ विराट्</summary>
 
 विरा᳓ट् छ्रो᳓त्रम् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+For whom are you? For what are you?
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -933,12 +990,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ जिह्वा मे</summary>
 
 जिह्वा᳓ मे भद्र᳓म् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Having good renown, highly auspicious, true kings!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -956,12 +1018,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ वाङ् महः</summary>
 
 वा᳓ङ् म᳓हः+++(=पूजा)+++ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+My head is majesty;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -979,12 +1046,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ मनो मन्युः</summary>
 
 म᳓नो मन्युः᳓ ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+fame is my face;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1002,12 +1074,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ स्वराड् भामः</summary>
 
 स्वरा᳓ड् भा᳓मः+++(=क्रोधः)+++ ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+brilliance are my head-hair and whiskers;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1025,12 +1102,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ मोदा प्रमोदा</summary>
 
 मो᳓दाᳶ प्रमोदा᳓ अङ्गु᳓लीर᳓ङ्गानि +++(क्रमशः)+++ ॥23॥  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+the King is my immortal exhalation;  
+the universal sovereign is my sight;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1049,12 +1132,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ चित्तम् मे</summary>
 
 चित्त᳓म् मे स᳓हः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+the all-ruler is my hearing;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1073,12 +1161,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० बाहू मे</summary>
 
 बाहू᳓ मे ब᳓लम् इन्द्रिय᳓म् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+my tongue is auspiciousness;  
+speech is greatness;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1096,12 +1190,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ हस्तौ मे</summary>
 
 ह᳓स्तौ मे क᳓र्म वीर्य᳙म् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+mind is wrath;  
+self-ruler is wrathful glow;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1119,12 +1219,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ आत्मा क्षत्रम्</summary>
 
 आत्मा᳓ क्षत्र᳓म् उ᳓रो म᳓म ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+pleasures and delight are my fingers and limbs.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1142,12 +1247,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २३ पृष्टीर्मे</summary>
 
 पृष्टी᳓र्मे +++(=पञ्चरम्/ ribs)+++ राष्ट्र᳓म्।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+My thought is overpowering force;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1165,7 +1275,7 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २४ उदरम् अँसौ</summary>
 
 उद᳓रम् अँ᳓सौ ।
 ग्रीवा᳓श्च श्रो᳓ण्यौ ।
@@ -1174,6 +1284,13 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+my arms are power and sensory faculty;  
+my hands are ritual action and heroic power;  
+my self is regal power, my chest \[its domain\].
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1197,12 +1314,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २५ नाभिर्मे</summary>
 
 ना᳓भिर्मे चित्तव्ँ᳓, विज्ञा᳓नम् पायु᳓र्, मे᳓ऽपचितिर् भस᳓त्+++(=जघनम्)+++ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+My back-ribs are the realm, my belly, my shoulders, neck, and hips;  
+my thighs, forearms, knees;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1221,12 +1344,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २६ आनन्दनन्दाव्</summary>
 
 आनन्द-नन्दा᳓व् आण्डौ᳓ मे, भगस् सौ᳓भाग्यं प᳓सः+++(=प्रजननम्)+++ ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+the clans are my limbs on every side;  
+my navel is thought and discernment;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1253,13 +1382,21 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २७ जङ्घाभ्याम्पद्भ्यान्धर्मोऽस्मि</summary>
 
 ज᳓ङ्घाभ्याम्पद्भ्या᳓न्ध᳓र्मोऽस्मि ।  
 विशि᳓ रा᳓जा प्र᳓तिष्ठितः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+my anus is reverence, my buttocks \[respect\].
+
+Pleasure and joy are my two testicles;  
+portion and good fortune are my penis;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1303,6 +1440,12 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 [^egg_643]: 254:5 The function of 'prati' here seems to be to strengthen the preposition in the verb 'prati-tishṭḥāmi.'
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+by my shanks and feet I am sacred order,  
+the king firmly established among the clan.
+</details>
+
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
 
 प्रति॑ क्ष॒त्रे प्रति॑तिष्ठामि रा॒ष्ट्रे ।
@@ -1339,7 +1482,8 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 - क्षत्रे᳓ (*TS*-2/74, *RV*-0/43, *TB*-3/47, *TK*-0/1, *AV*-1/33, *SB-K*-9/306, *VS-M*-1/45, *VS-K*-0/40, *KS*-0/41, *MS*-4/122)
 - प्र᳓ति (*TS*-334, *RV*-247, *AV*-196, *VS-M*-1, *TB*-230, *TK*-11, *KS*-58, *MS*-265)
 - तिष्ठामि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TB*-8, *AV*-1, *MS*-5)
-- राष्ट्रइ᳓ति (*TS*, *RV*, *TB*, *AV*, *VS-M*)
+- राष्ट्रे᳓ (*TS*-4/54, *TB*-3/66, *AV*-2/53)
+- इ᳓ति (*TS*-1796, *TB*-1138, *MS*-1797)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -1367,6 +1511,11 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 
 <div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/2/6_sautrAmaNiH_kaukilI_hotram/05_abhiShekaH/30_pratyashveShu_pratitiShThAmi_goShu.md">
 <details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+In regal power he is established, in the realm;
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यश्वे॑षु॒ प्रति॑तिष्ठामि॒ गोषु॑ ।
@@ -1384,12 +1533,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २८ प्रत्यङ्गेषु</summary>
 
 प्र᳓त्य᳓ङ्गेषु प्र᳓तितिष्ठाम्यात्म᳓न् ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+I am firmly established among horses, firmly established among cattle;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1407,7 +1561,7 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २९ प्रति प्राणेषु</summary>
 
 प्र᳓ति प्राणे᳓षु प्र᳓तितिष्ठामि पुष्टे᳓ ।  
 प्र᳓ति द्या᳓वापृथिव्योः᳓ ।  
@@ -1415,6 +1569,14 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+I am firmly established in the limbs, in the self;  
+I am firmly established in the vital breaths, in nourishment;  
+in heaven and earth;  
+I am firmly established in the sacrifice.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1442,7 +1604,7 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३० त्रया देवा</summary>
 
 त्रया᳓ देवा᳓ ए᳓कादश ।  
 त्रयस्त्रिँशा᳓स्सुरा᳓धसः ।  
@@ -1456,6 +1618,18 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+The gods, three times eleven,  
+thirty-three, bountiful,  
+with Bṛhaspati as their domestic priest,  
+at the impulse of the god Savitṛ,  
+may the gods help me with the gods:  
+the first with the second,  
+the second with the third,  
+the third with truth,
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1481,7 +1655,7 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३१ सत्यय्ँ यज्ञेन</summary>
 
 सत्यय्ँ᳓ यज्ञे᳓न ।  
 यज्ञो᳓ य᳓जुर्भिः ॥26 ॥  
@@ -1494,6 +1668,19 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+truth with sacrifice,  
+the sacrifice with yajus formulas,
+
+the yajus formulas with sāmans,  
+the sāmans with verses,  
+the verses with offering-verses,  
+the offering-verses with vaṣaṭ-calls,  
+the vaṣaṭ-calls with oblations.  
+May the oblations fulfill my desires.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1526,12 +1713,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३२ भूस्स्वाहा</summary>
 
 भू᳓स्स्वा᳓हा ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Bhūḥ, svāhā!
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1557,12 +1749,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३३ लोमानि</summary>
 
 लो᳓मानि प्र᳓यतिर्म᳓म ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+My hairs are striving forth;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1580,12 +1777,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३४ त्वङ्म</summary>
 
 त्व᳓ङ्म आ᳓नतिरा᳓गतिः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+my skin is bowing down, coming forth;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1603,12 +1805,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३५ माँसम्म उपनतिः</summary>
 
 माँस᳓म्म उ᳓पनतिः ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+my flesh is submission;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1626,12 +1833,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३६ वस्वस्थि</summary>
 
 व᳓स्व᳓स्थि ।  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+wealth is my bone;
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1649,12 +1861,17 @@ In seinem Palast sitzet er, Gesetz beschirmend Varuna, Zur Herrschaft der allmä
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ३७ मज्जा म</summary>
 
 मज्जा᳓ म आ᳓नतिः ॥27॥  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+my marrow is bowing down.
+</details>
 
 <details><summary>मूलम्</summary>
 

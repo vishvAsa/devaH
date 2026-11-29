@@ -16,7 +16,7 @@ unicode_script = "devanagari"
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/02_AtvA.ahArSham.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/02_AtvA.ahArSham.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
@@ -29,7 +29,7 @@ unicode_script = "devanagari"
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
@@ -339,7 +339,17 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May that goddess, easily invoked, grant us protection.  
+I have brought you hither; you have stepped inside;  
+stand firm, unshakeable;
+</details>
+</details>
+
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
@@ -352,7 +362,7 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
@@ -428,7 +438,18 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+let all the clans desire you;  
+let not the kingdom fall away from you.  
+Firm is the sky, firm is the earth,  
+firm is this entire world;
+</details>
+</details>
+
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
@@ -441,7 +462,7 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/02_ihaivaidhi_mApa.md">
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/087_rAjnaH_saMvaraNam/02_ihaivaidhi_mApa.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Whitney</summary>
@@ -483,9 +504,40 @@ Be even here: fall not away: be like a mountain unremoved. Stand stedfast here l
 इ॒ह रा॒ष्ट्रमु॑ धारय ।
 </details>
 
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+इहैवैधि माप च्योष्ठाः  
+पर्वत इवाविचाचलत् । +++(Bhatt. ivāvicācaliḥ)+++  
+इन्द्रेह ध्रुवस् तिष्ठ-  
+-इह राष्ट्रं नि धारय ॥
+</details>
+
 <details><summary>पदपाठः</summary>
 
 इ॒ह। ए॒व। ए॒धि॒। मा। अप॑। च्यो॒ष्ठाः॒। पर्व॑तःऽइव। अवि॑ऽचाचलत्। इन्द्रः॑ऽइव। इ॒ह। ध्रु॒वः। ति॒ष्ठ॒। रा॒ष्ट्रम्। ऊं॒ इति॑। धारय। ८७.२।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-6.87.2)
+
+- इह᳓
+- ए᳓व (समानान्तर-पाठः (AV), *TS*-2, *RV*-31, *TB*-27, *AV*-1, *SB-M*-29, *SB-K*-281, *VS-M*-2, *VS-K*-1, *KS*-5, *MS*-27)
+- एधि
+- मा᳓
+- अ᳓प
+- च्योष्ठाः
+- प᳓र्वतः (*TS*-1/10, *RV*-13/115, *TB*-0/1, *AV*-2/43, *SB-M*-1/8, *SB-K*-1/8, *VS-M*-0/6, *VS-K*-0/7, *KS*-1/6, *MS*-1/13)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TB*-81, *TK*-3, *AV*-2, *SB-M*-812, *SB-K*-747, *VS-M*-2, *VS-K*-2, *KS*-48, *MS*-222)
+- अ᳓वि-चाचलत्
+- इ᳓न्द्र (*TS*-19/21, *RV*-226/237, *TB*-12/14, *TK*-1, *AV*-95, *SB-M*-9, *SB-K*-8, *VS-M*-19, *VS-K*-28/30, *KS*-4, *MS*-18/21)
+- इह᳓
+- ध्रुवः᳓
+- तिष्ठे (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1, *RV*-1, *TB*-2, *AV*-2, *SB-M*-2, *SB-K*-1, *KS*-1, *MS*-3)
+- ह (अनुदात्तम्, पा॰ ८.१.१८, *TS*-61, *RV*-184, *TB*-119, *TK*-115, *AV*-70, *SB-M*-3472, *SB-K*-3822, *VS-M*-9, *VS-K*-6, *KS*-17, *MS*-173)
+- राष्ट्र᳓म्
+- नि᳓ (*TS*-125, *RV*-482, *TB*-75, *TK*-2, *AV*-207, *SB-M*-414, *SB-K*-397, *VS-M*-46, *VS-K*-36, *KS*-51, *MS*-181)
+- धारय
 </details>
 
 <details><summary>अधिमन्त्रम् (VC)</summary>
@@ -526,6 +578,16 @@ Be even here: fall not away: be like a mountain unremoved. Stand stedfast here l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+firm indeed are these mountains;  
+firm is this king of the clans.  
+Be right here, do not waver,
+
+Unshakeable like a mountain;  
+like Indra, stand firm here;
+</details>
+
 <details><summary>English</summary>
 
 Grow right here, don't be distressed.  
@@ -535,7 +597,7 @@ Bear the nation here.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
@@ -548,9 +610,17 @@ Bear the nation here.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+and maintain the kingdom here.  
+Trample upon those who fight against you;  
+let your enemies be beneath \[you\];  
+stand like Indra, the slayer of Vṛtra,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अ॒भिति॑ष्ठ पृतन्य॒तः ।
@@ -578,7 +648,7 @@ Thoroughly winning (their) deeds and lands.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
 
 <details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
 
@@ -591,9 +661,18 @@ Thoroughly winning (their) deeds and lands.
 
 </div>
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
+<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+winning waters and fields.  
+Indra has held him firm,  
+with a firm oblation;  
+to him have the gods spoken favor,  
+and this Brahmaṇaspati.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इन्द्र॑ एणमदीधरत् ।
