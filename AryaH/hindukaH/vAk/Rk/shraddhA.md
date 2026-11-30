@@ -14,6 +14,10 @@ unicode_script: devanagari
 </details>
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/01_shraddhayA-gnissamidhyate.md">
+श्रद्ध᳓याऽग्नि᳓स्स᳓मिध्यते ।  
+श्रद्ध᳓या विन्दते हविः᳓ ।   
+श्रद्धा᳓म्भ᳓गस्य मूर्ध᳓नि ।  
+व᳓चसा᳓ ऽऽवेदयामसि ।
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/01_shraddhayAgniH_samidhyate.md">
@@ -267,17 +271,6 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-the fourth \[part\] of speech humans speak.  
-By faith Agni is kindled,  
-by faith the oblation is obtained.  
-Faith upon the head of Bhaga
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -550,16 +543,6 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-we proclaim with our speech.  
-Dear, O Faith, to the giver,  
-dear, O Faith, to one who desires to give,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -825,18 +808,6 @@ Wie Götter der Asurenschar, der starken, schenkten ihr Vertraun, So mache du au
 </details>
 </div>
 
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-dear to the generous sacrificers—
-
-Make this \[wish\] of mine fulfilled!  
-Just as the gods placed faith  
-in the fierce asuras,
-</details>
-</details>
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>सायणोक्त-विनियोगः</summary>
@@ -1065,6 +1036,15 @@ Guarded by Vayu, Gods and men who sacrifice draw near to Faith.
 Den Glauben ehren die opfernden Götter unter Vayu´s Hut, den Glauben mit herzlichem Vorsatz; durch den Glauben gewinnt man Gut.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+so among the generous sacrificers  
+make our \[wish\] fulfilled!  
+The gods who sacrifice, guarded by Vāyu,  
+revere Faith.  
+Faith with the intention of the heart,
+</details>
+
 <details><summary>Grassmann</summary>
 
 Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube wird durch Herzens Trieb, durch Glauben wird das Gut erlangt.
@@ -1102,18 +1082,6 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-so among the generous sacrificers  
-make our \[wish\] fulfilled!  
-The gods who sacrifice, guarded by Vāyu,  
-revere Faith.  
-Faith with the intention of the heart,
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1384,18 +1352,6 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-with faith the oblation is poured.  
-Faith we invoke in the morning,
-
-Faith around midday,  
-Faith at the setting of the sun.
-</details>
-</details>
 
 <details><summary>सर्वा अवतारिकाः</summary>
 

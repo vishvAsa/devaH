@@ -111,10 +111,32 @@ utá ← utá (invariable)
 प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं हु॑वेम ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्रा॒तर॒ग्निं प्रा॒तरिन्द्रं॑ हवामहे प्रा॒तर्मि॒त्रावरु॑णा प्रा॒तर॒श्विना॑।  
+प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं ह॑वामहे ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+प्रा॒तर॒ग्निं प्रा॒तरिन्द्रँ॑ हवामहे प्रा॒तर्मि॒त्रावरु॑णा प्रा॒तर॒श्विना॑।  
+प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रँ हु॑वेम ॥३४ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्रा॒तः । अ॒ग्निम् । प्र॒तः । इन्द्र॑म् । ह॒वा॒म॒हे॒ । प्र॒तः । मि॒त्रावरु॑णा । प्रा॒तः । अ॒श्विना॑ ।  
 प्र॒तः । भग॑म् । पू॒षण॑म् । ब्रह्म॑णः । पति॑म् । प्र॒तः । सोम॑म् । उ॒त । रु॒द्रम् । हु॒वे॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्रा॒तः। अ॒ग्निम्। प्रा॒तः। इन्द्र॑म्। ह॒वा॒म॒हे॒। प्रा॒तः। मि॒त्रावरु॑णा। प्रा॒तः। अ॒श्विना॑। प्रा॒तः। भग॑म्। पू॒षण॑म्। ब्रह्म॑णः। पति॑म्। प्रा॒तः। सोम॑म्। उ॒त। रु॒द्रम्। ह॒वा॒म॒हे॒। १६.१।
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+प्रा॒तः। अ॒ग्निम्। प्रा॒तः। इन्द्र॑म्। ह॒वा॒म॒हे॒। प्रा॒तः। मि॒त्रावरु॑णा। प्रा॒तः। अ॒श्विना॑। प्रा॒तः। भग॑म्। पू॒षण॑म्। ब्रह्म॑णः। पति॑म्। प्रा॒तरिति॑ प्रा॒तः। सोम॑म्। उ॒त। रु॒द्रम्। हु॒वे॒म॒। ३४।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -267,6 +289,97 @@ _____________
 **अग्न्यादयः** प्रसिद्धाः तान् **प्रातः हवामहे** आह्वयामः रक्षार्थम् । उत **रुद्रं हुवेम** अपि रुद्रं **प्रातर्** आह्वयामः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- अग्निः, इन्द्रः, मित्रावरुणौ, भगः, पूषा, सोमः
+- अथर्वा
+- आर्षी जगती
+- कल्याणार्थप्रार्थना
+
+- अग्न्यादयो लिङ्गोक्ता देवताः
+- वसिष्ठ ऋषिः
+- निचृज्जगती
+- निषादः
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (प्रातः) प्रातःकाल (अग्निम्) [पार्थिव] अग्नि को, (प्रातः) प्रातःकाल (इन्द्रम्) बिजुली वा सूर्य को, (प्रातः) प्रातःकाल (मित्रावरुणा=०-णौ) प्राण और अपान को, (प्रातः) प्रातःकाल (अश्विना) कामों में व्याप्ति रखनेवाले माता पिता को (हवामहे) हम बुलाते हैं। (प्रातः) प्रातःकाल (भगम्) ऐश्वर्यवान्, (पूषणम्) पोषण करनेवाले (ब्रह्मणः) वेद, ब्रह्माण्ड, अन्न वा धन के (पतिम्) पति, परमेश्वर को, (प्रातः) प्रातःकाल (सोमम्) ऐश्वर्य करानेवाले वा मनन किये हुए पदार्थ वा आत्मा [अपने बल] वा अमृत [मोक्ष, वा अन्न, दुग्ध, घृतादि] को (उत) और (रुद्रम्) दुःखनाशक वा ज्ञानदाता आचार्य को (हवामहे) हम बुलाते हैं ॥१॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य प्रातःकाल [सूर्य निकलने से छः घड़ी पहिले] परमेश्वर का ध्यान करता हुआ, मन्त्र में वर्णित पार्थिव और सौर अग्नि के प्रयोग आदि अन्य आवश्यक कर्मों का विचार करके आत्मा को बढ़ाता हुआ अपने कर्त्तव्य में लगे ॥१॥  यह पूरा सूक्त कुछ भेद से ऋग्वेद ७।४१।१-७ और यजुर्वेद अध्याय ३४ मन्त्र ३४-५० में है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   १−(प्रातः) प्राततेररन्। उ० ५।५९। इति प्र+अत सातत्यमगने-अरन्। सूर्योदयादधित्रिमुहूर्त्तकाले। प्रभातकाले। (अग्निम्) पार्थिवाग्निम्। (इन्द्रम्) विद्युतं सूर्यं वा। (हवामहे) आह्वयामः। (मित्रावरुणा) अ० १।२०।३। प्राणापानौ। (अश्विना अ० २।२९।६। अश्वो व्याप्तिः-इनि। कार्येषु व्याप्तिमन्तौ मातापितरौ। (भगम्) अ० १।१४।१। भगो धनम्, ततो अर्शे-आद्यच्। ऐश्वर्यवन्तम्। (पूषणम्) अ० १।९।१। सर्वपोषकम्। (ब्रह्मणः) अ० १।८।४। वेदस्य। ब्रह्माण्डस्य। अन्नस्य-निघ० २।७। धनस्य-निघ० २।१०। (पतिम्) रक्षकम्। स्वामिनम्। (सोमम्) अ० १।६।२। षु प्रसवैश्वर्ययोः, यद्वा, षुञ् अभिषवे-मन्। सोमः सूर्यः प्रसवनात्......सोम आत्माप्येतस्मादेवेन्द्रियाणां जनितेत्यर्थः- निरु० १४।२५। ऐश्वर्यवन्तम्। अभिषुतं मथितम्। आत्मानम्। अमृतम्। (उत) अपि च। (रुद्रम्) अ० २।२७।६। रुत्+र। दुःखनाशकं ज्ञानदातारं वाचार्यम् ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+प्रातर् अग्निम् बहु-देवत्या जगती।  
+प्रातः-शब्दो वीप्सा-वचनः।  
+प्रातः-प्रातः पुनः-पुनः।  
+अग्निं च इन्द्रं च मित्रा-वरुणौ च अश्विनौ च।  
+हवामह इति प्रत्येकम् अभिसंबध्यते।  
+प्रातः भगं च पूषणं च ब्रह्मणस्-पतिं च।  
+प्रातः सोमम् उत अपि च रुद्रम् हुवेम आह्वयामः॥ ३४॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+जगती बहु-देवत्या।  
+प्रातः-शब्दो वीप्सा-वचनः।  
+वयं प्रातः-प्रातः पुनः-पुनः एतान् देवान् हवामहे आह्वयाम इति प्रत्येकं संबध्यते।  
+कान्।  
+अग्निम् इन्द्रं मित्रा-वरुणौ अश्विनौ भगम् पूषणम् ब्रह्मणस्पतिम्।  
+सोमम् उत अपि च रुद्रं हुवेम आह्वयाम।  
+हवामहे हुवेम।  
+ह्वयतेः संप्रसारणे रूप-द्वयम्॥३४॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - विषयः</summary>
+
+फिर मनुष्य क्या करें, इस विषय को अगले मन्त्र में कहा है ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्यो ! जैसे हम लोग (प्रातः) प्रातःकाल (अग्निम्) पवित्र वा स्वयं प्रकाशस्वरूप परमात्मा वा अग्नि को (प्रातः) प्रातःसमय (इन्द्रम्) उत्तम ऐश्वर्य को (प्रातः) प्रभात समय (मित्रावरुणा) प्राण उदान को और (प्रातः) प्रभात समय (अश्विना) अध्यापक तथा उपदेशक को (हवामहे) ग्रहण करें वा बुलावें (प्रातः) प्रातःसमय (भगम्) सेवन करने योग्य भाग (पूषणम्) पुष्टिकारक भोग (ब्रह्मणस्पतिम्) धन को वा वेद के रक्षक को (प्रातः) प्रभात समय (सोमम्) सोमादि ओषधिगण (उत) और (रुद्रम्) जीव को (हुवेम) ग्रहण वा स्वीकृत करें, वैसे तुम लोग भी आचरण करो ॥३४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य प्रातःकाल परमेश्वर की उपासना, अग्निहोत्र, ऐश्वर्य की उन्नति का उपाय, प्राण और अपान की पुष्टि करना, अध्यापक, उपदेशक, विद्वानों तथा ओषधि का सेवन और जीवात्मा को प्राप्त होने वा जानने को प्रयत्न करते हैं, वे सब सुखों से सुशोभित होते हैं ॥३४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+पुनर्मनुष्याः किं कुर्युरित्याह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मनुष्याः ! यथा वयं प्रातरग्निं प्रातरिन्द्रं प्रातर्मित्रावरुणा प्रातरश्विना हवामहे, प्रातर्भगं पूषणं ब्रह्मणस्पतिं प्रातः सोममुत रुद्रञ्च हुवेम, तथा यूयमप्याचरत ॥३४ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  ये मनुष्याः प्रातः परमेश्वरोपासनमग्निहोत्रमैश्वर्योन्नत्युपायं प्राणापानपुष्टिकरणमध्यापकोपदेशकान् विदुष ओषधिसेवनं जीवं च प्राप्तुं ज्ञातुं च प्रयतन्ते, ते सर्वैः सुखैरलङ्कृताः स्युः ॥३४ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  जी माणसे प्रातःकाली परमेश्वराची उपासना, अग्निहोत्र, ऐश्वर्याच्या प्राप्तीचे उपाय, प्राण, अपान यांची पुष्टी, औषधसेवन, अध्यापक, उपदेशक, विद्वानांचा संग, जीवात्म्याचे ज्ञान प्राप्त करण्याचा प्रयत्न करतात. त्यांना सर्व सुख मिळून ते सुशोभित होतात.
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -297,6 +410,17 @@ AGNI at dawn, and Indra we invoke at dawn, and Varuna and Mitra, and the Asvins 
 <details><summary>Geldner</summary>
 
 Am Morgen rufen wir Agni, am Morgen Indra, am Morgen Mitra und Varuna, am Morgen die beiden Asvin, am Morgen Bhaga, Pusan, Brahmanaspati. Am Morgen wollen wir Soma und Rudra rufen.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+1. Early (*prātár*) do we call Agni, early Indra, early  
+Mitra-and-Varuṇa, early the (two) Aśvins, early Bhaga, Pūshan,  
+Brahmaṇaspati, early Soma and Rudra do we call.
+
+###### Notes
+The other texts, and Ppp. with them, read at the end of **d** *huvema*.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -366,15 +490,6 @@ Frühmorgens laden Agni wir und Indra ein, frühmorgens Mitra-Varuna, die Ritter
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-In the morning we invoke Agni, in the morning Indra,  
-in the morning Mitra and Varuṇa, in the morning the two Aśvins,
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/02_prAtarjitaM_bhagamugraM.md">
 
@@ -497,6 +612,12 @@ yám ← yá- (pronoun)
 आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द् राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥३५ ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+प्रा॑त॒र्जितं॒ भग॑मु॒ग्रं ह॑वामहे व॒यं पु॒त्रमदि॑ते॒र्यो वि॑ध॒र्ता।  
+आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द्राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 प्रा॒तः॒ऽजित॑म् । भग॑म् । उ॒ग्रम् । हु॒वे॒म॒ । व॒यम् । पु॒त्रम् । अदि॑तेः । यः । वि॒ऽध॒र्ता ।  
@@ -506,6 +627,11 @@ yám ← yá- (pronoun)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 प्रा॒त॒र्जित॒मिति॑ प्रातः॒ऽजित॑म्। भग॑म्। उ॒ग्रम्। हु॒वे॒म॒। व॒यम्। पु॒त्रम्। अदि॑तेः। यः। वि॒ध॒र्त्तेति॑ विऽध॒र्त्ता। आ॒ध्रः। चि॒त्। यम्। मन्य॑मानः। तु॒रः। चि॒त्। राजा॑। चि॒त्। यम्। भग॑म्। भ॒क्षि॒। इति॑। आह॑। ३५।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+प्रा॒तः॒ऽजित॑म्। भग॑म्। उ॒ग्रम्। ह॒वा॒म॒हे॒। व॒यम्। पु॒त्रम्। अदि॑तेः। यः। वि॒ऽध॒र्ता। आ॒ध्रः। चि॒त्। यम्। मन्य॑मानः। तु॒रः। चि॒त्। राजा॑। चि॒त्। यम्। भग॑म्। भ॒क्षि॒। इति॑। आह॑। १६.२।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -787,6 +913,34 @@ _______________
 आध्रोऽपि त्वरमाणो ऽपि राजापि **मन्यमानः** जानानश्चेत् यं **भगं** इत्थमाह । कथम्? **भगं भक्षि** भगं भजेयेति जानानः सर्वं एवं यस्य भक्ततामाशास्ते इत्यर्थः ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- भगः, आदित्याः
+- अथर्वा
+- त्रिष्टुप्
+- कल्याणार्थप्रार्थना
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वयम्) हम (प्रातर्जितम्) प्रातःकाल में [अन्धकारादि को] जीतनेवाले (भगम्) सूर्य [समान] (उग्रम्) तेजस्वी (पुत्रम्) पवित्र, अथवा बहुविधि से रक्षा करनेवाले, अथवा नरक से बचानेवाले [परमेश्वर] को (हवामहे) बुलाते हैं, (यः) जो [परमेश्वर] (अदितेः) प्रकृति वा भूमि का (विधर्त्ता) धारण करनेवाला और (यम्) जिस [परमेश्वर] को (मन्यमानः) पूजता हुआ (आध्रः) सब प्रकार धारण योग्य कंगाल, (चित्) भी, और (तुरः) शीघ्रकारी बलवान् (चित्) भी, और (राजा) ऐश्वर्यवान् राजा (चित्) भी (इति) इस प्रकार (आह) कहता है,(यम्) यश और (भगम्) धन को (भक्षि=अहं भक्षीय) मैं सेवूँ ॥२॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे सूर्य प्रातःकाल अन्धकार, आलस्यादि मिटाकर जीवों में नयी शक्ति देता है, ऐसे ही सब छोटे बड़े जीव और पृथिवी आदि लोक भी परमात्मा की शक्ति से अपनी अपनी शक्ति बढ़ाते हैं, उसीका धन्यवाद हम सब पिता पुत्रादि मिलकर गावें ॥२॥ हवामहे के स्थान पर ऋग्वेद और यजुर्वेद में हुवेम पद है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   २−(प्रातर्जितम्) सत्सूद्विष०। पा० ३।२।६१। इति प्रातर्+जि जये-क्विप्, तुक्। प्रातःकाले जयशीलम् अन्धकारादिकस्य। (भगम्) सूर्यं यथा। (उग्रम्) तेजस्विनम् (हवामहे) म० १। (पुत्रम्) अ० १।११।५। पूङ् शोधे क्त्र। यद्वा। पुरु यद्वा, पुत्+त्रैङ् रक्षणे-ड। पवित्रं बहुत्रातारं पुंतो नरकात् त्रातारं वा परमेश्वरम्। (अदितेः) अ० २।२८।४। प्रकृतेः पृथिव्या वा। (विधर्ता) विविधं धारकः पोषकः। (आध्रः) आङ्+धृञ्-क। आधारयितव्यो दरिद्रः। (चित्) अपि च। (यम्) परमेश्वरम्। (मन्यमानः) मन्यते, अर्चतिकर्मा-निघ० ३।१४। अर्चन्। पूजयन्। स्तुवन्। (तुरः) तुर वेगे, इगुपधलक्षणः कः। त्वरमाणः बलवान्। (राजा) अ० १।१०।२। ऐश्वर्यवान् पुरुषः। (यम्) या गतौ, यज देवपूजने, वा, यम परिवेषणे-ड। यशः। कीर्तिम्। (भगम्) धनम्, निघ० २।१०। (भक्षि) भज सेवायाम्, आत्मनेपदस्य आशीर्लिङि उत्तमैकवचने छान्दसं रूपम्। अहं भक्षीय। सेवेय। (इति) अनेन प्रकारेण। (आह) ब्रूञ् व्यक्तायां वाचि-लट्। ब्रवीति। प्रार्थयते, आध्रादीनां प्रत्येकम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -830,6 +984,27 @@ We will invoke strong, early-conquering Bhaga, the Son of Aditi, the great suppo
 <details><summary>Geldner</summary>
 
 Bhaga, den mächtigen Sieger am Morgen, wollen wir rufen, der Aditi Sohn, der der Verteiler ist, zu dem auch wer sich für schwach hält, und auch der Mächtige, zu dem selbst der König sagt: Ich möchte des Glückes, des Bhaga, teilhaft werden.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+2. The early-conquering formidable Bhaga do we call, the son of Aditi  
+who is disposer (*vidhartár*), to whom every one that thinks himself  
+weak \[or\] strong, ⌊to whom even the king⌋ says: "apportion \[me\] a  
+portion."
+
+###### Notes
+*Bhakṣi* in **d** might also be 1st sing. mid. of the *s*-aorist, 'may I  
+obtain' (so Weber, etc.); the comm. explains it both ways. Again all the  
+other texts, including Ppp., have *huvema* for *havāmahe* in **a**; the  
+Anukr. ignores the metrical irregularity caused by our reading. ⌊Note  
+the play on the god's name: 'portion' is *bhága*.⌋
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+We all strong Bhaga, conqueror in the morning, the son of Aditi, the great Disposer, Whom each who deems himself poor, strong and mighty, a king, addresses thus, Grant thou my portion!
 </details>
 
 <details><summary>Grassmann</summary>
@@ -899,17 +1074,6 @@ Wir wollen den, der früh gewinnt und austheilt, den mächt'gen Bhaga, den Aditj
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-in the morning Bhaga, Pūṣan, Brahmaṇaspati;  
-in the morning may we invoke Soma and Rudra.  
-In the morning we invoke the victorious, mighty Bhaga,  
-the son of Aditi, who is the sustainer,
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/03_bhaga_praNetarbhaga.md">
 
@@ -1040,6 +1204,12 @@ syāma ← √as- 1 (root)
 भग॒ प्र नृभि॑र्नृ॒वन्त॑स्स्याम ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+भग॒ प्रणे॑त॒र्भग॒ सत्य॑राधो॒ भगे॒मां धिय॒मुद॑वा॒ दद॑न्नः।  
+भग॒ प्र णो॑ जनय॒ गोभि॒रश्वै॒र्भग॒ प्र नृभि॑र्नृ॒वन्तः॑ स्याम ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 भग॑ । प्रने॑त॒रिति॒ प्रऽने॑तः । भग॑ । सत्य॑ऽराधः । भग॑ । इ॒माम् । धिय॑म् । उत् । अ॒व॒ । दद॑त् । नः॒ ।  
@@ -1049,6 +1219,11 @@ syāma ← √as- 1 (root)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 भग॑। प्रणे॑तः। प्रने॑तरिति॑ प्रऽने॑तः। भग॑। सत्य॑राध॒ इति॒ सत्य॑ऽराधः। भग॑। इ॒माम्। धिय॑म्। उत्। अ॒व॒। दद॑त्। नः॒। भग॑। प्र। नः॒। ज॒न॒य॒। गोभिः॑। अश्वैः॑। भग॑। प्र। नृभि॒रिति॒ नृऽभिः॑। नृ॒वन्त॒ इति॑ नृ॒ऽवन्तः॑। स्या॒म॒। ३६।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+भग॑। प्रऽने॑तः। भग॑। सत्य॑ऽराधः। भग॑। इ॒माम्। धिय॑म्। उत्। अ॒व॒। दद॑त्। नः॒। भग॑। प्र। नः॒। ज॒न॒य॒। गोभिः॑। अश्वैः॑। भग॑। प्र। नृऽभिः॑। नृ॒ऽवन्तः॑। स्या॒म॒। १६.३।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1289,6 +1464,34 @@ _____________
 भग प्रणेतरिति ॥ हे **भग** । सर्वस्य **प्रणेतः** आदरार्थं पुनःपुनरामन्त्र्यते । **भग** । सत्यराधः । **राधः** इति धननाम । भग । **इमां धियं** येयं मम बुद्धिः सपत्नी बाधेयेति तां सपत्नीबाधनं वा **उदव** उत्तिष्ठमानो भूत्वा रक्षतात् पर्यायेण रक्ष **ददत् नः** अस्मभ्यं अभिमतं ददत् । हे **भग** । त्वं **नः** अस्मान् **गोभिरश्वैश्** च प्रजनय समृद्धान् कुरु । हे **भग** । त्वत्प्रसादात् वयं **नृभि** दासादिभिः **नृवन्तः** प्रकर्षेण **स्याम** ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- भगः, आदित्याः
+- अथर्वा
+- त्रिष्टुप्
+- कल्याणार्थप्रार्थना
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (भग) हे भगवान् ! (प्रणेतः) हे बड़े नेता ! (भग) हे सेवनीय ! (सत्यराधः) हे सत्य धनी ! (भग) हे ज्ञानस्वरूप परमेश्वर ! (इमाम्) इस [वेदोक्त] (धियम्) बुद्धि को (ददत्) देता हुआ तू (नः) हमारी (उत्) उत्तमता से (अवा) रक्षा कर। (भग) हे ज्योतिःस्वरूप ! (नः) हमको (गोभिः) गौओं से और (अश्वैः) घोड़ों से (प्र जनय) अच्छे प्रकार बढ़ा। (भग) हे शिव (नृभिः) नेता पुरुषों के साथ हम (नृवन्तः) नेता पुरुषोंवाले होकर (प्र स्याम) समर्थ होवें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जो मनुष्य ईश्वर की प्रार्थना और आज्ञा पालन करते और नेता वा वीर पुरुषों को अपनाते हैं, वे संसार में उन्नति करके यशस्वी और ऐश्वर्यवान् होते हैं ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(भग) भज भागे सेवायां च-घञ्। हे विभाजक ! सेवनीय। ऐश्वर्यवन्। ज्ञानस्वरूप। प्रकाशस्वरूप। शिव। आदिकारण। (प्रणेतः) णीञ् प्रापणे तृच्। हे प्रकृष्टनायक ! (सत्यराधः) राध संसिद्धौ-असुन्। राध इति धननाम राध्नुवन्त्यनेन-निरु० ४।४। सत्यानि अनश्वराणि राधांसि धनानि यस्य स सत्यराधाः। तत्सम्बुद्धौ। (इमाम्। धियम्) प्रज्ञाम्। (उत् अव) उत्तमतया रक्ष, सफलां कुरु। (ददत्) डुदाञ्-शतृ। प्रयच्छन् (नः) अस्मान्। (प्र जनय) प्रादुर्भावय। प्रवर्धय। (गोभिः) धेनुभिः (अश्वैः) अ० १।१६।४। तुरङ्गैः। (नृभिः) नयतेर्डिच्च। उ० २।१०। इति णीञ् प्रापणे-ऋ प्रत्ययः, डित्त्वाट् टिलोपः। नेतृभिः। वीरैः। (नृवन्तः) प्रशस्तशूरोपेताः। (प्र स्याम) प्रभवेम ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1323,6 +1526,27 @@ Bhaga our guide, Bhaga whose gifts are faithful, favour this song, and give us w
 <details><summary>Geldner</summary>
 
 Bhaga, du Führer, Bhaga, du wahrhaft Belohnender, Bhaga, nimm dieses Gebet gut auf, indem du uns schenkst! Bhaga, mehre uns an Rindern, an Rossen; Bhaga, an Männern möchten wir reich sein.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+3. O Bhaga, conductor, Bhaga, thou of true bestowal, Bhaga, help upward  
+this prayer (*dhī́*), giving to us; O Bhaga, cause us to multiply with  
+kine, with horses, O Bhaga, with men,—rich in men may we be.
+
+###### Notes
+In this verse AV. and RV. agree throughout; TB. reads *ava* with  
+unlengthened final in **b**, and VS. no with unlingualized nasal in  
+**c**.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+O Bhaga, guide; O Bhaga, of true bounty;  
+O Bhaga, favor this prayer of ours, giving to us!  
+O Bhaga, propagate us with cattle, with horses;  
+O Bhaga, through men may we be rich in men!
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1392,18 +1616,6 @@ O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns 
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-upon whom the wretched, thinking \[of him\], and the swift \[call\],
-
-upon whom the king says, 'May I enjoy Bhaga!'  
-O Bhaga, leader! O Bhaga of true gifts!  
-O Bhaga, promote this inspired thought, giving to us!
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/04_utedAnIM_bhagavantaH.md">
 
@@ -1505,10 +1717,63 @@ vayám ← ahám (pronoun)
 उ॒तोदि॑ता मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उ॒तेदानीं॒ भग॑वन्तः स्यामो॒त प्र॑पि॒त्व उ॒त मध्ये॒ अह्ना॑म्।  
+उ॒तोदि॑तौ मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+उ॒तेदानीं॒ भग॑वन्तः स्यामो॒त प्र॑पि॒त्वऽउ॒त मध्ये॒ऽअह्ना॑म्।  
+उ॒तोदि॑ता मघव॒न्त्सूर्य्य॑स्य व॒यं दे॒वानाँ॑ सुम॒तौ स्या॑म ॥३७ ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+उतेदानीं भगवन्तः स्याम-  
+-उत प्रपित्व उत मध्ये अह्नाम् ।  
+उतोदिते मघवन् सूर्ये  
+वयं देवानां सुमतौ स्याम ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उ॒त । इ॒दानी॑म् । भग॑ऽवन्तः । स्या॒म॒ । उ॒त । प्र॒ऽपि॒त्वे । उ॒त । मध्ये॑ । अह्ना॑म् ।  
 उ॒त । उत्ऽइ॑ता । म॒घ॒ऽव॒न् । सूर्य॑स्य । व॒यम् । दे॒वाना॑म् । सु॒ऽम॒तौ । स्या॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उ॒त। इ॒दानी॑म्। भग॑ऽवन्तः। स्या॒म॒। उ॒त। प्र॒ऽपि॒त्वे। उ॒त। मध्ये॑। अह्ना॑म्। उ॒त। उत्ऽइ॑तौ। म॒घ॒ऽव॒न्। सूर्य॑स्य। व॒यम्। दे॒वाना॑म्। सु॒ऽम॒तौ। स्या॒म॒। १६.४।
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+उ॒त। इ॒दानी॑म्। भग॑वन्त॒ इति॒ भग॑ऽवन्तः। स्या॒म॒। उ॒त। प्र॒पि॒त्व इति॑ प्रऽपि॒त्वे। उ॒त। मध्ये॑। अह्ना॑म्। उ॒त। उदि॒तेत्युत्ऽइ॑ता। म॒घ॒व॒न्निति॑ मघऽवन्। सूर्य्य॑स्य। व॒यम्। दे॒वाना॑म्। सु॒म॒ताविति॑ सुऽम॒तौ। स्या॒म॒। ३७।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical RV-7.41.4)
+
+- उत᳓
+- इदा᳓नीम्
+- भ᳓गवन्तः
+- स्याम
+- उत᳓
+- प्र-पित्वे᳓
+- उत᳓
+- म᳓ध्ये
+- अ᳓ह्नाम्
+- उत᳓
+- उ᳓त्-इते (*TS*-0/2, *RV*-10/22, *TB*-6, *AV*-1/3, *SB-M*-1, *SB-K*-9, *VS-M*-1/4, *VS-K*-1/3)
+- मघ-वन्
+- सू᳓र्ये (*TS*-7/109, *RV*-22/337, *TB*-6/55, *TK*-0/8, *AV*-7/173, *SB-M*-8/152, *SB-K*-6/151, *VS-M*-5/38, *VS-K*-3/47, *KS*-2/28, *MS*-4/122)
+- वय᳓म्
+- देवा᳓नाम्
+- सु-मतौ᳓
+- स्याम
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1645,6 +1910,94 @@ _______________
 उतेति ॥ **इदानीं** अस्मिन् कर्मकाले वयं भगेन देवेन तद्वन्तः **स्याम** । **उत प्रपित्वे** अपि सायाह्ने उत **मध्ये अह्नां** मध्याह्नेपि **उत** अपि **उदिता** उदयः उदितं तस्मिन् उदिता सप्तम्येकवचनस्याकारः । हे **मघवन्** । **मघ** इति धननाम धनवान् ।? कस्योदये? **सूर्यस्य** पूर्वाह्नादिषु त्रिष्वपि कालेषु वयं भगवन्तस् स्यामेत्यर्थः । किंच - वयं **देवानां सुमतौ** शोभनायां **मतौ** अनुग्रहात्मिकायां बुद्धौ **स्याम** भगस्यैव प्रसादात् अन्ये देवा अपि अस्माननुगृह्णीयुरित्यर्थः ।
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- इन्द्रः
+- अथर्वा
+- भुरिक्पङ्क्तिः
+- कल्याणार्थप्रार्थना
+
+- भगो देवता
+- वसिष्ठ ऋषिः
+- पङ्क्तिः
+- पञ्चमः
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उत) और (इदानीम्) इस समय (उत उत) और भी (अह्नाम्) दिनों के (मध्ये) मध्य (प्रपित्वे) पाये हुए [ऐश्वर्य] में हम (भगवन्तः) बड़े ऐश्वर्यवाले (स्याम) होवें। (उत) और (मघवन्) हे महाधनी ईश्वर ! (सूर्यस्य) सूर्य के (उदितौ) उदय में (देवानाम्) विद्वानों की (सुमतौ) सुमति में (वयम्) हम (स्याम) रहें ॥४॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मन्त्र ३ के अनुसार पाये हुए ऐश्वर्य को हम सब और आगे भी बढ़ावें, और जैसे सूर्य के उदय में प्रकाश बढ़ता जाता है वैसे ही देवताओं के अनुकरण से हम अपनी धार्मिक बुद्धि का अभ्युदय करें ॥४॥ उदितौ के स्थान पर ऋग् और यजुर्वेद में उदिता है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ४−(उत्) समुच्चये। (इदानीम्) इदम्-दानीम्। इदम् इश्। पा० ५।३।३। दानीं च। पा० ५।३।१९। इति वर्तमाने दानीम्। अस्मिन् काले। (भगवन्तः) सकलैश्वर्ययुक्ताः। (स्याम) भवेम। (उत, उत) नित्यवीप्सयोः। पा० ८।१।४। इति द्विर्वचनम्। अपि च। (प्रपित्वे) अन्येभ्योऽपि दृश्यन्ते। उ० ४।१०५। प्र+आप्लृ व्याप्तौ-इत्वन्, आकारलोपः। प्रपित्वेऽभीक इत्यासन्नस्य प्रपित्वे प्राप्ते-निरु० ३।२०। प्राप्ते सौभाग्ये। (अह्नाम् मध्ये) दिनानाम्। मध्ये। भविष्यकाले। (उदितौ) उद्+इण् गतौ-क्तिन्। उदये। उद्गमने। (मघवन्) अ० २।५।७। महि वृद्धौ, दाने च-घञर्थे क, मतुप्। मघमिति धननामधेयं महंतेर्दानकर्मणः-निरु० १।७। हे प्रशस्तधनवन्। (सूर्यस्य) आदित्यस्य। (देवानाम्) आप्तविदुषाम्। (सुमतौ) कल्याण्यां बुद्धौ ॥
+</details>
+
+<details><summary>उवट-टीका</summary>
+
+उतेदानीम्।  
+उत अपि च इदानीं भगवन्तः स्याम आदित्य-प्रसादात्।  
+उत अपि च प्रपित्वे प्राप्ते अस्तमन-काले भगवन्तः स्याम।  
+उत अपि च मध्ये मध्यं-दिने अह्नां भगवन्तः स्याम।  
+उतोदिता उत अपि च उदिता उदय-काले हे मघवन् धनवन्, सूर्यस्य भगवतः प्रसादाद् एव वयम् देवानां सुमतौ कल्याण्यां मतौ स्याम भवेम॥ ३७॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+हे मघवन् धनवन् रवे, उत अपि च वयम् इदानीं भगवन्तो ज्ञानवन्तो वा स्याम भवेम।  
+उतापि च सूर्यस्य प्रपित्वे प्रपतने अस्तमये भगवन्तः स्याम।  
+उत अह्नां मध्ये मध्यंदिने भगवन्तः स्याम।  
+उत सूर्यस्य उदिता उदितौ उदय-समये भगवन्तः स्याम।  
+किं बहुना सर्वदास्माकं धनवत्तास्त्व् इत्य् अर्थः।  
+किं च देवानां सुमतौ कल्याण्यां बुद्धौ वयं स्याम।  
+देवा अस्मासु शोभनाम् अनुग्रह-विषयां बुद्धिं दधत्व् इत्य् अर्थः॥ ३७॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - विषयः</summary>
+
+अब ऐश्वर्य की उन्नति का विषय कहते हैं ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे (मघवन्) उत्तम धनयुक्त ईश्वर वा विद्वन् ! (वयम्) हम लोग (इदानीम्) वर्त्तमान समय में (उत) और (प्रपित्वे) पदार्थों की प्राप्ति में (उत) और भविष्यकाल में (उत) और (अह्नाम्) दिनों में (मध्ये) बीच (भगवन्तः) (स्याम) समस्त ऐश्वर्य से युक्त हों। (उत) और (सूर्यस्य) सूर्य के (उदिता) उदय समय तथा (देवानाम्) विद्वानों की (सुमतौ) उत्तम बुद्धि में समस्त ऐश्वर्ययुक्त (स्याम) हों ॥३७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (हि, शौनकम्) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यों को चाहिये कि वर्त्तमान और भविष्यत् काल में योग के ऐश्वर्यों की उन्नति से लौकिक व्यवहार के बढ़ाने और प्रशंसा में निरन्तर प्रयत्न करें ॥३७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - विषयः</summary>
+
+अथैश्वर्योन्नतिविषयमाह ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  हे मघवन् ! वयमिदानीमुत प्रपित्वे उत भविष्यति उताह्नां मध्ये भगवन्तः स्याम। उत सूर्यस्योदिता देवानां सुमतौ भगवन्तः स्याम ॥३७ ॥
+</details>
+
+<details><summary>दयानन्द-सरस्वती (सं) - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्यैर्वर्त्तमाने भविष्यति च योगैश्वर्यस्योन्नतेर्लौकिकस्य व्यवहारस्य वर्द्धने प्रशंसायाञ्च सततं प्रयतितव्यम् ॥३७ ॥
+</details>
+
+<details><summary>सविता जोशी ← दयानन्दः (म) - भावार्थः</summary>
+
+भावार्थभाषाः -  माणसांनी वर्तमानकाळात व भविष्यात योगानुष्ठान वाढवावे व लौकिक व्यवहार प्रशंसायुक्त होईल असा सतत प्रयत्न करावा.
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1671,7 +2024,10 @@ and at the rising of the sun, o bounteous one, might we be in the good  grace of
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
 <details><summary><h2>03-05 ...{Loading}...</h2></summary>
 
+<details><summary>Jamison Brereton Notes</summary>
+
 The concatenation continues in the next vss. The ending of vs. 3, … nṛvántaḥ syāma, echoes in the following two vss. The 1st pl. opt. syāma is repeated at the end of 4a and d and 5b, while the -vant-stem adj. shifts from nṛvántaḥ (3d) to another punning bhágavantaḥ (both ‘possessing a portion’ and ‘accompanied by Bhaga’) in bhágavantaḥ syāma (4a, 5b; cf. bhágavān 5a). And bhágavān in 5a matches maghavan in the same metrical position in 4c.
+</details>
 
 </details>
 </div>
@@ -1685,6 +2041,21 @@ So may felicity be ours at present, and when the day approaches, and at noontide
 <details><summary>Geldner</summary>
 
 Und zu dieser Stunde möchten wir glücklich sein und im Vorrücken der Sonne und in der Mitte der Tage und bei Aufgang der Sonne, o Gabenreicher, möchten wir in der Gunst der Götter stehen.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+4. Both now may we be fortunate (*bhágavant*), and in the advance (?  
+*prapitvá*) and in the middle of the days; and, O bounteous one, at the  
+up-going of the sun, may we be in the favor of the gods.
+
+###### Notes
+As to the difficult word *prapitvá*, see Bloomfield, JAOS. xvi. 24 ff.;  
+"up-going" is probably here 'out-going, disappearance'; the comm.  
+renders *prapitvé* by *sāyāhne;* his understanding of *úditāu* is lost  
+out of the manuscript. The other texts read *úditā.* ⌊For this vs., see  
+especially p. 35 end, 36 top, of Bl's paper.⌋
 </details>
 
 <details><summary>Grassmann</summary>
@@ -1749,18 +2120,6 @@ Auch jetzt versorge uns mit reichem Antheil beim Tages Anbruch und in Tages Mitt
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-O Bhaga, generate us forth with cattle, with horses!  
-O Bhaga, with men may we be rich in men!  
-And may we now be fortunate,  
-and at the early morning, and in the middle of the days,  
-and at the rising of the sun, O bounteous one!
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_15/05_bhaga_eva.md">
 
@@ -1896,6 +2255,12 @@ sá ← sá- ~ tá- (pronoun)
 तन्त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ।
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+भग॑ ए॒व भग॑वाँ अस्तु दे॒वस्तेना॑ व॒यं भग॑वन्तः स्याम।  
+तं त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 भगः॑ । ए॒व । भग॑ऽवान् । अ॒स्तु॒ । दे॒वाः॒ । तेन॑ । व॒यम् । भग॑ऽवन्तः । स्या॒म॒ ।  
@@ -1932,6 +2297,11 @@ sá ← sá- ~ tá- (pronoun)
 - पुरः-एता᳓
 - भव
 - इह᳓
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+भगः॑। ए॒व। भग॑ऽवान्। अ॒स्तु॒। दे॒वः। तेन॑। व॒यम्। भग॑ऽवन्तः। स्या॒म॒। तम्। त्वा॒। भ॒ग॒। सर्वः॑। इत्। जो॒ह॒वी॒मि॒। सः। नः॒। भ॒ग॒। पु॒रः॒ऽए॒ता। भ॒व॒। इ॒ह। १६.५।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2171,6 +2541,34 @@ _________________
 भग एवेति ॥ हे **देवाः** । देवः **भगः** सः स्वयं भग **एव** सन् **भगवान् अस्तु** भगेन देवेन तद्वान् अस्तु एवं नाम तद्वत्त्वं श्लाघनीयमित्यर्थः । **तेन** भगेन **वयं भगवन्तस्स्याम** । हे भग । य एवम्भूतोसि **तं त्वा** त्वां **सर्व इत्** सर्वं एव जनो **जोहवीमि**, पुरुषव्यत्ययः । जोहवीति । बह्वृचाः तथौवाधीयते । हे भग । स त्वं नः अस्माकं पुरएता नेता भव इह कर्मणि ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- भगः, आदित्याः
+- अथर्वा
+- त्रिष्टुप्
+- कल्याणार्थप्रार्थना
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  “(भगः) सेवनीय (देवः) विद्वान् विजयी पुरुष (एव) ही (भगवान्) भगवान् [भाग्यवान्, बड़े ऐश्वर्यवाला] (अस्तु) होवे (तेन) इसी [कारण] से (वयम्) हम (भगवन्तः) भाग्यवान् (स्याम) होवें। (तम् त्वा) उस तुझको, (भग) हे ईश्वर ! (सर्वः=सर्वः अहम्) मैं सब (इत्) ही (जोहवीमि) बार बार पुकारता हूँ। (सः=सः त्वम्) सो तू, (भग) हे शिव ! (इह) यहाँ पर (नः) हमारा (पुरएता) अगुआ (भव) हो ॥५॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  “सुकर्मी पुरुषार्थी पुरुष ही भाग्यवान् होवें यह ईश्वर आज्ञा है, इससे सब लोग धार्मिक पुरुषार्थी होकर भाग्यवान् बनें। ईश्वर ही अपने ध्यानी आज्ञापालकों का मार्गदर्शक होता है ॥५॥ देवः, जोहवीमि के स्थान पर ऋग् और यजुर्वेद में देवा, जोहवीति पद हैं ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ५−(भगः) सेवनीयः श्रेष्ठः पुरुषः। (भगवान्) ऐश्वर्यवान्। (देवः) विद्वान्। विजयी। (तेन) तेन कारणेन। (तम्) तादृशम्। (सर्वः) सर्वात्मना सहितोऽहम्। (जोहवीमि) अ० २।१२।३। पुनः पुनराह्वयामि। (सः) स त्वम्। (पुरएता) अ० ३।१५।१। अग्रगामी। अन्यद् गतम् ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2210,6 +2608,29 @@ May Bhaga verily be bliss-bestower, and through him, Gods! may happiness attend 
 <details><summary>Geldner</summary>
 
 Bhaga allein muß der Glückbringer sein, ihr Götter. Durch ihn möchten wir glücklich sein. Dich, Bhaga, ruft jedermann an; du Bhaga, sei uns hier der Anführer!
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+5. Let the god Bhaga himself be fortunate; through him may we be  
+fortunate; on thee here, Bhaga, do I call entire; do thou, O Bhaga, be  
+our forerunner here.
+
+###### Notes
+RV. (with VS. and TB.) leaves the final of *téna* unlengthened at  
+beginning of **b**; and RV. and VS. make the sense of **c** better by  
+reading *johavīti;* all the three have at the end of **a** the voc.  
+*devās.* ⌊Comm. to TB. makes *johavīmi = āhvayati!*⌋
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+May Bhaga indeed be fortunate, O gods;  
+through him may we be fortunate!
+
+On you, that Bhaga, do I, one and all, repeatedly call:  
+O Bhaga, be our leader here!
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2279,19 +2700,6 @@ Ja reich an Gaben sei, o Götter, Bhaga, durch ihn auch mögen wir an Gaben reic
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May we be in the goodwill of the gods!  
-May Bhaga indeed be fortunate, O gods!
-
-Through him may we be fortunate!  
-As such, O Bhaga, do I invoke you entirely.  
-As such, O Bhaga, be our forerunner here!
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/06_samadhvarAyoShaso_namanta.md">
 
@@ -2398,6 +2806,12 @@ vājínaḥ ← vājín- (nominal stem)
 अ॒र्वा॒ची॒नं व॑सु॒विदं॒ भगं॑ नो॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+सम॑ध्व॒रायो॒षसो॑ नमन्त दधि॒क्रावे॑व॒ शुच॑ये प॒दाय॑।  
+अ॑र्वाची॒नं व॑सु॒विदं॒ भगं॑ मे॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 सम् । अ॒ध्व॒राय॑ । उ॒षसः॑ । न॒म॒न्त॒ । द॒धि॒क्रावा॑ऽइव । शुच॑ये । प॒दाय॑ ।  
@@ -2407,6 +2821,11 @@ vājínaḥ ← vājín- (nominal stem)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 सम्। अ॒ध्व॒राय॑। उ॒षसः॑। न॒म॒न्त॒। द॒धि॒क्रावे॒वेति॑ दधि॒ऽक्रावा॑ऽइव। शुच॑ये। प॒दाय॑। अ॒र्वा॒ची॒नम्। व॒सु॒विद॒मिति॑ वसु॒ऽविद॑म्। भग॑म्। नः॒। रथ॑मि॒वेति॒ रथ॑म्ऽइव। अश्वाः॑। वाजिनः॑। आ। व॒ह॒न्तु॒। ३९।
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+सम्। अ॒ध्व॒राय॑। उ॒षसः॑। न॒म॒न्त॒। द॒धि॒क्रावा॑ऽइव। शुच॑ये। प॒दाय॑। अ॒र्वा॒ची॒नम्। व॒सु॒ऽविद॑म्। भग॑म्। मे॒। रथ॑म्ऽइव। अश्वाः॑। वा॒जिनः॑। आ। व॒ह॒न्तु॒। १६.६।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -2617,6 +3036,34 @@ ____________
 समध्वरायेति ॥ तस्यैव भगस्य प्रसादेन **उषसो** ऽपि **अध्वराय** अस्मै सपत्नीबाधनरूपाय यज्ञाय **समनमन्त**, लोडर्थे लङ्, संनमन्तां भजन्तामित्यर्थः । **दधिक्रावेव दधिक्रावा** अग्निः, आप इत्यन्ये - स यथा **शुचये पदाय** शुद्धाय स्थानाय कल्पते तद्वत् किञ्च **वसुविदं** वसुनो लम्भयितारं **भगं नः** अस्मान्प्रति **अर्वाचीनं** अभिमुखं **आवहन्तु** क इव **वाजिनः** वेगवन्तः अश्वा **रथमिव** यथा रयं अश्वा वहन्ति तद्वत् ॥
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- दधिक्रावा, अश्वसमूहः
+- अथर्वा
+- त्रिष्टुप्
+- कल्याणार्थप्रार्थना
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+बुद्धि बढ़ाने के लिये प्रभात गीत।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (उषसः) उषायें [प्रभात वेलायें] (अध्वराय) मार्ग देने के लिए, अथवा हिंसारहित यज्ञ के लिए (सम् नमन्त=०-न्ते) झुकती हैं, (दधिक्रावा इव) जैसे चढ़ाकर चलनेवाला, वा हींसनेवाला घोड़ा (शुचये) शुद्ध [अचूक] (पदाय) पद रखने के लिये। (वाजिनः) अन्नवान् वा बलवान् वा ज्ञानवान् (अर्वाचीनम्) नवीन नवीन और (वसुविदम्) धन प्राप्त करानेवाले (भगम्) ऐश्वर्य को (मे) मेरे लिये (आ वहन्तु) लावें (अश्वाः इव) जैसे घोड़े (रथम्) रथ को [लाते हैं] ॥६॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  जैसे उषा देवी अन्धकार हटाकर मार्ग खेलती चलती है अथवा, जैसे बली और वेगवान् घोड़ा अपने अश्ववार वा रथको मार्ग चलकर ठिकाने पर शीघ्र पहुँचाता है, इसी प्रकार पुरुषार्थी पुरुष बड़े-बड़े महात्माओं के सत्सङ्ग और अनुकरण से अपना ऐश्वर्य बढ़ाते रहें ॥६॥  मे के स्थान पर ऋग् और यजुर्वेद में नः पद है ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ६−(अध्वराय) अ० १।४।१। अध्वन्+रा-क। यद्वा, न+ध्वृ हिंसने-अच्। अध्वर इति यज्ञनाम ध्वरतिर्हिंसाकर्मा तत्प्रतिषेधः-निरु० १।८। मार्गदानाय। अहिंसामयाय व्यवहाराय यज्ञाय। (उषसः) प्रभाताः। (सं नमन्त) छान्दसो लट्। संनमन्ते। प्रह्वीभवन्ति। (दधिक्रावा) आदृगमहनजनः किकिनौ लिट् च। पा० ३।२।१७१। इति डुधाञ् धारणपोषणयोः-कि, स च लिड्वत्। इति दधिः। अन्येभ्योऽपि दृश्यन्ते। पा० ३।२।७५। इति दधि+क्रमु, पादविक्षेपे वा क्रदि आह्वाने, क्रन्द सातत्यशब्दे-वनिप्। विड्वनोरनुनासिकस्यात्। पा० ६।४।४१। इत्यात्वम्। दधिक्रावा=अश्वः-निघ० १।१४। दधत् क्रामतीति वा दधत् क्रन्दतीति वा दधदाकारी भवतीति वा-निरु० २।२७। दधिः, धारयिता सन् क्रामतीति वा क्रन्दतीति वा दधिक्रावा। दधिक्राः। अश्वः। (शुचये) शुद्धाय। प्रमादशून्याय। (पदाय) गमनाय। (अर्वाचीनम्) अर्वाच्-ख। इदानीन्तनम्। नूतनम्। (वसुविदम्) इगुपध०। पा० ३।१।१३५। इति वसु+विद लाभे-क। धनानां लम्भकं प्रापकम्। (भगम्) ऐश्वर्यम्। (मे) मह्यम्। (रथमिव) हनिकुषिनीरमिकाशिभ्यः क्थन्। उ० २।२। इति रमु क्रीडने-क्थन्। यानं यथा। (अश्वाः) घोटाः। (वाजिनः) वज गतौ-घञ्। वाजः=अन्नम्, निघ० २।७। बलम्, निघ० २।९। अत इनिठनौ। पा० ५।२।११५। इति इनि। अन्नवन्तः। बलवन्तः। ज्ञानवन्तः। (आ वहन्तु) आगमयन्तु ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -2657,6 +3104,22 @@ To this our worship may all Dawns incline them, and come to the pure place like 
 <details><summary>Geldner</summary>
 
 Dem Opfer sollen die Morgenröten geneigt sein, wie Dadhikravan der reinen Opferstätte. Sie sollen den Schätzefinder Bhaga zu uns her fahren wie die siegreichen Rosse den Wagen.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+6. The dawns submit themselves (? *sam-nam*) to the sacrifice  
+(*adhvará*), as Dadhikrāvan to the bright place; hitherward let them  
+convey for me Bhaga, acquirer of good things, as vigorous (*vājín*)  
+horses a chariot.
+
+###### Notes
+All the other texts, including Ppp., read *nas* instead of *me* at end  
+of **c**. The comm. renders *sáṁ namanta* by *saṁ gacchantām*, calls  
+*dadhikrāvan* a horse's name, and explains the action of the obscure  
+pāda **b** by *sa yathā śuddhāya gamanāya saṁnaddho bhavati.* The Anukr.  
+appears to sanction the abbreviation *rátham ’va* in **d**.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -2726,17 +3189,6 @@ Zum Opfer mögen sich die Morgenröthen, wie Dadhikra zum hellen Orte wenden; Si
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-May the dawns bow down toward the sacrificial rite,  
-like Dadhikrāvan toward the bright place!  
-May the swift horses bring here to us  
-Bhaga, turned toward us, who finds wealth, like a chariot!
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/07_ashvAvatIrgomatIrna_uShAso.md">
 
@@ -3067,16 +3519,5 @@ Stets mögen uns die Morgenröthen leuchten die schönen, reich an Rossen, Rinde
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-Rich in horses, rich in cattle, rich in heroes,  
-may the auspicious dawns ever shine upon us,  
-yielding ghee, overflowing from every side!  
-Do you always protect us with blessings!
-</details>
-</details>
 </details>
 </div> 

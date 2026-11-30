@@ -1517,6 +1517,14 @@ Desire entered the One in the beginning: It was the earliest seed, of thought th
 Über dieses kam am Anfang das Liebesverlangen, was des Denkens erster Same war. - Im Herzen forschend machten die Weisen durch Nachdenken das Band des Seins im Nichtsein ausfindig.
 </details>
 
+<details><summary>Gemini 3.8 Flash</summary>
+
+controlling all, he sends forth the seasons.  
+Desire arose in the beginning upon that,  
+which was the first seed of mind;  
+sages seeking in their heart with wisdom
+</details>
+
 <details><summary>Grassmann</summary>
 
 Da regte sich zuerst in ihm Begierde, als sich des Geistes erster Same zeigte; Es fanden da das Band des Seins im Nichtsein die Weisen suchend mit des Herzens Einsicht.
@@ -2721,6 +2729,45 @@ Von wannen diese Schöpfung sei gekommen, ob sie geschaffen oder unerschaffen, D
 </div>
 </div>
 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+
+There was neither nonexistence nor existence then;  
+there was neither the realm of space nor the sky beyond.  
+What covered \[it\]? Where? In whose protection?
+
+Was there water, unfathomable and deep?  
+There was neither death nor immortality then;  
+there was no sign of night nor of day.  
+That One breathed, breathless, by its own impulse;  
+other than that there was nothing whatever beyond.  
+Darkness there was, hidden by darkness in the beginning;  
+all this was an unillumined flood.  
+What existed was enveloped by the void;  
+that One arose through the power of heat.  
+Desire arose in the beginning upon that,
+
+which was the first seed of the mind.  
+Sages, searching in the heart with intellect,  
+found the bond of the existent in the nonexistent.  
+Their cord was stretched across:  
+was there a below, was there an above?  
+There were seed-placers, there were powers;  
+impulse was below, offering was above.  
+Who really knows? Who will proclaim here,  
+whence it was born, whence this manifold creation?  
+The gods are on this side of its creation;
+
+then who knows whence it came into being?  
+Whence this manifold creation came into being,  
+whether it fashioned \[itself\] or whether not,  
+he who is its overseer in highest heaven,  
+he indeed knows, or if he does not know.
+</details>
+</details>
+
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/081/04_kiM_svidvanaM.md">
 
 <details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
@@ -3231,6 +3278,13 @@ Was war der Wald, und was war jener Baum doch, aus dem sie Erd' und Himmel schö
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_08-16_nAsadIyam/24_brahma_vanam.md">
 
 <details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details><summary>Gemini 3.8 Flash</summary>
+
+From which they fashioned heaven and earth.  
+Wise men, with mind I declare \[it\] to you:  
+Brahman stood over them, sustaining the worlds.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्म॒ वन॒म्ब्रह्म॒ स वृ॒क्ष आ॑सीत् ॥ 76 ॥  

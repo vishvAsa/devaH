@@ -135,10 +135,104 @@ syāma ← √as- 1 (root)
 अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ॥
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
+अधा॑ व॒यमा॑दित्य व्र॒ते त॒वाना॑गसो॒ अदि॑तये स्याम ॥  
+उदु॑त्त॒मंव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
+अधा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तयेस्याम ॥
+</details>
+
+<details><summary>मूलम् - माध्यन्दिनम्</summary>
+
+उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मँ श्र॑थाय।  
+अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ऽअदि॑तये स्याम ॥१२ ॥
+</details>
+
+<details><summary>मूलम् - तैत्तिरीयम्</summary>
+
+उदु॑त्त॒मव्ँव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मम् [3] वि म॑ध्य॒मँ श्र॑थाय ।  
+
+अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ।
+</details>
+
+<details><summary>मूलम् - मैत्रायणीयम्</summary>
+
+उ᳓द् उत्तमँ᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमँ᳓ वि᳓ मध्यमँ᳓ श्रथाय  
+अ᳓था वय᳓म् आदित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम
+</details>
+
+<details><summary>मूलम् - काठकम्</summary>
+
+उ᳓दुत्तमं᳓ वरुण पा᳓शमस्म᳓द᳓वाधमं᳓ वि᳓ मध्यमँ श्रथाय।  
+अ᳓था वय᳓मादित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 उत् । उ॒त्ऽत॒मम् । व॒रु॒ण॒ । पाश॑म् । अ॒स्मत् । अव॑ । अ॒ध॒मम् । वि । म॒ध्य॒मम् । श्र॒थ॒य॒ ।  
 अथ॑ । व॒यम् । आ॒दि॒त्य॒ । व्र॒ते । तव॑ । अना॑गसः । अदि॑तये । स्या॒म॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+उत्। उ॒त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒य॒थ॒। अध॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। ८८.३।
+</details>
+
+<details><summary>पदपाठः - दयानन्दादि</summary>
+
+उत्। उ॒त्त॒ममित्यु॑त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒था॒य॒। श्र॒थ॒येति॑ श्रथय। अथ॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। १२।
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+उत्। उ॒त्त॒ममित्यु॑त्ऽत॒मम्। व॒रु॒ण॒। पाश॑म्। अ॒स्मत्। अव॑। अ॒ध॒मम्। वि। म॒ध्य॒मम्। श्र॒था॒य॒। श्र॒थ॒येति॑ श्रथय। अथ॑। व॒यम्। आ॒दि॒त्य॒। व्र॒ते। तव॑। अना॑गसः। अदि॑तये। स्या॒म॒। १३।
+</details>
+
+<details><summary>पदपाठः - तैत्तिरीयः</summary>
+
+उदिति॑ । उ॒त्त॒ममित्यु॑त्-त॒मम् । व॒रु॒ण॒ । पाश॑म् । अ॒स्मत् । अवेति॑ । अ॒ध॒मम् । वीति॑ । म॒ध्य॒मम् । श्र॒था॒य॒ ॥ अथ॑ । व॒यम् । आ॒दि॒त्य॒ । व्र॒ते । तव॑ । अना॑गसः । अदि॑तये । स्या॒म॒ ॥
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - काठकम् - 1/36 व्यत्यस्त-स्वराः)</summary>
+
+- उ᳓त् (*MS*-339, *TS*-274, *RV*-293, *TB*-176, *TK*-6, *AV*-293, *SB-M*-684, *SB-K*-667, *VS-M*-114, *VS-K*-85)
+- उत्तम᳓म् (*MS*-28/67, *TS*-17/62, *RV*-21/39, *TB*-15/33, *TK*-0/1, *AV*-20/42, *SB-M*-68/173, *SB-K*-68/164, *VS-M*-16/24, *VS-K*-11/24)
+- वरुण (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-36, *TS*-17, *RV*-58, *TB*-6, *TK*-1, *AV*-27, *SB-M*-8, *SB-K*-7, *VS-M*-8, *VS-K*-10)
+- पा᳓शम् (*MS*-6/49, *TS*-8/26, *RV*-3/10, *TB*-2/12, *TK*-0/1, *AV*-5/96, *SB-M*-5/16, *SB-K*-3/14, *VS-M*-2/9, *VS-K*-3/9)
+- अस्म᳓त् (*MS*-33/641, *TS*-31/565, *RV*-75/1308, *TB*-6/270, *TK*-0/66, *AV*-57/1252, *SB-M*-18/723, *SB-K*-16/728, *VS-M*-19/315, *VS-K*-22/274)
+- अ᳓व (*MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
+- अधम᳓न् (*TS*-2, *RV*-2, *AV*-10, *SB-M*-2, *SB-K*-1, *VS-M*-2, *VS-K*-3, *MS*-2)
+- वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
+- मध्यमम् → **मध्यम᳓म्** (स्वर-लोपः, *MS*-4/22, *TS*-4/17, *RV*-5/19, *TB*-2/5, *TK*-0/1, *AV*-4/10, *SB-M*-13/73, *SB-K*-17/64, *VS-M*-1/4, *VS-K*-2/6)
+- श्रथाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *TS*-2, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- अ᳓था (*MS*-21, *TS*-4, *TB*-1, *SB-M*-3, *SB-K*-8, *VS-K*-2)
+- वय᳓म् (*MS*-120/641, *TS*-88/565, *RV*-297/1308, *TB*-54/270, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-67/315, *VS-K*-53/274)
+- आदित्य (अपादादिः आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *MS*-4, *TS*-6, *RV*-4, *TB*-2, *TK*-13, *AV*-7, *SB-M*-2, *SB-K*-344, *VS-M*-4, *VS-K*-5)
+- व्रते᳓ (*MS*-5/72, *TS*-5/49, *RV*-21/100, *TB*-7/23, *TK*-0/1, *AV*-9/29, *SB-M*-5/89, *SB-K*-6/78, *VS-M*-4/13, *VS-K*-6/15)
+- त᳓व (*MS*-53/382, *TS*-50/313, *RV*-256/1488, *TB*-13/152, *TK*-0/39, *AV*-92/628, *SB-M*-41/387, *SB-K*-34/387, *VS-M*-34/216, *VS-K*-27/180)
+- अ᳓नागसः (*MS*-5/7, *TS*-3/4, *RV*-13/16, *AV*-6/8, *SB-M*-3, *SB-K*-2, *VS-M*-2/4, *VS-K*-4/5)
+- अ᳓दितये (*MS*-3/128, *TS*-2/95, *RV*-7/155, *TB*-1/43, *TK*-0/2, *AV*-5/48, *SB-M*-2/100, *SB-K*-3/87, *VS-M*-2/63, *VS-K*-4/79)
+- स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-28, *RV*-113, *TB*-9, *TK*-5, *AV*-47, *SB-M*-17, *SB-K*-13, *VS-M*-21, *VS-K*-18)
+
+- उ᳓त् (*MS*-339, *TS*-274, *RV*-293, *TB*-176, *TK*-6, *AV*-293, *SB-M*-684, *SB-K*-667, *VS-M*-114, *VS-K*-85)
+- उत्तम᳓म् (*MS*-28/67, *TS*-17/62, *RV*-21/39, *TB*-15/33, *TK*-0/1, *AV*-20/42, *SB-M*-68/173, *SB-K*-68/164, *VS-M*-16/24, *VS-K*-11/24)
+- वरुण (अपादादौ आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९)
+- पा᳓शम् (*MS*-6/49, *TS*-8/26, *RV*-3/10, *TB*-2/12, *TK*-0/1, *AV*-5/96, *SB-M*-5/16, *SB-K*-3/14, *VS-M*-2/9, *VS-K*-3/9)
+- अस्म᳓त् (*MS*-33/641, *TS*-31/565, *RV*-75/1308, *TB*-6/270, *TK*-0/66, *AV*-57/1252, *SB-M*-18/723, *SB-K*-16/728, *VS-M*-19/315, *VS-K*-22/274)
+- अ᳓व (*Whitney*, *MS*-474, *TS*-497, *RV*-217, *TB*-363, *TK*-2, *AV*-114, *SB-M*-594, *SB-K*-561, *VS-M*-42, *VS-K*-39)
+- अधम᳓न् (समानान्तर-पाठः (MS), *TS*-2, *RV*-2, *AV*-10, *SB-M*-2, *SB-K*-1, *VS-M*-2, *VS-K*-3, *MS*-2)
+- वि᳓ (*MS*-527, *TS*-379, *RV*-952, *TB*-188, *TK*-7, *AV*-458, *SB-M*-591, *SB-K*-637, *VS-M*-142, *VS-K*-127)
+- मध्यम᳓म् (*MS*-4/22, *TS*-4/17, *RV*-5/19, *TB*-2/5, *TK*-0/1, *AV*-4/10, *SB-M*-13/73, *SB-K*-17/64, *VS-M*-1/4, *VS-K*-2/6)
+- श्रथाय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-1, *TS*-2, *SB-M*-1, *SB-K*-1, *VS-M*-1, *VS-K*-1)
+- अ᳓था (*MS*-21, *TS*-4, *TB*-1, *SB-M*-3, *SB-K*-8, *VS-K*-2)
+- वय᳓म् (*MW*, *MS*-120/641, *TS*-88/565, *RV*-297/1308, *TB*-54/270, *TK*-6/66, *AV*-196/1252, *SB-M*-112/723, *SB-K*-104/728, *VS-M*-67/315, *VS-K*-53/274)
+- आदित्य᳓ (*MS*-141, *TS*-7/9, *RV*-37, *TB*-85, *TK*-13, *AV*-49, *SB-M*-1/13, *SB-K*-5/11, *VS-M*-24, *VS-K*-35)
+- व्रते᳓ (*MS*-5/72, *TS*-5/49, *RV*-21/100, *TB*-7/23, *TK*-0/1, *AV*-9/29, *SB-M*-5/89, *SB-K*-6/78, *VS-M*-4/13, *VS-K*-6/15)
+- त᳓व (*MS*-53/382, *TS*-50/313, *RV*-256/1488, *TB*-13/152, *TK*-0/39, *AV*-92/628, *SB-M*-41/387, *SB-K*-34/387, *VS-M*-34/216, *VS-K*-27/180)
+- अ᳓नागसः (*MS*-5/7, *TS*-3/4, *RV*-13/16, *AV*-6/8, *SB-M*-3, *SB-K*-2, *VS-M*-2/4, *VS-K*-4/5)
+- अ᳓दितये (*MS*-3/128, *TS*-2/95, *RV*-7/155, *TB*-1/43, *TK*-0/2, *AV*-5/48, *SB-M*-2/100, *SB-K*-3/87, *VS-M*-2/63, *VS-K*-4/79)
+- स्याम (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *MS*-30, *TS*-28, *RV*-113, *TB*-9, *TK*-5, *AV*-47, *SB-M*-17, *SB-K*-13, *VS-M*-21, *VS-K*-18)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -279,6 +373,86 @@ _______________
 हे वरुण उत्तमं उत्तमफलप्राप्तिहेतुं ऊर्ध्वकर्षणं वा पाशं कर्मपाशं अस्मत्त उच्छ्रथाय ऊर्ध्वमुत्क्षिप्य उत्कृष्य नाशय । अधमं निकृष्टफलप्राप्तिहेतुं अधःपतनहेतुं वा कर्मपाशमवश्रथय अधस्तादपकृष्य नाशय । मध्यमं पाशं विश्रथय विष्वङ्नाना विकृष्य नाशय । अथैवं त्वया कृते वयमनागसः क्षालितसर्वकर्माणः तव व्रते कर्मणि उपासनात्मनि स्याम अदितये अखण्डितैश्वर्याय हे आदित्य देवानामादिभूत अदितेर्वा अपत्येति ॥
 </details>
 
+<details><summary>उवट-टीका</summary>
+
+पाशान् विमुञ्चति।  
+उद् उत्तमम् वारुणी त्रिष्टुप्।  
+उद् इत्य् अयम् उपसर्गः श्रथायेत्य् अनेन संबध्यते।  
+हे वरुण, उत्तमं पाशम् उच्छ्रथय।  
+‘श्रथ शैथिल्ये’।  
+श्लथीकृत्योर्ध्वं नय।  
+[[अस्मतस्मत्तः|अस्मद् अस्मत्तः]] अवाधमम् अधमं च पाशम् अवाचीनं श्लथय।  
+वि मध्यमं स्थान-स्थितम् एव विश्लथय मध्यमम्।  
+अथैवं कृते सति वयं हे आदित्य अदितेः पुत्र, व्रते तव कर्मणि वर्तमानाः अनागसः अनपराधाः अदितये अदीनतायै स्याम भवेम॥ १२॥
+</details>
+
+<details><summary>महीधर-टीका</summary>
+
+रुक्म-पाश-शिक्य-पाशौ गलाद् ऊर्ध्व-मार्गेण निष्कासयतीति सूत्रार्थः।  
+वरुण-देवत्या त्रिष्टुप् शुनःशेप-दृष्टा।  
+उद् इत्य् उपसर्गो ऽव वि एताव् अपि श्रथयेत्य् अनेन संबध्यते।  
+हे वरुण, उत्तमम् उत्तमाङ्गे शिरसि स्थापितं त्वदीयं पाशम् [[अस्मतस्मत्तः|अस्मद् अस्मत्तः]] [[सकाशातुत्|सकाशाद् उत्]] श्रथय उत्कृष्य विनाशय।  
+अधमम् अधमाङ्गे पाद-प्रदेशे स्थापितं त्वत्-पाशम् अवश्रथय अवकृष्यास्मत्तो विनाशय।  
+मध्यमं मध्यम-प्रदेशे स्थितं पाशं विश्रथय विच्छेदय।  
+‘श्रथ [[बध्ने|बन्धने]]’ [[मित्वाण्णिचि|मित्त्वाण् णिचि]] ह्रस्वः लोटि मध्यमैक-वचने रूपम्।  
+श्रथायेति संहितायां दीर्घश् छान्दसः।  
+यद् वा श्रथ क्र्यादिः लोटि मध्यमैक-वचने [[ऽछन्दसि|‘छन्दसि]] शायज् अपि’ [[(पा॰ ३। १.८४)|(पा॰ ३। १। ८४)]] इति श्ना-प्रत्ययस्य शायज्-आदेशे श्रथायेति रूपम्।  
+अथ पाश-त्रय-विनाशानन्तरं हे आदित्य अदिति-पुत्र, वरुण अनागसः अनपराधा निष्पापास् तव व्रते कर्मणि वर्तमानाः सन्तो वयम् अदितये अदीनतायै स्याम अखण्डितत्वाय योग्या भवेम।  
+अथा इत्य् अत्र ‘निपातस्य च’ (पा॰ ६। ३। १३६) इति दीर्घः॥ १२॥
+</details>
+
+<details><summary>सायण-टीका</summary>
+
+हे वरुणोत्तममुत्तमाङ्गे शिरसि स्थापितं त्वदीयं पाशमु(मस्मदस्मत्त उ) त्कृष्य श्रथाय विनाशय ।   अधममधमाङ्गे स्थापितं पादप्रदेशे स्थापितं पाशमवकृष्य विनाशय ।   मध्यमप्रदेशे स्थापितं पाशं विच्छेदय ।   अथ पाशत्रयमिन, शानन्तरं हे आदित्य सूर्यसदृश वरुण वयमनागसः पापरहिताः सन्तस्तव व्रते त्वदीये कर्मणि अदितयेऽखण्डितत्वाय स्याम योग्या भवेम ।  
+अनेन मन्त्रेण शिक्यपाशोन्मोकमभिप्रेत्य मन्त्रगतस्य व णपाशस्य प्रसंङ्गं दर्शयति—
+“शुनःशेषमाजीगर्ति वरुणोऽगृह्णात्स एतां वरुणीमपश्यत्तया वै स आत्मानं वरुणापाशादमुञ्चद्रुणो वा एतं गृह्णाति य उखां प्रतिमुञ्चत उदुत्तमं   १८६४ वरुणपाशमस्मदित्याइऽऽत्मानमेवैतया वरुणपाशान्मुञ्चति” [सं. का. ५ प्र. २ अ. १] इति।  
+शुनःशेषो नाम ऋषिः स चाजीगर्तस्य पुत्रस्तं कदाचिद्वरुणोगृह्णाद्गहीत वान् वरुणगृहीतत्वं च जलोदरव्याधिनाऽभिव्यज्यते ।   स च शुनःशेषस्त त्परि हारायोदुत्तममित्येतां वारुणीमृचमपश्यत् ।   ततस्तयैवर्चा स शुनःशेषः स्वात्मानं पाशान्मोचितवान् ।   अतोऽत्रापि यो यजमान उखां प्रतिमुञ्चते योऽयं वरुण गृहीतः संस्तत्परिहारायोदुत्तममित्यनया शिक्यपाशमुन्मुच्य तन्मन्त्रप्रसादेन वरुण पाशान्मुक्तो भवति ।
+</details>
+
+<details><summary>Schroeder - टिप्पणी</summary>
+
+- **[610_9]** Dieser Vers findet sich so, d. h. vollständig gegeben, in Brl und G; desgl. W 1, ohne Accent. In Ch dagegen nur der Anfang उदुत्तमम्॥ vgl, RV 1, 24, 15. (This verse is found thus, i.e., given in full, in Brl and G; likewise W 1, without accent. In Ch, on the other hand, only the beginning उदुत्तमम्॥; cf. RV 1, 24, 15.)
+</details>
+
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- वरुणः
+- शुनःशेपः
+- त्रिष्टुप्
+- पाशमोचन सूक्त  
+- त्रिष्टुप्
+- यम, मन्त्रोक्त
+- अथर्वा
+- पितृमेध सूक्त
+
+- वरुणो देवता
+- शुनःशेप ऋषिः
+- विराडार्षी त्रिष्टुप्
+- धैवतः
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+ईश्वर के नियम का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वरुण) हे स्वीकार करने योग्य ईश्वर ! (अस्मत्) हमसे (उत्तमम्) ऊँचेवाले (पाशम्) पाश को (उत्) ऊपर से, (अधमम्) नीचेवाले को (अव) नीचे से, और (मध्यमम्) बीचवाले को (वि) विविध प्रकार से (श्रथाय) खोल दे। (आदित्य) हे सर्वत्र प्रकाशमान वा अखण्डनीय जगदीश्वर ! (अध) फिर (वयम्) हम लोग (ते) तेरे (व्रते) वरणीय नियम में (अदितये) अदीना पृथिवी के [राज्य के] लिये (अनागसः) निरपराधी (स्याम) होवें ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  मनुष्य परमेश्वर की आज्ञा का यथावत् पालन करके धर्माचरण से भूत, भविष्यत् और वर्तमान क्लेशों को अलग करके सदा सुखी रहें ॥३॥ यह मन्त्र ऋग्वेद में है। १।२४।१५। और यजु० १२।१२। और अथर्ववेद में भी है−१८।४।६९ ॥  
+भावार्थभाषाः -  मनुष्य परमेश्वर कीआज्ञा का यथावत् पालन कर के धर्माचरण से भूत, भविष्यत्, और वर्तमान क्लेशों कोअलग कर के सदा सुखी रहें ॥६९॥यह मन्त्र ऊपर आ चुका है-अ० ७।८३।३ ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(उत्) ऊर्ध्वम्। उत्कृष्य (उत्तमम्) ऊर्ध्वस्थिम् (पाशम्) बन्धनम् (अस्मत्) अस्मत्तः (अव) अधस्तात्। अवकृष्य (अधमम्) नीचस्थम् (वि) विविधम् (मध्यमम्) मध्यस्थम् (श्रथाय) श्रथ दौर्बल्ये, चुरादिः, छान्दसो दीर्घः। शिथीलीकुरु। विमोचय (अध) अथ। अनन्तरम् (आदित्य) अ० १।९।१। आ+दीपी दीप्तौ-यक्। यद्वा। नञ्−दो अव खण्डने-क्तिन्, ततो ण्य प्रत्ययः। सर्वतः प्रकाशमान। अदितिरखण्डनं यस्यास्ति आदित्यः। हे अखण्डनीय (व्रते) वरणीये नियमे (तव) (अनागसः) अ० ७।७।१। अनपराधिनः। (अदितये) अ० २।२८।४। अदीनायै पृथिव्यै, तद्राज्याय (स्याम) भवेम ॥  
+टिप्पणी:   ६९-अयं मन्त्रोव्याख्यातः-अ० ७।८३।३ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -316,6 +490,72 @@ Be guiltless before Aditi.
 <details><summary>Geldner</summary>
 
 Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die mittlere auf! Dann wollen wir, Sohn der Aditi, in deinem Dienste vor Aditi sündlos sein.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
+lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
+be guiltless unto Aditi.
+
+###### Notes
+The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
+(i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
+i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
+**c** instead of our *ádhā* (the comm. has *atha*), and SV. and MB.  
+further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
+in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
+verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
+###### Translation
+69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
+the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
+guiltless unto Aditi.
+
+###### Notes
+The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
+⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
+notices the repetition, yet goes on to give a full explication. In Kāuś.  
+(82. 8), it is used in the ceremony of the first day after cremation  
+(next before 3. 56), with the direction *iti jyeṣṭhaḥ*, apparently  
+implying that "the oldest" son of the deceased pours water on the  
+attendants; the comm. says that with this verse, immediately after the  
+cremation, all the Brahmans should take a bath (*snānaṁ kuryuḥ*).
+</details>
+
+<details><summary>Griffith (शौनकम्)</summary>
+
+Loosen the bonds, O Varuna, that hold us, loosen the bond. above, between, and under. So before Aditi may we be sinless under thy favouring auspices, Aditya!  
+Loosen, O Varuna, the bond that binds us; loosen the bond above, between, and under. Then under thy protection, O Aditya, may we be sinless and restored to freedom.
+</details>
+
+<details><summary>Griffith (माध्यन्दिनम्)</summary>
+
+Varuna, from the upmost bond release us, let down the lowest and remove the midmost. So in thy holy law may we made sinless belong to Aditi, O thou Âditya.
+</details>
+
+<details><summary>Gemini 3.8 Flash</summary>
+
+Loosen upward the highest noose from us, O Varuṇa, downward the lowest, away the middle one!  
+Then, O Āditya, in your vow may we be sinless for Aditi!
+</details>
+
+<details><summary>Gemini 3.8 Flash (मैत्रायणीयम्)</summary>
+
+Loosen the uppermost bond from us, O Varuṇa, [loosen] down the lowest, loosen apart the middle one;  
+then may we, O Āditya, in your ordinance, be sinless for Aditi!
+</details>
+
+<details><summary>Gemini 3.8 Flash (काठकम्)</summary>
+
+Loosen the uppermost bond from us, O Varuṇa, the lowest downward, the middle one apart!  
+Then may we, O Āditya, in your observance, be guiltless before Aditi!
+
+Untie the highest fetter from us, o Varuṇa, the lowest, loosen the middle one;  
+then may we, o Āditya, in your vow, be sinless for Aditi.
+
+Loosen the highest bond from us, O Varuṇa, [loosen] down the lowest, cast apart the middle one!  
+Then, O Āditya, in your ordinance, guiltless before Aditi, may we remain!
 </details>
 
 <details><summary>Grassmann</summary>
@@ -380,14 +620,6 @@ O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchs
 </details>
 </details>
 </div>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Gemini 3.8 Flash</summary>
-
-may the goddess Aditi, unassailed, help \[us\];
-</details>
-</details>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/08_anasi_sthApanam/astabhnAd_dyAm.md">
 
@@ -511,6 +743,12 @@ vratā́ni ← vratá- (nominal stem)
 आ᳓सीदद्वि᳓श्वा भु᳓वनानि सम्रा᳓ड् विश्वे᳓त्ता᳓नि व᳓रुणस्य व्रता᳓नि
 </details>
 
+<details><summary>मूलम् - काण्वम्</summary>
+
+अस्त॑भ्ना॒द्द्यामृ॑ष॒भो अ॒न्तरि॑क्ष॒ममि॑मीत वरि॒माणं॑ पृथि॒व्याः । 
+आसी॑द॒द्विश्वा॒ भुव॑नानि स॒म्राड्विश्वेत्तानि॒ वरु॑णस्य व्र॒तानि॑ ॥१॥ ४२
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 अस्त॑भ्नात् । द्याम् । असु॑रः । वि॒श्वऽवे॑दाः । अमि॑मीत । व॒रि॒माण॑म् । पृ॒थि॒व्याः ।  
@@ -544,6 +782,11 @@ vratā́ni ← vratá- (nominal stem)
 - ता᳓नि
 - व᳓रुणस्य
 - व्रता᳓नि
+</details>
+
+<details><summary>पदपाठः - काण्वः</summary>
+
+अस्त॑भ्नात्। द्याम्। वृ॒ष॒भः। अ॒न्तरिक्ष॑म्। अमि॑मीत। व॒रि॒माण॑म्। पृ॒थि॒व्याः। आ। अ॒सी॒द॒त्। विश्वा॑। भुव॑नानि। स॒म्राडिति॑ स॒म्ऽराट्। विश्वा॑। इत्। तानि॑। वरु॑णस्य। व्र॒तानि॑। १।
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -704,6 +947,31 @@ _________
 - **[15_14]** Ch यदेतशोभिरो°
 </details>
 
+<details><summary>सायण-टीका (काण्वी)</summary>
+
+कात्यायनः अस्तभ्नाद् [[उग्राम्|द्याम्]] इति सोमम् आलभ्य वाचयति" ([[काश्री|काश्रौ]] ७.९.८) इति ।  
+पाठस् तु - अस्तभ्नाद् [[उद्यामृषभो|द्याम् ऋषभो]] [[अन्तरि-क्षममिमीत|अन्तरिक्षम् अमिमीत]] वरिमाणं [[पृथिग्याः|पृथिव्याः]] । आसीदद् विश्वा भुवनानि [[सम्राविश्वेत्|सम्राड् विश्वेत्]] तानि वरुणस्य व्रतानि' इति ।  
+'ऋषभः श्रेष्ठः सोमः 'द्याम् अस्तभ्नात् द्यु-लोको यथा न पतति तथा स्वकीयया आज्ञया स्तम्भनं चकार ।  
+तथा 'अन्तरिक्षम् अस्तभ्नात् ।  
+तथा 'पृथिव्याः वरिमाणं भूमेर् वरिष्ठत्वं सर्वेभ्यो भूतेभ्यो ऽधिक-श्रेष्ठत्वम् 'अमिमीत निर्मितवान् ।  
+तयोः 'सम्राट् सम्यग् राजमानः 'विश्वा विश्वानि सर्वाणि 'भुवनानि 'आऽसीदत् सर्वान् लोकान् व्याप्तवान् ।  
+इत् [[इत्य-मुक्तेन|इत्थम् उक्तेन]] प्रकारेण तानि द्यु-लोक-स्तम्भनादीनि विश्वा सर्वाणि वरुणस्य सर्वावरण-सामर्थ्य-युक्तस्य सोमस्य व्रतानि व्रतवन्-नियतानि कर्माणि सर्वदा तानि करोतीत्य् अर्थः ॥ १ ॥
+</details>
+
+<details><summary>आनन्दबोध-टीका</summary>
+
+भा दीप्तौ ।  
+जगद्-विरोधिन ऋषन् विहिंसन् स्वात्मानं भासयतीति ऋषभः श्रेष्ठश् च यः द्यां [[बुढोकम्|द्यु-लोकम्]] [[अस्तम्नात्|अस्तभ्नात्]], अत्रैव तिष्ठेत्य् आज्ञया स्तम्भितवान्, यश् च 'अन्तरिक्षम् अस्तभ्नात् ।  
+'अमिमीत वरिमाणं पृथिव्याः' ।  
+'वरिमाणं वरिष्ठत्वं सर्व-भूतेभ्यो ऽधिकतमत्वं च 'अमिमीत यो निर्मितवान् [[!|।]]  
+'आऽसीदत् 'विश्वा भुवनानि भोग-स्थानानि यः आसीदत् आसादितवान् ।  
+सम्राट् 'विश्वा 'इत् 'तानि, इत् एवार्थे, सर्वाणि तानि भूतानि च यः अमिमीत निर्मितवान् स एव सम्राट् ।  
+सम्यग्-राजत इति सम्राट् ।  
+स्वतन्त्रः परमानन्द-रूपो वरुणः ।  
+वरणात् वरुणः ।  
+अस्य 'वरुणस्य तानि व्रतानि सर्वाणि कर्माणि ॥ १ ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -747,6 +1015,11 @@ he sat down over all worlds as sovereign ruler: all these are the ordinances of 
 <details><summary>Geldner</summary>
 
 Der allwissende Asura hat den Himmel gestützt und die Ausdehnung der Erde abgemessen. Alle Welten nahm der Oberkönig in Besitz. All dies sind Varuna´s Obliegenheiten.
+</details>
+
+<details><summary>Griffith (काण्वम्)</summary>
+
+The Bull hath propped the sky and air's mid-region, the compass of the broad earth hath he measured. He, King Supreme, approached all living creatures. Truly all these are Varuna's ordinances.
 </details>
 
 <details><summary>Grassmann</summary>
@@ -933,10 +1206,56 @@ tásmāt ← sá- ~ tá- (pronoun)
 अ᳓चित्ती य᳓त् त᳓व ध᳓र्मा युयोपिम᳓ मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः
 </details>
 
+<details><summary>मूलम् - शौनकम्</summary>
+
+यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चर॑न्ति।  
+अचि॑त्त्या॒ चेत्तव॒ धर्मं॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
+</details>
+
+<details><summary>मूलम् - पैप्पलादम् (GR)</summary>
+
+यत् किञ् चेदं वरुण दैव्ये जने  
+अभिद्रोहं मनुष्याश् चरन्ति ।  
+अति चेत् तव धर्मा युयोपिम  
+मा नस् तस्माद् एनसो देव रीरिषः ॥
+</details>
+
 <details><summary>पद-पाठः</summary>
 
 यत् । किम् । च॒ । इ॒दम् । व॒रु॒ण॒ । दैव्ये॑ । जने॑ । अ॒भि॒ऽद्रो॒हम् । म॒नु॒ष्याः॑ । चरा॑मसि ।  
 अचि॑त्ती । यत् । तव॑ । धर्म॑ । यु॒यो॒पि॒म । मा । नः॒ । तस्मा॑त् । एन॑सः । दे॒व॒ । रि॒रि॒षः॒ ॥
+</details>
+
+<details><summary>पदपाठः - शौनकः</summary>
+
+यत्। किम्। च॒। इ॒दम्। व॒रु॒ण॒। दैव्ये॑। जने॑। अ॒भि॒ऽद्रो॒हम्। म॒नु॒ष्याः᳡। चर॑न्ति। अचि॑त्त्या। च॒। इत्। तव॑। धर्म॑। यु॒यो॒पि॒म। मा। नः॒। तस्मा॑त्। एन॑सः। दे॒व॒। री॒रि॒षः॒। ५१.३।
+</details>
+
+<details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
+
+(Non-differing pada-s from the almost identical AV-6.51.3)
+
+- य᳓त्
+- कि᳓ञ् (*TS*-1, *SB-M*-1)
+- च
+- इद᳓म्
+- वरुण
+- दै᳓व्ये
+- ज᳓ने
+- अभि-द्रोह᳓म्
+- मनुष्याः᳙
+- च᳓रन्ति
+- अ᳓ति (*TS*-75, *RV*-189, *TB*-72, *TK*-9, *AV*-103, *SB-M*-332, *SB-K*-394, *VS-K*-4, *KS*-14, *MS*-136)
+- चे᳓त् (*TB*-2, *SB-M*-24, *SB-K*-31, *KS*-1, *MS*-4)
+- त᳓व
+- धर्मा᳓ (*RV*-1, *AV*-2/5, *SB-M*-0/4, *SB-K*-0/5, *KS*-0/1)
+- युयोपिम᳓
+- मा᳓
+- नः
+- त᳓स्मात्
+- ए᳓नसः
+- देव
+- रीरिषः
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1094,6 +1413,34 @@ _________
 - **[367_1]** cf, RV 7, 89, 5.
 </details>
 
+<details><summary>अधिमन्त्रम् (VC - शौनकम्)</summary>
+
+- वरुणः
+- शन्ताति
+- जगती
+- एनोनाशन सूक्त
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - विषयः</summary>
+
+द्रोह के नाश का उपदेश।
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
+
+पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
+
+भावार्थभाषाः -  यदि मनुष्य अज्ञान से कोई पाप कर्म करें तो वे दण्डरूप प्रायश्चित्त, अनुताप आदि करके धर्म आचरण में सदा प्रवृत्त रहें ॥३॥   यह मन्त्र कुछ भेद से ऋग्वेद में है−म० ७।८९।५।  इति पञ्चमोऽनुवाकः ॥
+</details>
+
+<details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पादटिप्पनी</summary>
+
+टिप्पणी:   ३−(यत्) (किम् च इदम्) किञ्चिदपि (वरुण) हे अत्युत्तम परमेश्वर (दैव्ये) अ० २।२।२। देवेषु विद्वत्सु जाते विदुषि (जने) मनुष्ये (अभिद्रोहम्) अपराधम् (मनुष्याः) पुरुषाः (चरन्ति) अनुतिष्ठन्ति (अचित्त्या) अ० ५।१७।१२। अज्ञानेन (च) (इत्) अपि (धर्म) सर्वधातुभ्यो मनिन्। उ० ४।१४५। इति धृ धारणे−मनिन्। धारणसामर्थ्यम्। नियमम् (युयोपिम) युप विमोहने−लिट्। विमोहितवन्तः। नाशितवन्तः (न) अस्मान् (तस्मात्) (एनसः) अ० २।१०।८। पापात् (देव) हे प्रकाशमय परमात्मन् (मा रीरिषः) रिष हिंसायाम्, ण्यन्ताद् माङि लुङि चङि रूपम्। मा हिंसीः ॥
+</details>
+
 <details><summary>Wilson</summary>
 
 _________
@@ -1139,6 +1486,25 @@ What cheatings they have done, like gamblers,
 <details><summary>Geldner</summary>
 
 Was wir Menschen auch als Frevel am göttlichen Volke hier begehen, o Varuna, wenn wir unwissentlich deine Gesetze gestört haben, so sollst du um dieser Sünde willen uns nicht zu Schaden bringen, o Gott.
+</details>
+
+<details><summary>Whitney</summary>
+
+###### Translation
+3. Whatever, O Varuṇa, that is hateful to the people of the gods human  
+beings practise here, if without intention we have obstructed thine  
+ordinances (*dhármān*), do not, O god, harm us for that sin.
+
+###### Notes
+The verse is RV. vii. 89. 5, which, however, reads at end of **b**  
+*cárāmasi*, and at beginning of **c** *ácittī yát táva* etc. TS. (iii.  
+4. 11⁶) and MS. (iv. 12. 6) agree precisely with RV.  
+  
+The fifth *anuvāka*, 10 hymns with 30 verses, ends here; the Anukr.  
+quotation, *pan̄cama*, has to be combined with that to the next  
+*anuvāka*.  
+  
+Here ends also the thirteenth *prapāṭhaka*.
 </details>
 
 <details><summary>Grassmann</summary>
