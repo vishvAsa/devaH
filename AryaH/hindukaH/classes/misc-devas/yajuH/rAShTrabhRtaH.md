@@ -106,9 +106,22 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 ऋ॒ता॒षा॒ट्। ऋ॒तधा॒मेत्यृ॒तऽधा॑मा। अ॒ग्निः। ग॒न्ध॒र्वः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ऋताषाट्
+- ऋत᳓-धामा (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- गन्धर्वः᳓
+</details>
+
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 ऋ॒ता॒षाट् । ऋ॒तधा॒मेत्यृ॒त-धा॒मा॒ । अ॒ग्निः । ग॒न्ध॒र्वः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- ऋताषा᳓ट्
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -139,7 +152,7 @@ Conquering by truth, truth-aboded Agni is the Gandharva;
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०१ तस्यौषधयोऽप्सरस</summary>
 
 त᳓स्यौ᳓षधयोऽप्सर᳓स ऊ᳓र्जो ना᳓म।
 </details>
@@ -167,7 +180,7 @@ his Apsarases are the plants, called strength;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०२ स इदम्</summary>
 
 स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु।
 </details>
@@ -197,7 +210,7 @@ may he protect this holy power, this lordly power;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०३ ता इदम्</summary>
 
 ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु।
 </details>
@@ -225,7 +238,7 @@ may they protect this holy power, this lordly power;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०४ तस्मै स्वाहा</summary>
 
 त᳓स्मै स्वा᳓हा । ता᳓भ्यः स्वा᳓हा ।
 </details>
@@ -263,7 +276,7 @@ to him hail! To them hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०५ सँहितो</summary>
 
 सँहितो᳓ विश्व᳓-सामा सू᳓र्यो गन्धर्व᳓स्  
 त᳓स्य म᳓रीचयोऽप्सर᳓स आयु᳓वो  [+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
@@ -303,7 +316,7 @@ The compact, possessing all the Samans, the sun is the Gandharva, his Apsarases 
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०६ सुषुम्नस्</summary>
 
 सु-षुम्न᳓स् सू᳓र्य-रश्मिश् चन्द्र᳓मा गन्धर्वः᳓,
 </details>
@@ -338,7 +351,7 @@ The all-blessed, sun-rayed Candramas is the Gandharva;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०७ तस्य</summary>
 
 त᳓स्य न᳓क्षत्राण्य् अप्सर᳓सो बेकु᳓रयो \[+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
 </details>
@@ -379,7 +392,7 @@ his Apsarases are the Naksatras, (called) the bright, &c.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०८ भुज्युस्सुपर्णो</summary>
 
 भुज्यु᳓स्सुपर्णो᳓ यज्ञो᳓ गन्धर्व᳓स्,   
 त᳓स्य द᳓क्षिणा अप्सर᳓सस् स्तवा᳓ [+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
@@ -417,7 +430,7 @@ The active, the winged sacrifice is the Gandharva, his Apsarases are the sacrifi
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ०९ प्रजापतिर्विश्वकर्मा</summary>
 
 प्रजा᳓पतिर्विश्व᳓कर्मा  म᳓नो [19] गन्धर्वः᳓,
 </details>
@@ -445,7 +458,7 @@ Prajapati, all-creator, the mind [1], is the Gandharva;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १० तस्यर्क्सामान्य्</summary>
 
 त᳓स्यर्क्सामा᳓न्य् अप्सर᳓सो व᳓ह्नयो \[+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
 </details>
@@ -514,6 +527,14 @@ the vigorous, all-encompassing Wind is the Gandharva;
 इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- इषिरः᳓
+- विश्व᳓व्यचाः
+- वा᳓तः (उणा॰ ३.८६ तन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- गन्धर्वः᳓
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 इ॒षि॒रः। वि॒श्वव्य॑चाः। वातः॑। ग॒न्ध॒र्वः।
@@ -522,6 +543,11 @@ the vigorous, all-encompassing Wind is the Gandharva;
 <details><summary>पदपाठः - तैत्तिरीयः</summary>
 
 इ॒षि॒रः । वि॒श्वव्य॑चा॒ इति॑ वि॒श्व-व्य॒चाः॒ । वातः॑ । ग॒न्ध॒र्वः ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - तैत्तिरीयः</summary>
+
+- विश्व᳓-व्यचाः (बहुव्रीहौ विश्वं संज्ञायाम् पा॰ ६.२.१०६)
 </details>
 
 <details><summary>उवट-टीका</summary>
@@ -555,7 +581,7 @@ the vigorous, all-encompassing Wind is the Gandharva;
 </details>
 </div>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - ११ तस्यापोऽप्सरसो</summary>
 
 त᳓स्या᳓पोऽप्सर᳓सो मुदा᳓ [+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
 </details>
@@ -583,14 +609,10 @@ his Apsarases are the waters, (called) delights, &c.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-भु᳓वनस्य-पते य᳓स्य त उप᳓रि गृहा᳓ इह᳓ च ।   
-स᳓ नो रास्वा᳓ज्यानिँ+++(=अहानिं)+++ राय᳓स्-पो᳓षँ सुवी᳓र्यँ सव्ँवत्सरी᳓णाँ स्वस्ति᳓म् ।
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/07_rAShTrabhRnmantrAH/12_bhuvanasyapate_yasya_ta.md">
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
 <details><summary>Keith</summary>
 
 O lord of the world, thou who hast houses above and here, do thou give us increase of wealth, unfailing, rich in heroes, prosperity abiding through the year.
@@ -625,7 +647,7 @@ O lord of the world, thou who hast houses above and here, do thou give us increa
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १२ परमेष्ठ्य्</summary>
 
 परमेष्ठ्य् अ᳓धिपतिर् मृत्यु᳓र् गन्धर्वः᳓,
 </details>
@@ -653,7 +675,7 @@ The supreme ruler, the overlord, death is the Gandharva;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १३ तस्य</summary>
 
 त᳓स्य वि᳓श्वमप्सर᳓सो भु᳓वः   [+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
 </details>
@@ -689,7 +711,7 @@ his Apsarases are the whole (world), (called) the worlds, &c.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १४ सुक्षितिस्सुभूतिर्भद्रकृत्सुवर्वान्</summary>
 
 सुक्षिति᳓स्सु᳓भूतिर्भद्रकृ᳓त्सु᳓वर्वान् ,   पर्ज᳓न्यो गन्धर्वः᳓,
 </details>
@@ -717,7 +739,7 @@ With fair abode, fair wealth, doer of good deeds, holding the light, Parjanya is
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १५ तस्य</summary>
 
 त᳓स्य विद्यु᳓तोऽप्सर᳓सो +++('ता᳓ इ᳓दं᳓ ब्र᳓ह्म᳓ क्ष᳓त्रं᳓ पा᳓न्तु᳓') +++ रु᳓चो [+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
 </details>
@@ -753,7 +775,7 @@ his Apsarases are the lightnings, (called) the radiant, &c.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १६ दूरेहेतिरमृडयो</summary>
 
 दूरे᳓हेतिरमृडयो᳓ [20] मृत्यु᳓र्गन्धर्वः᳓,
 </details>
@@ -781,7 +803,7 @@ Whose dart speeds afar, the pitiless [2], death is the Gandharva;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १७ तस्य प्रजा</summary>
 
 त᳓स्य प्रजा᳓ अप्सर᳓सो भीरु᳓वो \[+ना᳓म। स᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पातु। ता᳓ इदं᳓ ब्र᳓ह्म क्षत्रं᳓ पान्तु। त᳓स्मै स्वा᳓हा ।  ता᳓भ्यः स्वा᳓हा ।]
 </details>
@@ -817,7 +839,7 @@ the Apsarases are his offspring, (called) the timid, &c.
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १८ चारु कृपणकाशी</summary>
 
 चा᳓रुᳵ कृपण-काशी᳓ का᳓मो गन्धर्वः᳓,
 </details>
@@ -845,7 +867,7 @@ The dear one, looking with desire, love is the Gandharva;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - १९ तस्याधयोऽप्सरसः</summary>
 
 त᳓स्याध᳓योऽप्सर᳓सः शोच᳓यन्तीर्ना᳓म
 </details>
@@ -873,7 +895,7 @@ his Apsarases are thoughts, (called) the burning;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २० स इदम्ब्रह्म</summary>
 
 स᳓ इद᳓म्ब्र᳓ह्म क्षत्र᳓म्पातु
 </details>
@@ -896,7 +918,7 @@ may he protect this our holy power, our lordly power;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २१ ता इदम्ब्रह्म</summary>
 
 ता᳓ इद᳓म्ब्र᳓ह्म क्षत्र᳓म्पान्तु
 </details>
@@ -919,7 +941,7 @@ may they protect this our holy power, our lordly power;
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
+<details open><summary>विश्वास-प्रस्तुतिः - २२ तस्मै स्वाहा,</summary>
 
 त᳓स्मै स्वा᳓हा, ता᳓भ्यस् स्वा᳓हा॥
 </details>
@@ -942,14 +964,10 @@ to him hail! To them hail!
 </details>
 </details>
 
-<details open><summary>विश्वास-प्रस्तुतिः - ऋक्</summary>
-
-स᳓ नो भुवनस्य पते य᳓स्य त उप᳓रि गृहा᳓ इह᳓ च ।   
-उरु᳓ ब्र᳓ह्मणेऽस्मै᳓ क्षत्रा᳓य म᳓हि श᳓र्म यच्छ ॥ [21]
-</details>
+<div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/07_rAShTrabhRnmantrAH/24_sa_no_bhuvanasya.md">
+</div>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
 <details><summary>Keith</summary>
 
 O lord of the world, thou who hast houses above and here, do thou accord wide, great, protection to this holy power, this holy work.
