@@ -3,8 +3,8 @@ title: नक्षत्रसूक्तम्
 unicode_script: devanagari
 
 ---
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/1_devanaxatrANAM_yAjyAnuvAkyAH/">
-<details open><summary><h5>१ देवनक्षत्राणां याज्यानुवाक्याः ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/1_devanaxatrANAM_yAjyAnuvAkyAH/">
+<details open><summary>१ देवनक्षत्राणां याज्यानुवाक्याः ...{Loading}...</summary>
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 - zodiac = ऋतस्य पन्था +इति बालगङ्गाधरः।
@@ -31,11 +31,11 @@ unicode_script: devanagari
 </details>
 </details>
 
-###### कृत्तिकाः - अग्निः
+**कृत्तिकाः - अग्निः**
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/01_agnirnapH_pAtu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/01_agnirnapH_pAtu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अग्नि᳓र् नᳶ पातु कृ᳓त्तिकाः। न᳓क्षत्रन् देव᳓म् +++(=द्योतमानम्)+++ इन्द्रिय᳓म्।  
 इद᳓म् आसाव्ँ विचक्षण᳓म्। हवि᳓र् आस᳓ञ् जुहोत न।
@@ -44,8 +44,8 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/01_agnirnapH_pAtu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/01_agnirnapH_pAtu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May Agni protect our Kṛttikās,  
@@ -70,9 +70,9 @@ offer an oblation into their mouth!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/02_yasya_bhAnti.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/02_yasya_bhAnti.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 य᳓स्य **भा᳓न्ति रश्म᳓यो** य᳓स्य केत᳓वः।  
 य᳓स्येमा᳓ वि᳓श्वा भु᳓वनानि स᳓र्वा।  
@@ -83,8 +83,8 @@ offer an oblation into their mouth!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/02_yasya_bhAnti.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/02_yasya_bhAnti.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Whose rays shine, whose banners \[shine\],  
@@ -125,9 +125,9 @@ whose are all these worlds—
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अग्न᳓ये स्वा᳓हा  ।
 कृ᳓त्तिकाभ्यस्स्वा᳓हा ।  
@@ -142,8 +142,8 @@ whose are all these worlds—
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Agni, svāhā! To the Kṛttikās, svāhā!  
@@ -168,7 +168,7 @@ To Cupuṇīkā, svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/01_kRttikAH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/01_kRttikAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/kRttikA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/kRttikA.png)
@@ -183,17 +183,17 @@ To Cupuṇīkā, svāhā!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 प्रजा᳓पतये स्वा᳓हा रोहिण्यै᳓ स्वा᳓हा । रो᳓चमानायै स्वा᳓हा प्रजा᳓भ्यस् स्वा᳓हा ॥28॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To offspring, svāhā!
@@ -206,7 +206,7 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 </details>
 </div>
 
-###### रोहिणी - प्रजापतिः
+**रोहिणी - प्रजापतिः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -240,9 +240,9 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/03_prajApate_rohiNI.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/03_prajApate_rohiNI.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 प्रजा᳓पते+++(ः)+++ **रोहिणी᳓ वेतु** +++(=भुङ्क्ताम्)+++ प᳓त्नी। विश्व᳓रूपा बृहती᳓ चित्र᳓भानुः।  
 सा᳓ नो यज्ञ᳓स्य **सुविते᳓+++(=सुप्राप्ते {कर्मफले})+++ दधातु**। य᳓था **जी᳓वेम शर᳓दस्** स᳓वीराः।  
@@ -251,8 +251,8 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/03_prajApate_rohiNI.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/03_prajApate_rohiNI.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 all-formed, lofty, of variegated brightness!
@@ -299,9 +299,9 @@ all-formed, lofty, of variegated brightness!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/04_rohiNI.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/04_rohiNI.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 रोहिणी᳓ देव्य् उ᳓दगात् पुर᳓स्तात्।  
 वि᳓श्वा रूपा᳓णि प्रतिमो᳓दमाना।  
@@ -312,8 +312,8 @@ all-formed, lofty, of variegated brightness!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/04_rohiNI.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/04_rohiNI.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May she place us in the prosperity of the sacrifice,
@@ -345,9 +345,9 @@ May she place us in the prosperity of the sacrifice,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अग्न᳓ये स्वा᳓हा  ।
 कृ᳓त्तिकाभ्यस्स्वा᳓हा ।  
@@ -362,8 +362,8 @@ May she place us in the prosperity of the sacrifice,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/02_agnaye_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Agni, svāhā! To the Kṛttikās, svāhā!  
@@ -388,7 +388,7 @@ To Cupuṇīkā, svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/02_rohiNI/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/02_rohiNI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/kRttikA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/kRttikA.png)
@@ -409,17 +409,17 @@ To Cupuṇīkā, svāhā!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 प्रजा᳓पतये स्वा᳓हा रोहिण्यै᳓ स्वा᳓हा । रो᳓चमानायै स्वा᳓हा प्रजा᳓भ्यस् स्वा᳓हा ॥28॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/03_prajApataye_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To offspring, svāhā!
@@ -432,7 +432,7 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 </details>
 </div>
 
-###### मृगशीर्षम् - सोमः
+**मृगशीर्षम् - सोमः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -442,9 +442,9 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/05_somo_rAjA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/05_somo_rAjA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **सो᳓मो** रा᳓जा मृगशीर्षे᳓ण **आ᳓गन्न्** +++(=आयातु)+++।  
 शिव᳓न् न᳓क्षत्रम् प्रिय᳓म् अस्य धा᳓म।  
@@ -455,8 +455,8 @@ To Prajāpati, svāhā! To Rohiṇī, svāhā! To the shining one, svāhā! To o
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/05_somo_rAjA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/05_somo_rAjA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 King Soma has come with Mṛgaśīrṣa,  
@@ -494,9 +494,9 @@ may he place semen \[and\] offspring in the sacrificer!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/06_yatte.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/06_yatte.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 य᳓त् ते न᳙क्षत्रं **मृगशीर्ष᳓म् अ᳓स्ति**।  
 प्रियँ᳓ राजन् प्रिय᳓तमम् प्रिया᳓णाम्।  
@@ -507,8 +507,8 @@ may he place semen \[and\] offspring in the sacrificer!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/06_yatte.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/06_yatte.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 That which is your lunar mansion, Mṛgaśīrṣa,  
@@ -551,7 +551,7 @@ to that \[mansion\] of yours, O Soma, may we pay worship with oblation;
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/03_mRgashiraH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/03_mRgashiraH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/mRgashIrSha.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/mRgashIrSha.png)
@@ -584,7 +584,7 @@ The Romans, like the H, seemed to remember of Orion as being the "leader of the 
 </details>
 </div>  
 
-###### आर्द्रा - रुद्रः
+**आर्द्रा - रुद्रः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -599,9 +599,9 @@ The Romans, like the H, seemed to remember of Orion as being the "leader of the 
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/07_ArdrayA_rudrapH.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/07_ArdrayA_rudrapH.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 आर्द्र᳓या **रुद्रᳶ᳓** प्र᳓थमान +++(=प्रसिद्ध)+++ **एति**। श्रे᳓ष्ठो देवा᳓नाम् प᳓तिर् अघ्निया᳓नाम् +++(=गवाम्)+++।  
 न᳓क्षत्रम् अस्य **हवि᳓षा विधेम** +++(=परिचरेम)+++। मा᳓ नᳶ प्रजाँ᳓ रीरिषन् मो᳓त᳓ वीरा᳓न्।
@@ -610,8 +610,8 @@ The Romans, like the H, seemed to remember of Orion as being the "leader of the 
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/07_ArdrayA_rudrapH.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/07_ArdrayA_rudrapH.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 be peace to our two-footed, peace to our four-footed!  
@@ -650,9 +650,9 @@ the best of the gods, the lord of the unslayable \[cows\];
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/08_hetI_rudrasya.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/08_hetI_rudrasya.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **हेती᳓** रुद्र᳓स्य **प᳓रि णो वृणक्तु**।  
 आर्द्रा᳓ न᳓क्षत्रञ् **जुषताँ हवि᳓र्** नः।  
@@ -663,8 +663,8 @@ the best of the gods, the lord of the unslayable \[cows\];
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/08_hetI_rudrasya.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/08_hetI_rudrasya.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 may we pay worship to his lunar mansion with oblation;  
@@ -700,7 +700,7 @@ may the Ārdrā lunar mansion enjoy our oblation!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/04_ArdrA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/04_ArdrA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/mRgashIrSha.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/mRgashIrSha.png)
@@ -729,17 +729,17 @@ may the Ārdrā lunar mansion enjoy our oblation!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/05_rudrAya_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/05_rudrAya_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 रुद्रा᳓य स्वा᳓हा ऽर्द्रा᳓यै स्वा᳓हा , पि᳓न्वमानायै स्वा᳓हा पशु᳓भ्यस्स्वा᳓हा ॥30॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/05_rudrAya_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/05_rudrAya_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Rudra, svāhā! To Ārdrā, svāhā!  
@@ -753,7 +753,7 @@ To the swelling one, svāhā! To domestic animals, svāhā!
 </details>
 </div>
 
-###### पुनर्वसू - अदितिः
+**पुनर्वसू - अदितिः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -763,9 +763,9 @@ To the swelling one, svāhā! To domestic animals, svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/09_punarno.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/09_punarno.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पु᳓नर् नो देव्य् **अ᳓दितिस् स्पृणोतु** +++(=प्रीणयतु)+++।  
 पु᳓नर्वसू नᳶ **पु᳓नर् आ᳓+इताय्ँ यज्ञ᳓म्**।  
@@ -776,8 +776,8 @@ To the swelling one, svāhā! To domestic animals, svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/09_punarno.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/09_punarno.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May the goddess Aditi rescue us again;  
@@ -818,9 +818,9 @@ again and again we worship you with an oblation!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/10_evA_na.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/10_evA_na.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 एवा᳓ न᳓ देव्य् अ᳓दितिर् अनर्वा᳓ +++(=अनर्वाचीना)+++। वि᳓श्वस्य **भर्त्री᳓** ज᳓गतᳶ प्रतिष्ठा᳓।  
 पु᳓नर्वसू हवि᳓षा **वर्ध᳓यन्ती**। प्रिय᳓म् देवा᳓नाम् अ᳓प्य् **एतु** पा᳓थः +++(=हविः)+++॥  
@@ -829,8 +829,8 @@ again and again we worship you with an oblation!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/10_evA_na.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/10_evA_na.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Even so, may the unobstructed goddess Aditi,  
@@ -873,9 +873,9 @@ approach the dear dwelling of the gods!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/06_adityai_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/06_adityai_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अ᳓दित्यै स्वा᳓हा पु᳓नर्वसुभ्यां स्वा᳓हा,  
 भूत्यै स्वा᳓हा प्र᳓जात्यै स्वा᳓हा ॥31॥
@@ -883,8 +883,8 @@ approach the dear dwelling of the gods!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/06_adityai_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/06_adityai_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procreation, svāhā!
@@ -897,7 +897,7 @@ To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procre
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/05_punarvasU/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/05_punarvasU/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/punarvasU.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/punarvasU.png)
@@ -915,7 +915,7 @@ To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procre
 </details>
 </div>  
 
-###### तिष्यम् / पुष्यम् - बृहस्पतिः
+**तिष्यम् / पुष्यम् - बृहस्पतिः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -926,9 +926,9 @@ To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procre
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/11_bRhaspatipH_prathamanjAyamAnaH.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/11_bRhaspatipH_prathamanjAyamAnaH.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 बृ᳓हस्प᳓तिᳶ प्रथम᳓ञ् **जा᳓यमानः**। तिष्य᳙न् न᳓क्षत्रम् **अभि᳓ स᳓म्बभूव**।  
 श्रे᳓ष्ठो देवा᳓नाम् पृ᳓तनासु जिष्णुः᳓। दि᳓शो᳓ऽनु स᳓र्वा अ᳓भयन् नो **अस्तु**।  
@@ -937,8 +937,8 @@ To Aditi, svāhā! To the Punarvasus, svāhā! To prosperity, svāhā! To procre
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/11_bRhaspatipH_prathamanjAyamAnaH.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/11_bRhaspatipH_prathamanjAyamAnaH.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 came into being over the Tiṣya lunar mansion,  
@@ -972,9 +972,9 @@ the best of the gods, victorious in battles;
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/12_tiShyapH_purastAduta.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/12_tiShyapH_purastAduta.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 तिष्यᳶ᳙ पुर᳓स्ताद् उत᳓ मध्यतो᳓ नः। बृ᳓हस्प᳓तिर् नᳶ **प᳓रि पातु** पश्चा᳓त्।  
 **बा᳓धेतान्** द्वे᳓षो अ᳓भयङ् **कृणुताम्**। सुवी᳓र्यस्य प᳓तयस् **स्याम**।  
@@ -983,8 +983,8 @@ the best of the gods, victorious in battles;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/12_tiShyapH_purastAduta.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/12_tiShyapH_purastAduta.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 along all quarters may there be fearlessness for us!  
@@ -1034,17 +1034,17 @@ May Tiṣya protect us in front and in the middle;
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/07_bRhaspataye_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/07_bRhaspataye_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 बृ᳓हस्प᳓तये स्वा᳓हा तिष्या᳙य स्वा᳓हा । ब्रह्मवर्चसा᳓य स्वा᳓हा ॥32॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/07_bRhaspataye_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/07_bRhaspataye_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Bṛhaspati, svāhā! To Tiṣya, svāhā!  
@@ -1058,7 +1058,7 @@ To spiritual preeminence, svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/06_tiShyaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/06_tiShyaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/tiShya.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/tiShya.png)
@@ -1075,7 +1075,7 @@ To spiritual preeminence, svāhā!
 </details>
 </div>  
 
-###### आश्रेषाः - सर्पाः
+**आश्रेषाः - सर्पाः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1086,9 +1086,9 @@ To spiritual preeminence, svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/13_idaM_sarpebhyo.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/13_idaM_sarpebhyo.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 इदँ᳓ सर्पे᳓भ्यो हवि᳓र् **अस्तु** जु᳓ष्टम्। आश्रेषा᳓ ये᳓षाम् **अनुय᳓न्ति** चे᳓तः।  
 ये᳓ अन्त᳓रिक्षम् पृथिवी᳓ङ् **क्षिय᳓न्ति**+++(=अधिवसन्ति)+++। ते᳓ नस् सर्पा᳓सो ह᳓वम् **आ᳓गमिष्ठाः**।
@@ -1097,8 +1097,8 @@ To spiritual preeminence, svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/13_idaM_sarpebhyo.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/13_idaM_sarpebhyo.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 may we be masters of heroic strength!  
@@ -1134,9 +1134,9 @@ whose intent the Āśreṣās follow!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/14_ye_rochane.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/14_ye_rochane.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ये᳓ रोचने᳓ +++(मण्डले)+++ सू᳓र्यस्या᳓पि सर्पाः᳓। ये᳓ दि᳓वन् देवी᳓म् अ᳓नु **सञ्च᳓रन्ति**।  
 ये᳓षाम् आश्रेषा᳓ **अनुय᳓न्ति** का᳓मम्। ते᳓भ्यस् सर्पे᳓भ्यो म᳓धुमज् **जुहोमि**।  
@@ -1145,8 +1145,8 @@ whose intent the Āśreṣās follow!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/14_ye_rochane.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/14_ye_rochane.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 They who dwell in the intermediate space \[and\] on the earth,  
@@ -1195,9 +1195,9 @@ whose desire the Āśreṣās follow—
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/08_sarpebhyas_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/08_sarpebhyas_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 सर्पे᳓भ्यस् स्वा᳓हा ऽऽश्रेषा᳓भ्यस् स्वा᳓हा ।   
 दन्दशू᳓केभ्यस् स्वा᳓हा ॥33॥
@@ -1205,8 +1205,8 @@ whose desire the Āśreṣās follow—
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/08_sarpebhyas_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/08_sarpebhyas_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the serpents, svāhā! To the Śreṣās, svāhā!  
@@ -1222,7 +1222,7 @@ To the biting serpents, svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/07_AshreShA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/07_AshreShA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/AshreShA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/AshreShA.png)
@@ -1238,7 +1238,7 @@ To the biting serpents, svāhā!
 </details>
 </div>  
 
-###### मघाः - पितरः
+**मघाः - पितरः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1249,9 +1249,9 @@ To the biting serpents, svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/15_upahUtApH_pitaro.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/15_upahUtApH_pitaro.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 उ᳓पहूताᳶ पित᳓रो ये᳓ मघा᳓सु । म᳓नोजवसस् सुकृ᳓तस् सुकृत्याः᳓।  
 ते᳓ नो न᳓क्षत्रे ह᳓वम् **आ᳓गमिष्ठाः**। स्वधा᳓भिर् यज्ञ᳓म् प्र᳓यतञ् **जुषन्ताम्**।  
@@ -1260,8 +1260,8 @@ To the biting serpents, svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/15_upahUtApH_pitaro.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/15_upahUtApH_pitaro.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Invoked are the Fathers who are in the Maghās,  
@@ -1300,9 +1300,9 @@ with the ancestral offerings may they enjoy the proffered sacrifice!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/16_ye_agnidagdhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/16_ye_agnidagdhA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ये᳓ अग्निदग्धा᳓ ये᳓ ऽनग्निदग्धाः। ये᳙ ऽमुल्ँ᳓ लोक᳓म् पित᳓रᳵ **क्षिय᳓न्ति**।  
 याँ᳓श् च **विद्म᳓** याँ᳓ उ च **न᳓ प्रविद्म᳓**। मघा᳓सु यज्ञँ᳓ सु᳓कृतम् **जुषन्ताम्**॥  
@@ -1311,8 +1311,8 @@ with the ancestral offerings may they enjoy the proffered sacrifice!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/16_ye_agnidagdhA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/16_ye_agnidagdhA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Those who are burned by fire, those who are unburned by fire,  
@@ -1356,9 +1356,9 @@ the Fathers who dwell in yonder world,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/09_pitRbhyas_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/09_pitRbhyas_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पितृ᳓भ्यस् स्वा᳓हा मघा᳓भ्यस् स्वा᳓हा  
 ऽनघा᳓भ्यस् स्वा᳓हा गदा᳓भ्यस् स्वा᳓हा  
@@ -1367,8 +1367,8 @@ the Fathers who dwell in yonder world,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/09_pitRbhyas_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/09_pitRbhyas_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! To the disease-free ones, svāhā! To the unhindered ones, svāhā!
@@ -1381,7 +1381,7 @@ To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! 
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/08_maghAH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/08_maghAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/maghA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/maghA.png)
@@ -1396,7 +1396,7 @@ To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! 
 </details>
 </div>  
 
-###### पूर्व-फल्गुन्यः  - अर्यमा
+**पूर्व-फल्गुन्यः  - अर्यमा**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1406,9 +1406,9 @@ To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! 
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/17_gavAmpatipH_phalgunInAmasi.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/17_gavAmpatipH_phalgunInAmasi.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ग᳓वाम्+++(→"न गोश्वन्…" इति स्वरः)+++ प᳓तिः फ᳓ल्गुनीनाम् **असि** त्व᳓म्।  
 त᳓द् अर्यमन् वरुण-मित्र चा᳓रु।  
@@ -1419,8 +1419,8 @@ To the fathers, svāhā! To the Maghās, svāhā! To the sinless ones, svāhā! 
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/17_gavAmpatipH_phalgunInAmasi.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/17_gavAmpatipH_phalgunInAmasi.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 You are the lord of the cows, of the Phalgunīs,  
@@ -1461,9 +1461,9 @@ As such, may we, living, dwell near you,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/18_yenemA_vishvA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/18_yenemA_vishvA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ये᳓नेमा᳓ वि᳓श्वा भु᳓वनानि **स᳓ञ्जिता**। य᳓स्य देवा᳓ **अनुसंय᳓न्ति** चे᳓तः।  
 अर्यमा᳓ रा᳓जा ऽज᳓रस् **तु᳓विष्मान्** +++(=वृद्धिमान्)+++। फ᳓ल्गुनीनाम् ऋषभो᳓ **रोरवीति**॥  
@@ -1472,8 +1472,8 @@ As such, may we, living, dwell near you,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/18_yenemA_vishvA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/18_yenemA_vishvA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 the living one, the winner of winnings,  
@@ -1518,9 +1518,9 @@ whose intent the gods follow!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/10_aryamNe_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/10_aryamNe_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अर्यम्णे᳓ स्वा᳓हा फ᳓ल्गुनीभ्याँ स्वा᳓हा ,  
 पशु᳓भ्यस् स्वा᳓हा ॥35॥
@@ -1528,8 +1528,8 @@ whose intent the gods follow!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/10_aryamNe_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/10_aryamNe_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aryaman svāhā! To the Phalgunīs svāhā!  
@@ -1543,7 +1543,7 @@ To domestic animals svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/09_phAlgunyaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/09_phAlgunyaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/maghA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/maghA.png)
@@ -1555,7 +1555,7 @@ To domestic animals svāhā!
 </details>
 </div>  
 
-###### उत्तर-फल्गुन्यः - भगः
+**उत्तर-फल्गुन्यः - भगः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1567,9 +1567,9 @@ To domestic animals svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/19_shreShTho_devAnAmbhagavo.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/19_shreShTho_devAnAmbhagavo.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 श्रे᳓ष्ठो देवा᳓नाम् भगवो **भगासि**।  त᳓त् त्वा **विदुᳶ** फ᳓ल्गुनीस्, त᳓स्य वित्तात् +++(=विद्धि)+++।  
 अस्म᳓भ्यङ् क्षत्र᳓म् अज᳓रँ सुवी᳓र्यम्। गो᳓मद् अ᳓श्ववद् उ᳓प स᳓न् **नुदेह᳓**।  
@@ -1578,8 +1578,8 @@ To domestic animals svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/19_shreShTho_devAnAmbhagavo.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/19_shreShTho_devAnAmbhagavo.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Best of the gods, O Bhaga, you are Bhaga;  
@@ -1625,9 +1625,9 @@ accompanied by heroic strength, rich in cows, rich in horses!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/20_bhago_ha.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/20_bhago_ha.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 भ᳓गो ह दाता᳓ भ᳓ग इ᳓त् प्रदाता᳓। भ᳓गो देवीᳶ᳓ फ᳓ल्गुनीर् **आ᳓विवेश**।  
 भ᳓गस्ये᳓त् त᳓म् प्रसव᳓ङ् **गमेम**। य᳓त्र देवै᳓स् सधमा᳓दं +++(=सहहर्षं)+++ **मदेम** +++(=प्राप्नुयाम)+++।॥  
@@ -1636,8 +1636,8 @@ accompanied by heroic strength, rich in cows, rich in horses!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/20_bhago_ha.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/20_bhago_ha.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Bhaga indeed is the giver, Bhaga is the distributor;  
@@ -1683,17 +1683,17 @@ where we may revel in joint revelry with the gods!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/11_bhagAya_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/11_bhagAya_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 भ᳓गाय स्वा᳓हा फ᳓ल्गुनीभ्याँ स्वा᳓हा । श्रै᳓ष्ठ्याय स्वा᳓हा ॥36॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/11_bhagAya_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/11_bhagAya_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Bhaga svāhā! To the Phalgunīs svāhā!  
@@ -1707,7 +1707,7 @@ To preeminence svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/10_phAlgunyaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/10_phAlgunyaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/maghA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/maghA.png)
@@ -1717,7 +1717,7 @@ Denebola - β, 93 Leonis
 </details>
 </div>  
 
-###### हस्तः - सविता
+**हस्तः - सविता**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1729,9 +1729,9 @@ Denebola - β, 93 Leonis
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/21_AyAtu_devassavitopayAtu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/21_AyAtu_devassavitopayAtu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 आ᳓यातु देव᳓स् **सवितो᳓पयातु**।  
 हिरण्य᳓येन सुवृ᳓ता र᳓थेन।  
@@ -1742,8 +1742,8 @@ Denebola - β, 93 Leonis
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/21_AyAtu_devassavitopayAtu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/21_AyAtu_devassavitopayAtu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 bringing the auspicious, skillfully working Hasta,  
@@ -1787,9 +1787,9 @@ toward the bountiful, meritorious \[mansion\] that bestows!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/22_hastapH.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/22_hastapH.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ह᳓स्तᳶ **प्र᳓यच्छत्व्** अमृ᳓तव्ँ व᳓सीयः।  
 द᳓क्षिणेन **प्र᳓तिगृभ्णीम** एनत्।  
@@ -1799,8 +1799,8 @@ toward the bountiful, meritorious \[mansion\] that bestows!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/22_hastapH.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/22_hastapH.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May Hasta bestow nectar, superior wealth;  
@@ -1841,9 +1841,9 @@ with the right hand may we receive it!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/12_savitre_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/12_savitre_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 सवित्रे᳓ स्वा᳓हा ह᳓स्ताय स्वा᳓हा  
 ददते᳓ स्वा᳓हा पृणते᳓ स्वा᳓हा  
@@ -1852,8 +1852,8 @@ with the right hand may we receive it!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/12_savitre_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/12_savitre_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Savitṛ svāhā! To Hasta svāhā! To the giver svāhā! To the bestower svāhā! To the dispenser svāhā! To the receiver svāhā!
@@ -1866,7 +1866,7 @@ To Savitṛ svāhā! To Hasta svāhā! To the giver svāhā! To the bestower sv�
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/11_hastaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/11_hastaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/hasta.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/hasta.png)
@@ -1875,7 +1875,7 @@ Corvus- α , β , γ , δ , ε Corvi.
 </details>
 </div>  
 
-###### चित्रा - त्वष्टा
+**चित्रा - त्वष्टा**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1886,9 +1886,9 @@ Corvus- α , β , γ , δ , ε Corvi.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/23_tvaShTA_nakhShatramabhyeti.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/23_tvaShTA_nakhShatramabhyeti.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त्व᳓ष्टा न᳓क्षत्रम् **अभ्ये᳙ति** चित्रा᳓म् +++(=Spica)+++।  
 सुभँ᳓ससय्ँ +++(=सुजघनां)+++ युवतिँ᳓ **रो᳓चमानाम्**।  
@@ -1899,8 +1899,8 @@ Corvus- α , β , γ , δ , ε Corvi.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/23_tvaShTA_nakhShatramabhyeti.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/23_tvaShTA_nakhShatramabhyeti.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Tvaṣṭṛ approaches the Citrā lunar mansion,  
@@ -1940,9 +1940,9 @@ the shapely, shining maiden,
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/24_tannastvaShTA_tadu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/24_tannastvaShTA_tadu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓न् नस् त्व᳓ष्टा त᳓द् उ चित्रा᳓ **वि᳓चष्टाम्** +++(=वीक्षताम्)+++।  
 त᳓न् न᳓क्षत्रम् **भूरिदा᳓ अस्तु** म᳓ह्यम्।  
@@ -1953,8 +1953,8 @@ the shapely, shining maiden,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/24_tannastvaShTA_tadu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/24_tannastvaShTA_tadu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 establishing mortals and immortals,  
@@ -2004,9 +2004,9 @@ May Tvaṣṭṛ look upon that for us, and may Citrā \[look upon it\]!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/13_tvaShTre_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/13_tvaShTre_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त्व᳓ष्ट्रे स्वा᳓हा चित्रा᳓यै स्वा᳓हा ।  
 चै᳓त्राय स्वा᳓हा प्रजा᳓यै स्वा᳓हा ॥38॥
@@ -2014,8 +2014,8 @@ May Tvaṣṭṛ look upon that for us, and may Citrā \[look upon it\]!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/13_tvaShTre_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/13_tvaShTre_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Tvaṣṭṛ svāhā! To Citrā svāhā!  
@@ -2029,7 +2029,7 @@ To the manifold svāhā! To offspring svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/12_chitrA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/12_chitrA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/chitrA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/chitrA.png)
@@ -2045,7 +2045,7 @@ To the manifold svāhā! To offspring svāhā!
 </details>
 </div>  
 
-###### निष्ट्या, स्वातिः - वायुः
+**निष्ट्या, स्वातिः - वायुः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2056,9 +2056,9 @@ To the manifold svāhā! To offspring svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/25_vAyurnakhShattramabhyeti.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/25_vAyurnakhShattramabhyeti.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वायु᳓र् न᳓क्षत्रम् **अभ्ये᳙ति** नि᳓ष्ट्याम्+++(=Arctrus)+++।  
 तिग्म᳓शृङ्गो वृषभो᳓ **रो᳓रुवाणः**।  
@@ -2069,8 +2069,8 @@ To the manifold svāhā! To offspring svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/25_vAyurnakhShattramabhyeti.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/25_vAyurnakhShattramabhyeti.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Vāyu approaches the Niṣṭyā lunar mansion,  
@@ -2110,9 +2110,9 @@ may he thrust away hatreds \[and\] enemies!
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/26_tanno_vAyustadu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/26_tanno_vAyustadu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓न् नो वायु᳓स् त᳓द् उ नि᳓ष्ट्या **शृणोतु**।  
 त᳓न् न᳓क्षत्रम् **भूरिदा᳓ अस्तु** म᳓ह्यम्।  
@@ -2123,8 +2123,8 @@ may he thrust away hatreds \[and\] enemies!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/26_tanno_vAyustadu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/26_tanno_vAyustadu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May Vāyu hear that for us, and may Niṣṭyā \[hear\] that;  
@@ -2177,9 +2177,9 @@ may that lunar mansion be a giver of abundance to me;
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/14_vAyave_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/14_vAyave_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वाय᳓वे स्वा᳓हा नि᳓ष्ट्यायै स्वा᳓हा ।  
 कामचा᳓राय स्वा᳓हा  
@@ -2188,8 +2188,8 @@ may that lunar mansion be a giver of abundance to me;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/14_vAyave_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/14_vAyave_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Vāyu svāhā! To Niṣṭyā svāhā!  
@@ -2203,7 +2203,7 @@ To free movement svāhā! To victory svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/13_svAtiH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/13_svAtiH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 
@@ -2212,11 +2212,11 @@ To free movement svāhā! To victory svāhā!
 </details>
 </div>  
 
-###### विशाखे - इन्द्राग्नी
+**विशाखे - इन्द्राग्नी**
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/27_dUramasmachChatravo_yantu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/27_dUramasmachChatravo_yantu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 दूर᳓म् अस्म᳓च्-छ᳓त्रवो **यन्तु** भीताः᳓।  
 त᳓द् इन्द्राग्नी᳓ **कृणुताम्** त᳓द् वि᳓शाखे।  
@@ -2227,8 +2227,8 @@ To free movement svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/27_dUramasmachChatravo_yantu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/27_dUramasmachChatravo_yantu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 let Indra and Agni effect that, let the Viśākhās \[effect\] that.  
@@ -2275,9 +2275,9 @@ let there be safety for us from behind and from before.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/28_nakhShatrANAmadhipatnI.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/28_nakhShatrANAmadhipatnI.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 न᳓क्षत्राणाम् अ᳓धिपत्नी वि᳓शाखे।  
 श्रे᳓ष्ठाव् इ्द्राग्नी᳓ भु᳓वनस्य गोपौ᳓।  
@@ -2288,8 +2288,8 @@ let there be safety for us from behind and from before.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/28_nakhShatrANAmadhipatnI.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/28_nakhShatrANAmadhipatnI.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The Viśākhās are the mistresses among the lunar mansions,  
@@ -2333,9 +2333,9 @@ the best, Indra and Agni the protectors of the world.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/15_indrAgnibhyAM_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/15_indrAgnibhyAM_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 इन्द्राग्नि᳓भ्याँ स्वा᳓हा वि᳓शाखाभ्याँ स्वा᳓हा ।  
 श्रै᳓ष्ठ्याय स्वा᳓हा ऽभि᳓जित्यै स्वा᳓हा ॥40॥
@@ -2343,8 +2343,8 @@ the best, Indra and Agni the protectors of the world.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/15_indrAgnibhyAM_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/15_indrAgnibhyAM_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Indra and Agni svāhā! To the Viśākhās svāhā!  
@@ -2358,7 +2358,7 @@ To preeminence svāhā! To victory svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/14_vishAkhe/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/14_vishAkhe/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/vishAkhA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/vishAkhA.png)
@@ -2374,7 +2374,7 @@ To preeminence svāhā! To victory svāhā!
 </details>
 </div>  
 
-###### पूर्णिमा
+**पूर्णिमा**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2385,9 +2385,9 @@ To preeminence svāhā! To victory svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/29_pUrNA_pashchAduta.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/29_pUrNA_pashchAduta.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पूर्णा᳓ पश्चा᳓द् उत᳓ पूर्णा᳓ पुर᳓स्तात्।  
 उ᳓न् मध्यतᳶ᳓ पौर्णमासी᳓ **जिगाय** +++(शत्रून्)+++।  
@@ -2398,8 +2398,8 @@ To preeminence svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/29_pUrNA_pashchAduta.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/29_pUrNA_pashchAduta.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Full behind, and full in front,  
@@ -2483,9 +2483,9 @@ _________________
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/30_pRthvI_suvarchA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/1/30_pRthvI_suvarchA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पृथ्वी᳓ +++(=विस्तीर्णा)+++ सुव᳓र्चा युवतिः᳓ सजो᳓षाः।  
 पौर्णमास्य् **उ᳓दगाच्** छो᳓भमाना।  
@@ -2496,8 +2496,8 @@ _________________
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/30_pRthvI_suvarchA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/1/30_pRthvI_suvarchA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 rejoice here on the highest firmament.  
@@ -2535,17 +2535,17 @@ Broad, well-radiant, a harmonious maiden,
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/16_paurNamAsyai_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/16_paurNamAsyai_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पौर्णमास्यै᳓ स्वा᳓हा का᳓माय स्वा᳓हा᳓ ऽऽगत्यै स्वा᳓हा ॥41॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/16_paurNamAsyai_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/16_paurNamAsyai_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
@@ -2559,10 +2559,10 @@ To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
 </div>
 </details>
 </div>
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/2_yamanaxatrANAM_yAjyAnuvAkyAH/">
-<details open><summary><h5>२ यमनक्षत्राणां याज्यानुवाक्याः ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/sarva-prastutiH/3/1_nAxatrAdi/2_yamanaxatrANAM_yAjyAnuvAkyAH/">
+<details open><summary>२ यमनक्षत्राणां याज्यानुवाक्याः ...{Loading}...</summary>
 
-###### अनूराधाः - मित्रः
+**अनूराधाः - मित्रः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2572,9 +2572,9 @@ To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/01_RddhyAsma.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/01_RddhyAsma.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **ऋद्ध्या᳓स्म** हव्यै᳓र् **न᳓मसोपस᳓द्य**,,
 मित्र᳓न् देवं᳓+++(।)+++, मित्रधे᳓यन् +++(=मित्रेण सम्पाद्यन्)+++ नो **अस्तु**।  
@@ -2585,8 +2585,8 @@ To the full-moon day svāhā! To desire svāhā! To attainment svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/01_RddhyAsma.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/01_RddhyAsma.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Approaching with homage, may we prosper through oblations;
@@ -2629,9 +2629,9 @@ Approaching with homage, may we prosper through oblations;
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/02_chitrannakhShatramudagAtpurastAt.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/02_chitrannakhShatramudagAtpurastAt.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 चित्र᳓म् न᳓क्षत्रम् **उ᳓दगात्** पुर᳓स्तात्।  
 अनूराधा᳓स इ᳓ति य᳓द् **व᳓दन्ति**।  
@@ -2642,8 +2642,8 @@ Approaching with homage, may we prosper through oblations;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/02_chitrannakhShatramudagAtpurastAt.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/02_chitrannakhShatramudagAtpurastAt.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 let the god Mitra become our alliance.
@@ -2685,9 +2685,9 @@ let the god Mitra become our alliance.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 मित्रा᳓य स्वा᳓हा ऽनूराधे᳓भ्यस् स्वा᳓हा ।  
 मित्रधे᳓याय स्वा᳓हा ऽभि᳓जित्यै स्वा᳓हा ॥42॥
@@ -2695,8 +2695,8 @@ let the god Mitra become our alliance.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/17_mitrAya_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Mitra svāhā! To the Anūrādhas svāhā!  
@@ -2710,7 +2710,7 @@ To friendship svāhā! To victory svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/15_anurAdhAH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/15_anurAdhAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/anUrAdhAH.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/anUrAdhAH.png)
@@ -2720,11 +2720,11 @@ To friendship svāhā! To victory svāhā!
 </details>
 </div>  
 
-###### ज्येष्ठा - इन्द्रः
+**ज्येष्ठा - इन्द्रः**
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/03_indro_jyeShThAmanu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/03_indro_jyeShThAmanu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 इ᳓न्द्रो ज्येष्ठा᳓म् अ᳓नु न᳓क्षत्रम् **एति**।  
 य᳓स्मिन् वृत्रव्ँ᳓ वृत्रतू᳓र्ये +++(=वृत्रवधे)+++ **तता᳓र**।  
@@ -2735,8 +2735,8 @@ To friendship svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/03_indro_jyeShThAmanu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/03_indro_jyeShThAmanu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 may we live a hundred autumns,
@@ -2779,9 +2779,9 @@ may we live a hundred autumns,
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/04_purandarAya_vRShabhAya.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/04_purandarAya_vRShabhAya.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पुरन्दरा᳓य वृषभा᳓य धृष्ण᳓वे।  
 अ᳓षाढाय +++(=अपरिभूताय)+++ स᳓हमानाय मीढु᳓षे +++(=सेचकाय {वृष्ट्या})+++।  
@@ -2792,8 +2792,8 @@ may we live a hundred autumns,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/04_purandarAya_vRShabhAya.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/04_purandarAya_vRShabhAya.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 possessing heroes.
@@ -2838,9 +2838,9 @@ possessing heroes.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 इ᳓न्द्राय स्वा᳓हा ज्येष्ठा᳓यै स्वा᳓हा ।  
 ज्यै᳓ष्ठ्याय स्वा᳓हा ऽभि᳓जित्यै स्वा᳓हा ॥43॥
@@ -2848,8 +2848,8 @@ possessing heroes.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/18_indrAya_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svāhā!
@@ -2863,7 +2863,7 @@ To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svā
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/16_jyeShThA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/16_jyeShThA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/anUrAdhAH.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/anUrAdhAH.png)
@@ -2877,7 +2877,7 @@ To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svā
 </details>
 </div>  
 
-###### मूलम् - निरृतिः
+**मूलम् - निरृतिः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2888,9 +2888,9 @@ To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svā
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/05_mUlamprajAv.N_vIravatIv.N.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/05_mUlamprajAv.N_vIravatIv.N.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 मू᳓लम् प्रजाव्ँ᳓ वीर᳓वतीव्ँ **विदेय**+++(=लभेय)+++।  
 प᳓राच्य्+++(=पराङ्मुखा)+++ **एतु** नि᳓रृतिᳶ पराचा᳓ +++(मार्गेण)+++।  
@@ -2901,8 +2901,8 @@ To Indra svāhā! To Jyeṣṭhā svāhā! To supremacy svāhā! To victory svā
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/05_mUlamprajAv.N_vIravatIv.N.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/05_mUlamprajAv.N_vIravatIv.N.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 which they call the Anūrādhas;
@@ -2935,9 +2935,9 @@ which they call the Anūrādhas;
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/06_aharno_adya.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/06_aharno_adya.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अ᳓हर् नो अद्य᳓ सुविते᳓ +++(=सुप्राप्ते {कर्मफले})+++ **दधातु**। मू᳓लन् न᳓क्षत्रम् इ᳓ति य᳓द् **व᳓दन्ति**।  
 प᳓राचीव्ँ वाचा᳓ नि᳓रृतिन् **नुदामि**।  
@@ -2947,8 +2947,8 @@ which they call the Anūrādhas;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/06_aharno_adya.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/06_aharno_adya.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 through it Mitra walks along the paths of the gods,
@@ -2979,17 +2979,17 @@ through it Mitra walks along the paths of the gods,
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 प्रजा᳓पतये स्वा᳓हा मू᳓लाय स्वा᳓हा । प्रजा᳓यै स्वा᳓हा ॥44॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/19_prajApataye_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Prajāpati svāhā! To Mūla svāhā!  
@@ -3003,7 +3003,7 @@ To offspring svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/17_mUlam/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/17_mUlam/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/anUrAdhAH.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/anUrAdhAH.png)
@@ -3018,7 +3018,7 @@ To offspring svāhā!
 </details>
 </div>  
 
-###### अषाढाः पूर्वाः - आपः
+**अषाढाः पूर्वाः - आपः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3029,9 +3029,9 @@ To offspring svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/07_yA_divyA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/07_yA_divyA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 या᳓ दिव्या᳓ आ᳓पᳶ प᳓यसा **सम्बभूवुः᳓**+++(=आकाशगङ्गा पार्श्वे वर्तमाना)+++।  
 +++(मेघादिरूपा)+++ या᳓ अन्त᳓रिक्ष उत᳓ +++(नद्यादिषु)+++ पा᳓र्थिवीर् याः᳓।  
@@ -3042,8 +3042,8 @@ To offspring svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/07_yA_divyA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/07_yA_divyA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 and spread wide in the midspace.
@@ -3074,9 +3074,9 @@ and spread wide in the midspace.
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/08_yAshcha_kUpyA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/08_yAshcha_kUpyA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 या᳓श् च कू᳓प्या या᳓श् च नाद्या᳙स् समुद्रि᳓याः।  
 या᳓श् च वैशन्ती᳓र् +++(=पल्वलभवाः)+++ उत᳓ प्रासची᳓र् +++(=प्रागता)+++ याः᳓।  
@@ -3087,8 +3087,8 @@ and spread wide in the midspace.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/08_yAshcha_kUpyA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/08_yAshcha_kUpyA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Indra follows the lunar mansion Jyeṣṭhā,
@@ -3132,9 +3132,9 @@ Indra follows the lunar mansion Jyeṣṭhā,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अद्भ्य᳓स् स्वा᳓हा ऽषाढा᳓भ्यस् स्वा᳓हा ।  
 समुद्रा᳓य स्वा᳓हा का᳓माय स्वा᳓हा ।  
@@ -3143,8 +3143,8 @@ Indra follows the lunar mansion Jyeṣṭhā,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/20_adbhyas_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the Waters svāhā! To the Aṣāḍhās svāhā!  
@@ -3159,7 +3159,7 @@ To victory svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/18_aShADhAH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/18_aShADhAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/aShADhAH.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/aShADhAH.png)
@@ -3169,7 +3169,7 @@ To victory svāhā!
 </details>
 </div>  
 
-###### अषाढाः उत्तराः - विश्वे देवाः
+**अषाढाः उत्तराः - विश्वे देवाः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3180,9 +3180,9 @@ To victory svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/09_tanno_vishve.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/09_tanno_vishve.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓न् नो वि᳓श्वे उ᳓प **शृण्वन्तु** देवाः᳓।  
 त᳓द् अषाढा᳓ **अभि᳓सं᳓यन्तु** यज्ञ᳓म्।  
@@ -3193,8 +3193,8 @@ To victory svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/09_tanno_vishve.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/09_tanno_vishve.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 in
@@ -3227,9 +3227,9 @@ in
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/10_shubhrAkH_kanyA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/10_shubhrAkH_kanyA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 शुभ्राᳵ᳓ कन्या᳙ युवत᳓यस् सुपे᳓शसः।  
 कर्मकृ᳓तस् सुकृ᳓तो वीर्या᳙वतीः।  
@@ -3240,8 +3240,8 @@ in
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/10_shubhrAkH_kanyA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/10_shubhrAkH_kanyA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 which he overcame Vṛtra in the battle
@@ -3284,17 +3284,17 @@ which he overcame Vṛtra in the battle
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वि᳓श्वेभ्यो देवे᳓भ्यस् स्वा᳓हा ऽषाढा᳓भ्यस् स्वा᳓हा । अनपजय्या᳓य स्वा᳓हा जि᳓त्यै स्वा᳓हा ॥46॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/21_vishvebhyo_devebhyas.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the All-gods svāhā! To the Aṣāḍhās svāhā!  
@@ -3308,7 +3308,7 @@ To the unconquerable svāhā! To conquest svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/19_aShADhAH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/19_aShADhAH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/aShADhAH.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/aShADhAH.png)
@@ -3317,7 +3317,7 @@ To the unconquerable svāhā! To conquest svāhā!
 </details>
 </div>  
 
-###### अभिजित्
+**अभिजित्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3328,9 +3328,9 @@ To the unconquerable svāhā! To conquest svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/11_yasminbrahmA-bhyajayathsarvametat.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/11_yasminbrahmA-bhyajayathsarvametat.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 य᳓स्मिन् **ब्र᳓ह्माभ्य᳓जयत्** स᳓र्वम् एत᳓त्।  
 अमु᳓ञ् च लोक᳓म् इद᳓म् ऊ च स᳓र्वम्।  
@@ -3341,8 +3341,8 @@ To the unconquerable svāhā! To conquest svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/11_yasminbrahmA-bhyajayathsarvametat.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/11_yasminbrahmA-bhyajayathsarvametat.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Milking immortality in it,  
@@ -3378,9 +3378,9 @@ For the fortress-destroyer, the bull, the daring,
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/12_ubhau_lokau.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/12_ubhau_lokau.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 उभौ᳓ लोकौ᳓ ब्र᳓ह्मणा **स᳓ञ्जितेमौ᳓**।  
 त᳓न् नो न᳓क्षत्रम् अभिजि᳓द् **वि᳓चष्टाम्** +++(=विख्यापयतु)+++।  
@@ -3391,8 +3391,8 @@ For the fortress-destroyer, the bull, the daring,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/12_ubhau_lokau.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/12_ubhau_lokau.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 the unconquered, the victorious, the bounteous,  
@@ -3437,17 +3437,17 @@ May I attain Mūla, offspring possessing heroes;
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 ब्र᳓ह्मणे स्वा᳓हा ऽभिजि᳓ते स्वा᳓हा । ब्रह्मलोका᳓य स्वा᳓हा ऽभि᳓जित्यै स्वा᳓हा ॥47॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/22_brahmaNe_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the brahman svāhā! To Abhijit svāhā!  
@@ -3461,7 +3461,7 @@ To the world of brahman svāhā! To victory svāhā!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/20_abhijit/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/20_abhijit/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/abhijit.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/abhijit.png)
@@ -3478,7 +3478,7 @@ To the world of brahman svāhā! To victory svāhā!
 </details>
 </div>  
 
-###### श्रोणा / श्रवणम् - विष्णुः
+**श्रोणा / श्रवणम् - विष्णुः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3489,9 +3489,9 @@ To the world of brahman svāhā! To victory svāhā!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **शृण्व᳓न्ति** श्रोणा᳓म् अमृ᳓तस्य गोपा᳓म्।  
 पु᳓ण्याम् अस्या **उ᳓पशृणोमि** वा᳓चम्।  
@@ -3502,8 +3502,8 @@ To the world of brahman svāhā! To victory svāhā!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/13_shRNvanti_shroNAmamRtasya.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May it place us today in auspicious fortune,  
@@ -3552,9 +3552,9 @@ may there be blessing for offspring, blessing for me.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/14_tredhA_viShNururugAyo.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/14_tredhA_viShNururugAyo.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त्रेधा᳓ वि᳓ष्णुर् उरु-गायो᳓+++(गेयो)+++ **वि᳓चक्रमे**।  
 मही᳓न् दि᳓वम् पृथिवी᳓म् अन्त᳓रिक्षम्।  
@@ -3565,8 +3565,8 @@ may there be blessing for offspring, blessing for me.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/14_tredhA_viShNururugAyo.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/14_tredhA_viShNururugAyo.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The divine waters that arose with milk,  
@@ -3606,9 +3606,9 @@ whose desire the Aṣāḍhās pursue,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 वि᳓ष्णवे स्वा᳓हा श्रोणा᳓यै स्वा᳓हा ।  
 श्लो᳓काय स्वा᳓हा श्रुता᳓य स्वा᳓हा ॥48॥
@@ -3616,8 +3616,8 @@ whose desire the Aṣāḍhās pursue,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/23_viShNave_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Viṣṇu hail! To Śroṇā hail!  
@@ -3631,7 +3631,7 @@ To praise hail! To what is heard hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/20_shroNA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/20_shroNA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/shroNA.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/shroNA.png)
@@ -3645,7 +3645,7 @@ To praise hail! To what is heard hail!
 </details>
 </div>  
 
-###### धनिष्ठाः/ श्रविष्ठाः - वसवः
+**धनिष्ठाः/ श्रविष्ठाः - वसवः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3656,9 +3656,9 @@ To praise hail! To what is heard hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/15_aShTau_devA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/15_aShTau_devA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अष्टौ᳓ देवा᳓ व᳓सवस् सोम्या᳓सः।  
 च᳓तस्रो देवी᳓र् अज᳓राः श्र᳓विष्ठाः।  
@@ -3669,8 +3669,8 @@ To praise hail! To what is heard hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/15_aShTau_devA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/15_aShTau_devA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 whose sweetness the Aṣāḍhās consume:  
@@ -3716,9 +3716,9 @@ may the Aṣāḍhās come unto that sacrifice.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/16_yajnannapH_pAntu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/16_yajnannapH_pAntu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 यज्ञ᳓न् नᳶ **पान्तु** व᳓सवᳶ पुर᳓स्तात्।  
 दक्षिणतो᳙ **ऽभि᳓यन्तु** श्र᳓विष्ठाः।  
@@ -3729,8 +3729,8 @@ may the Aṣāḍhās come unto that sacrifice.
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/16_yajnannapH_pAntu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/16_yajnannapH_pAntu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May that lunar mansion extend itself for domestic animals;  
@@ -3772,9 +3772,9 @@ Bright maidens, youthful, richly ornamented,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 व᳓सुभ्यस् स्वा᳓हा श्र᳓विष्ठाभ्यस् स्वा᳓हा ।  
 अ᳓ग्राय स्वा᳓हा प᳓रीत्यै स्वा᳓हा ॥49॥
@@ -3782,8 +3782,8 @@ Bright maidens, youthful, richly ornamented,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/24_vasubhyas_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the Vasus hail! To the Śraviṣṭhās hail!  
@@ -3797,7 +3797,7 @@ To the forefront hail! To the attainment hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/21_shraviShThA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/21_shraviShThA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/dhaniShThA.svg" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/dhaniShThA.svg)
@@ -3812,7 +3812,7 @@ To the forefront hail! To the attainment hail!
 </details>
 </div>  
 
-###### शतभिषग् - वरुणः
+**शतभिषग् - वरुणः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3826,9 +3826,9 @@ To the forefront hail! To the attainment hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/17_khShatrasya_rAjA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/17_khShatrasya_rAjA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 क्षत्र᳓स्य रा᳓जा व᳓रुणो ऽधिराजः᳓।  
 न᳓क्षत्राणाँ शत᳓भिषग् व᳓सिष्ठः।  
@@ -3839,8 +3839,8 @@ To the forefront hail! To the attainment hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/17_khShatrasya_rAjA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/17_khShatrasya_rAjA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 In which the brahman conquered all this—  
@@ -3886,9 +3886,9 @@ having conquered, may that lunar mansion Abhijit
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/18_yajnanno_rAjA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/18_yajnanno_rAjA.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 यज्ञ᳓न् नो रा᳓जा व᳓रुण **उ᳓पयातु**।  
 त᳓न् नो वि᳓श्वे **अभि᳓ सं᳓यन्तु** देवाः᳓।  
@@ -3899,8 +3899,8 @@ having conquered, may that lunar mansion Abhijit
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/18_yajnanno_rAjA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/18_yajnanno_rAjA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 grant fortune to us, being unangered.  
@@ -3943,17 +3943,17 @@ may that lunar mansion Abhijit look upon that for us.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 व᳓रुणाय स्वा᳓हा शत᳓भिषजे स्वा᳓हा । भेषजे᳓भ्यस् स्वा᳓हा ॥50॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/25_varuNAya_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Varuṇa hail! To Śatabhiṣaj hail!  
@@ -3967,7 +3967,7 @@ To the healing herbs hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/22_shatabhiShA/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/22_shatabhiShA/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/shatabhiShaj.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/shatabhiShaj.png)
@@ -3984,7 +3984,7 @@ To the healing herbs hail!
 </details>
 </div>  
 
-###### प्रोष्ठपदाः/ भाद्रपदाः पूर्वाः - अज एकपात्
+**प्रोष्ठपदाः/ भाद्रपदाः पूर्वाः - अज एकपात्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3998,9 +3998,9 @@ To the healing herbs hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/19_aja_ekapAdudagAtpurastAt.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/19_aja_ekapAdudagAtpurastAt.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अज᳓ ए᳓कपाद् **उ᳓दगात्** पुर᳓स्तात्।  
 वि᳓श्वा भूता᳓नि प्रति मो᳓दमानः।  
@@ -4011,8 +4011,8 @@ To the healing herbs hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/19_aja_ekapAdudagAtpurastAt.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/19_aja_ekapAdudagAtpurastAt.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 The great goddess, the ageless wife of Viṣṇu,  
@@ -4061,9 +4061,9 @@ Threefold Viṣṇu of wide stride stepped out:
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/20_vibhrAjamAnassamidhAna_ugraH.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/20_vibhrAjamAnassamidhAna_ugraH.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 विभ्रा᳓जमानस् समिधान᳓ उग्रः᳓।  
 आ᳓ ऽन्त᳓रिक्षम् **अरुहद् अ᳓गन्**+++(=प्राप्नोत्)+++ द्या᳓म्।  
@@ -4074,8 +4074,8 @@ Threefold Viṣṇu of wide stride stepped out:
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/20_vibhrAjamAnassamidhAna_ugraH.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/20_vibhrAjamAnassamidhAna_ugraH.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 the great sky, the earth, the midspace.  
@@ -4119,9 +4119,9 @@ The eight divine Vasus, belonging to Soma,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अजा᳓यै᳓कपदे स्वा᳓हा प्रोष्ठपदे᳓भ्यस् स्वा᳓हा ।  
 ते᳓जसे स्वा᳓हा ब्रह्मवर्चसा᳓य स्वा᳓हा ॥51॥
@@ -4129,8 +4129,8 @@ The eight divine Vasus, belonging to Soma,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/26_ajAyaikapade_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Aja Ekapād hail! To the Proṣṭhapadas hail!  
@@ -4144,7 +4144,7 @@ To fiery energy hail! To spiritual preeminence hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/23_proShThapadaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/23_proShThapadaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/proShThapada.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/proShThapada.png)
@@ -4160,7 +4160,7 @@ To fiery energy hail! To spiritual preeminence hail!
 </details>
 </div>  
 
-###### प्रोष्ठपदाः/ भाद्रपदाः उत्तराः  - अहिर् बिध्नियः
+**प्रोष्ठपदाः/ भाद्रपदाः उत्तराः  - अहिर् बिध्नियः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4171,9 +4171,9 @@ To fiery energy hail! To spiritual preeminence hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/21_ahirbudhniyapH_prathamAna.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/21_ahirbudhniyapH_prathamAna.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अ᳓हिर् बुध्नि᳓यᳶ+++(=मूलस्थः)+++ **प्र᳓थमान एति**।  
 श्रे᳓ष्ठो देवा᳓नाम् उत᳓ मा᳓नुषाणाम्।  
@@ -4184,8 +4184,8 @@ To fiery energy hail! To spiritual preeminence hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/21_ahirbudhniyapH_prathamAna.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/21_ahirbudhniyapH_prathamAna.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May the Vasus protect our sacrifice from the east;  
@@ -4231,9 +4231,9 @@ May we enter into the holy lunar mansion;
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/22_chatvAra_ekamabhikarma.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/22_chatvAra_ekamabhikarma.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 चत्वा᳓र ए᳓कम् अभि᳓ क᳓र्म देवाः᳓।  
 प्रोष्ठपदा᳓स इ᳓ति या᳓न् **व᳓दन्ति**।  
@@ -4244,8 +4244,8 @@ May we enter into the holy lunar mansion;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/22_chatvAra_ekamabhikarma.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/22_chatvAra_ekamabhikarma.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 let no malevolence, chanting evil, come upon us.  
@@ -4290,9 +4290,9 @@ Varuṇa is the king, the overlord of regal power;
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अ᳓हये बुध्नि᳓याय स्वा᳓हा  
 प्रोष्ठपदे᳓भ्यस् स्वा᳓हा । प्रतिष्ठा᳓यै स्वा᳓हा ॥52॥
@@ -4300,8 +4300,8 @@ Varuṇa is the king, the overlord of regal power;
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/27_ahaye_budhniyAya.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Ahi Budhnya hail! To the Proṣṭhapadas hail!  
@@ -4315,7 +4315,7 @@ To the firm foundation hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/24_proShThapadaH/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/24_proShThapadaH/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/proShThapada.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/proShThapada.png)
@@ -4336,7 +4336,7 @@ To the firm foundation hail!
 </details>
 </div>  
 
-###### रेवती - पूषा
+**रेवती - पूषा**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4347,9 +4347,9 @@ To the firm foundation hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/23_pUShA_revatyanveti.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/23_pUShA_revatyanveti.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पूषा᳓ रेव᳓त्य् **अ᳓न्वेति** प᳓न्थाम्।  
 पुष्टिप᳓ती पशुपा᳓ वा᳓ज+++(=अन्न)+++बस्त्यौ+++(बलौ)+++।  
@@ -4360,8 +4360,8 @@ To the firm foundation hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/23_pUShA_revatyanveti.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/23_pUShA_revatyanveti.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 May that lunar mansion Śatabhiṣaj, being pleased with us,  
@@ -4407,9 +4407,9 @@ Aja Ekapād has risen in the east,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/24_khShudrAnpashUnrakhShatu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/24_khShudrAnpashUnrakhShatu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 क्षुद्रा᳓न् पशू᳓न् **रक्षतु** रेव᳓ती नः।  
 गा᳓वो नो अ᳓श्वाँ **अ᳓न्वेतु** पूषा᳓।  
@@ -4420,8 +4420,8 @@ Aja Ekapād has risen in the east,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/24_khShudrAnpashUnrakhShatu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/24_khShudrAnpashUnrakhShatu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 greeting all beings with joy.  
@@ -4463,17 +4463,17 @@ the Proṣṭhapadās, the protectors of immortality.
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 पूष्णे᳓ स्वा᳓हा रेव᳓त्यै+++(=ζ Piscium)+++ स्वा᳓हा । पशु᳓भ्यस् स्वा᳓हा ॥53॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/28_pUShNe_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Pūṣan hail! To Revatī hail!  
@@ -4488,7 +4488,7 @@ To domestic animals hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/25_revatI/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/25_revatI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/revatI.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/revatI.png)
@@ -4504,7 +4504,7 @@ To domestic animals hail!
 </details>
 </div>  
 
-###### अश्विनौ
+**अश्विनौ**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4515,9 +4515,9 @@ To domestic animals hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/25_tadashvinAvashvayujopayAtAm.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/25_tadashvinAvashvayujopayAtAm.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 त᳓द् अश्वि᳓नाव् **अश्वयु᳓जो᳓पयाताम्**।  
 शु᳓भङ् **ग᳓मिष्ठौ** सुय᳓मेभिर् अ᳓श्वैः।  
@@ -4528,8 +4528,8 @@ To domestic animals hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/25_tadashvinAvashvayujopayAtAm.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/25_tadashvinAvashvayujopayAtAm.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Ahi Budhnya goes spreading out,  
@@ -4575,9 +4575,9 @@ Him the soma-drinking Brahmins, worthy of Soma,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/26_yau_devAnAmbhiShajau.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/26_yau_devAnAmbhiShajau.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 यौ᳓ देवा᳓नाम् भिष᳓जौ हव्यवाहौ᳓।  
 वि᳓श्वस्य दूता᳓व् अमृ᳓तस्य गोपौ᳓।  
@@ -4588,8 +4588,8 @@ Him the soma-drinking Brahmins, worthy of Soma,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/26_yau_devAnAmbhiShajau.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/26_yau_devAnAmbhiShajau.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 the Proṣṭhapadās, all protect.  
@@ -4631,9 +4631,9 @@ praising the Budhnya who sits in council,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अश्वि᳓भ्याँ स्वा᳓हा ऽश्वयु᳓ग्भ्याँ स्वा᳓हा ।   
 श्रो᳓त्राय स्वा᳓हा श्रु᳓त्यै स्वा᳓हा ॥54॥
@@ -4641,8 +4641,8 @@ praising the Budhnya who sits in council,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/29_ashvibhyAM_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the two Aśvins hail! To the two Aśvayujas hail!  
@@ -4656,7 +4656,7 @@ To hearing hail! To hearing hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/26_ashvinI/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/26_ashvinI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/ashvinau.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/ashvinau.png)
@@ -4668,7 +4668,7 @@ To hearing hail! To hearing hail!
 </details>
 </div>  
 
-###### भरणी - यमः
+**भरणी - यमः**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4679,9 +4679,9 @@ To hearing hail! To hearing hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/27_apa_pApmAnambharaNIrbharantu.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/27_apa_pApmAnambharaNIrbharantu.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अ᳓प पाप्मा᳓नम् भ᳓रणीर् +++(=35, 39, 41 Arietis)+++ **भरन्तु**।  
 त᳓द् यमो᳓ रा᳓जा भ᳓गवान् **वि᳓चष्टाम्**।  
@@ -4692,8 +4692,8 @@ To hearing hail! To hearing hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/27_apa_pApmAnambharaNIrbharantu.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/27_apa_pApmAnambharaNIrbharantu.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 Enjoying these offered oblations,  
@@ -4741,9 +4741,9 @@ Guarding food of many various kinds,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/28_yasminnakhShatre_yama.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/28_yasminnakhShatre_yama.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 य᳓स्मिन् न᳓क्षत्रे यम᳓ **ए᳓ति** रा᳓जा।  
 य᳓स्मिन्न् एनम् **अभ्य᳓षिञ्चन्त** देवाः᳓।  
@@ -4754,8 +4754,8 @@ Guarding food of many various kinds,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/28_yasminnakhShatre_yama.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/28_yasminnakhShatre_yama.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 may they grant prize-wealth and sacrifice to the sacrificer.  
@@ -4815,9 +4815,9 @@ worshiping their own lunar mansion with an oblation,
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 यमा᳓य स्वा᳓हा ऽपभ᳓रणीभ्यस् स्वा᳓हा ।  
 राज्या᳓य स्वा᳓हा ऽभि᳓जित्यै स्वा᳓हा ॥55॥
@@ -4825,8 +4825,8 @@ worshiping their own lunar mansion with an oblation,
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/30_yamAya_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To Yama hail! To the Apabharaṇīs hail!  
@@ -4840,7 +4840,7 @@ To sovereignty hail! To conquest hail!
 </details>
 </div>
 
-<div class="js_include" includetitle="false" newlevelforh1="6" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/27_bharaNI/">
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/jyotiSham/naxatram/chAndra-naxatram/27-vibhAgaH/27_bharaNI/">
 <details open><summary>विश्वास-टिप्पनी</summary>
 
 [<img src="/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/bharaNI.png" width="250"/>](/devaH/AryaH/hindukaH/classes/lokAntaram/images/naxatram/wiki/bharaNI.png)
@@ -4849,7 +4849,7 @@ To sovereignty hail! To conquest hail!
 </details>
 </div>  
 
-###### अमावास्या
+**अमावास्या**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4859,9 +4859,9 @@ To sovereignty hail! To conquest hail!
 </details>
 </details>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/29_niveshanI.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/3/1_nAxatrAdi/2/29_niveshanI.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 निवे᳓शनी सङ्ग᳓मनी व᳓सूनाव्ँ,  
 वि᳓श्वा रूपा᳓णि व᳓सून्य् **आवेश᳓यन्ती**।  
@@ -4872,8 +4872,8 @@ To sovereignty hail! To conquest hail!
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/29_niveshanI.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/3/1_nAxatrAdi/2/29_niveshanI.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Holder and gatherer of riches,  
@@ -4924,9 +4924,9 @@ ________________
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/4/10_naxatreShTakopadhAnam/29_yatte_devA_adadhurbhAgadheyamamAvAsye.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/4/10_naxatreShTakopadhAnam/29_yatte_devA_adadhurbhAgadheyamamAvAsye.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 य᳓त्ते देवा᳓ अ᳓दधुर्भागधे᳓यम᳓मावास्ये सव्ँव᳓सन्तो महित्वा᳓ । सा᳓ नो यज्ञ᳓म्पिपृहि विश्ववारे रयि᳓न्नो धेहि सुभगे सुवी᳓रम् ।  
 
@@ -4934,16 +4934,16 @@ ________________
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" unfilled title="सर्वाष् टीकाः" url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/079_amAvAsyA/01_yatte_devA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. What portion (*bhāgadhéya*) the gods made for thee, O Amāvāsyā,  
 dwelling together with might, therewith fill our offering, O thou of all  
 choice things; assign to us, O fortunate one, wealth rich in heroes.
 
-###### Notes
+**Notes**
 The verse occurs in TS. (iii. 5. 1¹), with *ádadhus* for *ákṛṇvan* in  
 **a**, and ⌊rectifying the meter⌋ *sā́* for *ténā* in **c**. Ppp.  
 combines *devā ’kṛṇvan* in **a**, and has *saṁvadantas* in **b**, and  
@@ -5120,17 +5120,17 @@ ________________
 </details>
 </div>
 
-<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
+<div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/vishvAsa-prastutiH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अमावास्या᳙यै स्वा᳓हा का᳓माय स्वा᳓हा᳓ ऽऽगत्यै स्वा᳓हा ॥56॥
 </details>
 
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
-<details><summary><h3>सर्वाष् टीकाः ...{Loading}...</h3></summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/yajuH/sarvASh_TIkAH/3/1_nAxatrAdi/naxatra-upahomAH/31_amAvAsyAyai_svAhA.md">
+<details><summary>सर्वाष् टीकाः ...{Loading}...</summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 To the new moon day hail! To desire hail! To attainment hail!

@@ -50,8 +50,8 @@ A persistent pattern in these Vedic rituals is the presence of a single male god
 
 Here, a single male generative deity is associated with a multi-functional cluster of goddesses who actualize the dormant generative capacity of the former. While the Patnī-saṃyāja associated with the Śulagava ritual of the Śukla-yajurveda invokes the goddesses with Agni Gṛhapati as usual, it presents a unique set of them (Pāraskara-Gṛhya-Sūtra 3.8):
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/01_shUlagavaH.md">
-<details open><summary><h2>०१ शूलगवः ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/01_shUlagavaH.md">
+<details open><summary><h3>०१ शूलगवः ...{Loading}...</h3></summary>
 
 शूलगवः १
 </details>
@@ -62,6 +62,7 @@ Here, a single male generative deity is associated with a multi-functional clust
 
 1 [^1] . The spit-ox (sacrificed to Rudra).
 
+
 [^1]:  8, 1. Āśvalāyana-Gṛhya IV, 8.
 </details>
 
@@ -71,8 +72,8 @@ The impaled bull \[sacrifice\]
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/02_svargyaH_pashavyaH_putryo.md">
-<details open><summary><h2>०२ स्वर्ग्यः पशव्यः पुत्र्यो ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/02_svargyaH_pashavyaH_putryo.md">
+<details open><summary><h3>०२ स्वर्ग्यः पशव्यः पुत्र्यो ...{Loading}...</h3></summary>
 
 स्वर्ग्यः पशव्यः पुत्र्यो धन्यो यशस्य आयुष्यः २
 </details>
@@ -83,6 +84,7 @@ The impaled bull \[sacrifice\]
 
 2 [^2] . It procures (to the sacrificer) heavenly rewards, cattle, sons, wealth, renown, long life.
 
+
 [^2]:  Āśvalāyana, loc. cit. § 35.
 </details>
 
@@ -92,8 +94,8 @@ It procures heaven, cattle, sons, riches, renown, long life.
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/03_aupAsanamaraNyaM_hRtvA_vitAnam.md">
-<details open><summary><h2>०३ औपासनमरण्यं हृत्वा वितानम् ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/03_aupAsanamaraNyaM_hRtvA_vitAnam.md">
+<details open><summary><h3>०३ औपासनमरण्यं हृत्वा वितानम् ...{Loading}...</h3></summary>
 
 औपासनमरण्यं हृत्वा वितानं साधयित्वा रौद्रं पशुमालभेत ३
 </details>
@@ -104,6 +106,7 @@ It procures heaven, cattle, sons, riches, renown, long life.
 
 3 [^3] . Having taken the sacred domestic fire to the forest, and having performed the 'outspreading,' he should sacrifice the animal to Rudra.
 
+
 [^3]:  The 'outspreading' is the establishing of the three sacred Śrauta fires, so that the Gṛhya fire is considered as the Gārhapatya, and the Āhavanīya and Dakṣiṇāgni are taken from it.
 </details>
 
@@ -113,8 +116,8 @@ Having taken the aupāsana fire to the forest, and having performed the spreadin
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/04_sANDam.md">
-<details open><summary><h2>०४ साण्डम् ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/04_sANDam.md">
+<details open><summary><h3>०४ साण्डम् ...{Loading}...</h3></summary>
 
 साण्डम् ४
 </details>
@@ -132,8 +135,8 @@ With testicles (i.e., not castrated)
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/05_gaurvA_shabdAt.md">
-<details open><summary><h2>०५ गौर्वा शब्दात् ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/05_gaurvA_shabdAt.md">
+<details open><summary><h3>०५ गौर्वा शब्दात् ...{Loading}...</h3></summary>
 
 गौर्वा शब्दात् ५
 </details>
@@ -144,8 +147,10 @@ With testicles (i.e., not castrated)
 
 5 [^4] . Or (it may be) a cow, on account of the designation.
 
+
 [^4]:  On account of the designation of the sacrifice as śūla-gava.
 </details>
+
 
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
@@ -153,8 +158,8 @@ Or a cow as the name \[of the ritual specifies\]
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/06_vapAM_shrapayitvA_sthAlIpAkamavadAnAni.md">
-<details open><summary><h2>०६ वपां श्रपयित्वा स्थालीपाकमवदानानि ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/06_vapAM_shrapayitvA_sthAlIpAkamavadAnAni.md">
+<details open><summary><h3>०६ वपां श्रपयित्वा स्थालीपाकमवदानानि ...{Loading}...</h3></summary>
 
 वपां श्रपयित्वा स्थालीपाकमवदानानि च रुद्राय वपामन्तरिक्षाय वसां स्थालीपाकमिश्रान्यवदानानि जुहोत्यग्नये रुद्राय शर्वाय पशुपतये उग्रायाशनये भवाय महादेवायेशानायेति च ६
 </details>
@@ -165,6 +170,7 @@ Or a cow as the name \[of the ritual specifies\]
 
 6 [^5] . Having cooked the omentum, a mess of sacrificial food, and the portions cut off (of the victim), he sacrifices the omentum to Rudra, the fat to the Air, and the cut-off portions together with the mess of cooked food to Agni, Rudra, Śarva, Paśupati, Ugra, Aśani, Bhava, Mahādeva, .
 
+
 [^5]:  Āśvalāyana, loc. cit. § 19.
 </details>
 
@@ -174,8 +180,8 @@ Having cooked the omentum, a plate of rice, and the cuts from \[the victim\], he
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/07_vanaspati.md">
-<details open><summary><h2>०७ वनस्पति ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/07_vanaspati.md">
+<details open><summary><h3>०७ वनस्पति ...{Loading}...</h3></summary>
 
 वनस्पति ७
 </details>
@@ -193,8 +199,8 @@ The Vanaspati (offering to the sacrificial post is made).
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/08_sviShTakRdante.md">
-<details open><summary><h2>०८ स्विष्टकृदन्ते ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/08_sviShTakRdante.md">
+<details open><summary><h3>०८ स्विष्टकृदन्ते ...{Loading}...</h3></summary>
 
 स्विष्टकृदन्ते ८
 </details>
@@ -212,8 +218,8 @@ At the end \[offerings are made to Agni\] Sviṣṭakṛt.
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/09_digvyAghAraNam.md">
-<details open><summary><h2>०९ दिग्व्याघारणम् ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/09_digvyAghAraNam.md">
+<details open><summary><h3>०९ दिग्व्याघारणम् ...{Loading}...</h3></summary>
 
 दिग्व्याघारणम् ९
 </details>
@@ -224,6 +230,7 @@ At the end \[offerings are made to Agni\] Sviṣṭakṛt.
 
 9 [^6] . Then (follows) the sprinkling round to the different quarters (of the horizon).
 
+
 [^6]:  Jayarāma: diśāṃ vyāghāraṇaṃ kartavyam iti sūtraśeṣaḥ. tac ca vasayā bhavati yathāgnishomīye.
 </details>
 
@@ -233,8 +240,8 @@ Then the sprinkling to the directions \[is performed\].
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/10_vyAghAraNAnte_patnIH_saMyAjayantIndrANyai.md">
-<details open><summary><h2>१० व्याघारणान्ते पत्नीः संयाजयन्तीन्द्राण्यै ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/10_vyAghAraNAnte_patnIH_saMyAjayantIndrANyai.md">
+<details open><summary><h3>१० व्याघारणान्ते पत्नीः संयाजयन्तीन्द्राण्यै ...{Loading}...</h3></summary>
 
 व्याघारणान्ते पत्नीः संयाजयन्तीन्द्राण्यै रुद्राण्यै शर्वाण्यै भवान्या अग्निं गृहपतिमिति १०
 </details>
@@ -245,6 +252,7 @@ Then the sprinkling to the directions \[is performed\].
 
 10 [^7] . After the sprinkling has been performed, they sacrifice the Patnī-saṃyāja offerings to Indrāṇī, Rudrāṇī, Śarvāṇi, Bhavānī, and Agni Gṛhapati.
 
+
 [^7]:  On the Patnī-saṃyāja offerings, so called because they are chiefly directed to the wives of the gods, see Hillebrandt, Neu- und Vollmondsopfer, pp. 151 seqq.
 </details>
 
@@ -254,8 +262,8 @@ At the end of the sprinkling the offer the Patnī-saṃyāja oblations to Indrā
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/11_lohitaM_pAlAsheShu_kUrcheShu.md">
-<details open><summary><h2>११ लोहितं पालाशेषु कूर्चेषु ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/11_lohitaM_pAlAsheShu_kUrcheShu.md">
+<details open><summary><h3>११ लोहितं पालाशेषु कूर्चेषु ...{Loading}...</h3></summary>
 
 लोहितं पालाशेषु कूर्चेषु रुद्रायसेनाभ्यो बलिं हरति यास्ते रुद्र पुरस्तात्सेनास्ताभ्य एष बलिस्ताभ्यस्ते नमो यास्ते रुद्र दक्षिणतः सेनास्ताभ्य एष बलिस्ताभ्यस्ते नमो यास्ते रुद्र पश्चात्सेनास्ताभ्य एष बलिस्ताभ्यस्ते नमो यास्ते रुद्रोत्तरतः सेनास्ताभ्य एष बलिस्ताभ्यस्ते नमो यास्ते रुद्रोपरिष्टात्सेनास्ताभ्य एष बलिस्ताभ्यस्ते नमो यास्ते रुद्राधस्तात्सेनास्ताभ्य एष बलिस्ताभ्यस्ते नम इति ११
 </details>
@@ -266,7 +274,9 @@ At the end of the sprinkling the offer the Patnī-saṃyāja oblations to Indrā
 
 11 [^8] . The blood he offers in leaves, on (grass-) bunches, as a Bali to Rudra and to his hosts, with (the Mantras),
 
+
 [^8]:  Āśvalāyana, loc. cit. § 22.
+
 
 'The hosts, Rudra, which thou hast to the east, to them this Bali (is given). To them and to thee be adoration!
 
@@ -274,6 +284,7 @@ At the end of the sprinkling the offer the Patnī-saṃyāja oblations to Indrā
 
 downwards, to them this Bali (is given). To them and to thee be adoration!'
 </details>
+
 
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
@@ -283,8 +294,8 @@ He \[then\] offers the blood \[of the sacrificed bull\] as bali with a bunch of 
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/12_UvadhyaM_lohitaliptamagnau_prAsyatyadho.md">
-<details open><summary><h2>१२ ऊवध्यं लोहितलिप्तमग्नौ प्रास्यत्यधो ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/12_UvadhyaM_lohitaliptamagnau_prAsyatyadho.md">
+<details open><summary><h3>१२ ऊवध्यं लोहितलिप्तमग्नौ प्रास्यत्यधो ...{Loading}...</h3></summary>
 
 ऊवध्यं लोहितलिप्तमग्नौ प्रास्यत्यधो वा निखनति १२
 </details>
@@ -295,6 +306,7 @@ He \[then\] offers the blood \[of the sacrificed bull\] as bali with a bunch of 
 
 12 [^9] . The contents of the stomach and of the entrails, besmeared with blood, he throws into the fire or buries them in the earth.
 
+
 [^9]:  As to ūvadhya, comp. Āśvalāyana, § 28.
 </details>
 
@@ -304,8 +316,8 @@ He casts the gut and the blood-smeared remains into the fire or buries them bene
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/13_anuvAtaM_pashumavasthApya_rudrairupatiShThate.md">
-<details open><summary><h2>१३ अनुवातं पशुमवस्थाप्य रुद्रैरुपतिष्ठते ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/13_anuvAtaM_pashumavasthApya_rudrairupatiShThate.md">
+<details open><summary><h3>१३ अनुवातं पशुमवस्थाप्य रुद्रैरुपतिष्ठते ...{Loading}...</h3></summary>
 
 अनुवातं पशुमवस्थाप्य रुद्रैरुपतिष्ठते प्रथमोत्तमाभ्यां वाऽनुवाकाभ्याम् १३
 </details>
@@ -316,6 +328,7 @@ He casts the gut and the blood-smeared remains into the fire or buries them bene
 
 13 [^10] . Having placed the animal so that the wind blows from himself to it, he approaches it with the Rudra hymns, or with the first and last Anuvāka.
 
+
 [^10]:  The Rudra hymns form the sixteenth Adhyāya of the Vājasaneyi Saṃhitā. Either that whole Adhyāya or the first and last Anuvāka of it is recited.
 </details>
 
@@ -325,8 +338,8 @@ Having \[placed the remains of\] the animal such that the wind blows from himsel
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/14_naitasya_pashorgrAmaM_haranti.md">
-<details open><summary><h2>१४ नैतस्य पशोर्ग्रामं हरन्ति ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/14_naitasya_pashorgrAmaM_haranti.md">
+<details open><summary><h3>१४ नैतस्य पशोर्ग्रामं हरन्ति ...{Loading}...</h3></summary>
 
 नैतस्य पशोर्ग्रामं हरन्ति १४
 </details>
@@ -344,8 +357,8 @@ They do not take anything of the animal to the village.
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/15_15.md">
-<details open><summary><h2>१५ एतेनैव गोयज्ञो व्याख्यातः ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/15_15.md">
+<details open><summary><h3>१५ एतेनैव गोयज्ञो व्याख्यातः ...{Loading}...</h3></summary>
 
 एतेनैव गोयज्ञो व्याख्यातः
 
@@ -357,6 +370,7 @@ They do not take anything of the animal to the village.
 
 15 [^11] . Thereby (also) the cow-sacrifice has been declared.
 
+
 [^11]:  Gobhila III, 6.
 </details>
 
@@ -366,8 +380,8 @@ By this the cow-sacrifice is also expounded.
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/16_etenaiva_goyajno_vyAkhyAtaH.md">
-<details open><summary><h2>१६ पायसेनानर्थलुप्तः ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/16_etenaiva_goyajno_vyAkhyAtaH.md">
+<details open><summary><h3>१६ पायसेनानर्थलुप्तः ...{Loading}...</h3></summary>
 
 पायसेनानर्थलुप्तः १६
 </details>
@@ -385,8 +399,8 @@ It is done with an offering of milk, and the \[rituals\] not meant for it are om
 </details>
 </details>
 </div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/17_tasya_tulyavayA_gaurdaxiNA.md">
-<details open><summary><h2>१७ तस्य तुल्यवया गौर्दक्षिणा ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_yajuH/vAjasaneyam/sUtram/pAraskara-gRhyam/vishvAsa-prastutiH/3/08/17_tasya_tulyavayA_gaurdaxiNA.md">
+<details open><summary><h3>१७ तस्य तुल्यवया गौर्दक्षिणा ...{Loading}...</h3></summary>
 
 तस्य तुल्यवया गौर्दक्षिणा १७
 </details>

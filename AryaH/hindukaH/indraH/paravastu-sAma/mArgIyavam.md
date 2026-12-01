@@ -8,18 +8,20 @@ unicode_script = "devanagari"
 
 ## ऋक्
 
-<div class="js_include" includetitle="false" newlevelforh1="3" unfilled="" url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/1_pUrvArchikaH/2/1/19_0115_tadvo_gAya.md">
-<details open><summary><h4>19_0115 तद्वो गाय ...{Loading}...</h4></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_sAma/kauthumam/saMhitA/vishvAsa-prastutiH/1_pUrvArchikaH/2/1/19_0115_tadvo_gAya.md">
+<details open><summary>19_0115 तद्वो गाय ...{Loading}...</summary>
 
-##### ऐन्द्रं काण्डम्
+**ऐन्द्रं काण्डम्**
 त꣡द्वो꣢ गाय सु꣣ते꣡ सचा꣢꣯ पुरुहू꣣ता꣢य꣣ स꣡त्व꣢ने। शं꣢꣫ यद्गवे꣣ न꣢ शा꣣कि꣡ने꣢ ॥ 19:0115 ॥
 
-<div class="js_include" newlevelforh1="2" title="विश्वास-शाकल-प्रस्तुतिः" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/045/22_tadvo_gAya.md">
-<details open><summary><h6>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</h6></summary>
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-शाकल-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/06/045/22_tadvo_gAya.md">
+<details open><summary>विश्वास-शाकल-प्रस्तुतिः ...{Loading}...</summary>
 
-त᳓द् वो᳓ +++(स्तोतारः)+++ गा᳓य᳓+++(त)+++ सुते᳓ +++(सोमे)+++ स᳓चा᳓ +++(=सह)+++,  
-पु᳓रु᳓हूता᳓य +++(=बह्वाहूताय)+++ स᳓त्वने +++(=शत्त्रुसादयित्रे)+++।  
-शं᳓ य᳓द् ग᳓वे᳓ न᳓ शाकि᳓ने᳓ +++(=शक्तिमते)+++।।
+
+
+तद् वो +++(स्तोतारः)+++ गाय+++(त)+++ सु॒ते +++(सोमे)+++ सचा +++(=सह)+++,  
+पुरुहू॒ताय॒ +++(=बह्वाहूताय)+++ सत्व॑ने +++(=शत्त्रुसादयित्रे)+++।  
+शं यद् गवे न शा॒किने +++(=शक्तिमते)+++॥
 
 </details>
 </div>

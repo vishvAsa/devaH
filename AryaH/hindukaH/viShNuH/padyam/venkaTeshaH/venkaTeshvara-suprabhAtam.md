@@ -3,8 +3,7 @@ title: वेङ्कटेश्वरसुप्रभातम्
 unicode_script: devanagari
 ---
 
-<div class="js_include" url="/purANam_vaiShNavam/kAvyam/padyam/shrIvaiShNava-kRtam/prati-vAdi-bhayankarANNangarAryaH/venkaTeshvara-suprabhAtam.md" unfilled newLevelForH1="5" includeTitle="false">   
-
+<div class="js_include" url="/purANam_vaiShNavam/kAvyam/padyam/shrIvaiShNava-kRtam/prati-vAdi-bhayankarANNangarAryaH/venkaTeshvara-suprabhAtam.md" unfilled newLevelForH1="1" includeTitle="false">
 ## गोविन्दजागरणम्
 कौसल्या-सुप्रजा राम  
 पूर्वा संध्या प्रवर्तते ।  

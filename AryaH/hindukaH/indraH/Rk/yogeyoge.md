@@ -7,8 +7,8 @@ unicode_script: devanagari
 प्रयाणे विनियोगः।
 
 ## मन्त्रः
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/030/07_yogeyoge_tavastaraM.md">
-<details open><summary><h2>०७ योगेयोगे तवस्तरं ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/030/07_yogeyoge_tavastaraM.md">
+<details open><summary><h3>०७ योगेयोगे तवस्तरं ...{Loading}...</h3></summary>
 
 +++(रथादि)+++यो᳓गेयोगे तव᳓स्+++(=गति[वत्])+++तरव्ँ  
 वा᳓जेवाजे हवामहे ।  

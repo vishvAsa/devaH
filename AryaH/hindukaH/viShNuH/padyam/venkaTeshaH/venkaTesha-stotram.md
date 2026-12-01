@@ -2,8 +2,7 @@
 title: वेङ्कटेश-स्तोत्रम्
 unicode_script: devanagari
 ---
-<div class="js_include" url="/purANam_vaiShNavam/kAvyam/padyam/venkaTeshvaraH/venkaTesha-stotram" unfilled newLevelForH1="5" includeTitle="false">  
-
+<div class="js_include" url="/purANam_vaiShNavam/kAvyam/padyam/venkaTeshvaraH/venkaTesha-stotram" unfilled newLevelForH1="1" includeTitle="false">
 ## लोकपतिस्तुतिः
 कमला-कुच-चूचुक-कुङ्कमतो  
 नियताऽरुणिताऽतुल-नील-तनो ।  

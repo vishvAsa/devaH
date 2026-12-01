@@ -7,18 +7,18 @@ title: आशुः शिशानो (तैत्तिरीयम्)
 unicode_script: devanagari
 
 ---
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam">
-<details open><summary><h5>०४ अग्निप्रणयनाङ्गमप्रतिरथसूक्तम् ...{Loading}...</h5></summary>
+<div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/sarva-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam">
+<details open><summary>०४ अग्निप्रणयनाङ्गमप्रतिरथसूक्तम् ...{Loading}...</summary>
 
 त्रिष्टुप्  १३,   
 १५ अनुष्टुप ।  
 अग्निर्ऋषिः
 चतुर्थकाण्डे षष्ठप्रपाठके चतुर्थोऽनुवाकः
-###### 01 आशुः शिशानो - त्रिष्टुप्
+**01 आशुः शिशानो - त्रिष्टुप्**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/01_AshuH_shishAno.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/01_AshuH_shishAno.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 आशुः᳓ शि᳓शानो+++(=तीक्ष्णो)+++ वृषभो᳓ न᳓ युध्मो᳓+++(=योधा)+++  
 घनाघनः᳓+++(=घातकः)+++ क्षो᳓भणश् चर्षणीना᳓म्+++(=पदातीनाम्)+++।  
@@ -29,9 +29,9 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/01_AshuH_shishAno.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/01_AshuH_shishAno.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -578,12 +578,12 @@ Rasch, die Waffe wetzend wie ein furchtbarer Stier die Hörner, immer dreinschla
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 2. Swift, sharp, terrible like a bull, greatly smiting, disturber of men  
 (*carṣaṇí*), roaring, unwinking, sole hero, Indra conquered a hundred  
 armies together.
 
-##### Notes
+**Notes**
 This verse ⌊RV. vs. 1⌋ agrees throughout with the RV. text; SV. and VS.  
 show no variants from RV. through the whole hymn; TS.MS. read here in  
 **a** *yudhmás* for *bhīmás*, and MS. has also *kṣóbhanas*. The mss.  
@@ -642,7 +642,7 @@ Der schnelle, der gleich wildem Stier erregt ist, der starke Kämpfer, der die M
 
 </div>
 
-###### 02 सङ्क्रन्दनेनानिमिषेण जिष्णुना - त्रिष्टुप्
+**02 सङ्क्रन्दनेनानिमिषेण जिष्णुना - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -652,9 +652,9 @@ Der schnelle, der gleich wildem Stier erregt ist, der starke Kämpfer, der die M
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/02_saMkrandanenAnimiSheNa_jiShNunA.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/02_saMkrandanenAnimiSheNa_jiShNunA.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 सङ्क्र᳓न्दनेनानिमिषे᳓ण जिष्णु᳓ना  
 युत्-कारे᳓ण+++(=युद्धकारिणा)+++ दुश्च्यवने᳓न धृष्णु᳓ना+++(=निर्भयेन)+++।  
@@ -665,9 +665,9 @@ Der schnelle, der gleich wildem Stier erregt ist, der starke Kämpfer, der die M
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/02_saMkrandanenAnimiSheNa_jiShNunA.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/02_saMkrandanenAnimiSheNa_jiShNunA.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -1111,12 +1111,12 @@ Zusammen mit dem Heerrufer, der die Augen offen haltend, dem siegreichen, streit
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 3. With the roaring, unwinking, conquering, invincible, immovable, bold  
 one—with Indra thus conquer, thus overpower the fighters, O men, with  
 the arrow-armed bull (*vṛ́ṣan*).
 
-##### Notes
+**Notes**
 RV. ⌊vs. 2⌋ begins **b** with *yutkāréṇa*, and all the other texts agree  
 with it. The comm. carelessly reads *yodhyena* instead of *ay-*,  
 explaining it by *yuddhasaṁsaktena;* he takes *yúdhas* in **d** as  
@@ -1160,11 +1160,11 @@ Mit ihm, dem Donnrer, der nicht schlummernd Sieg gewinnt, der Schlacht erregt vo
 
 </div>
 
-###### 03 स इषुहस्तैः - त्रिष्टुप्
+**03 स इषुहस्तैः - त्रिष्टुप्**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/03_sa_iShuhastaiH.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/03_sa_iShuhastaiH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 स᳓ इ᳓षु-हस्तैः स᳓ निषङ्गि᳓भिर् +++(=खड्गिभिर्)+++ वशी᳓  
 **सँ᳓स्रष्टा**+++(=संमिश्रकः)+++ स᳓ यु᳓ध+++(=योद्धा)+++ इ᳓न्द्रो +++(पर)+++गणे᳓न।  
@@ -1175,9 +1175,9 @@ Mit ihm, dem Donnrer, der nicht schlummernd Sieg gewinnt, der Schlacht erregt vo
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/03_sa_iShuhastaiH.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/03_sa_iShuhastaiH.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -1685,13 +1685,13 @@ Er ist mit seinen Pfeilträgern, er mit den Köchergewappneten, er mit seinem Ge
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 4. He with the arrow-armed, he with the quiver-hung, \[is\] controller;  
 he, Indra with his train, brings together the fighters—\[he,\]  
 conquering those brought together, soma-drinker, defiant with his arms,  
 of formidable bow, shooting with fitted \[arrows\].
 
-##### Notes
+**Notes**
 ⌊Vs. 3 in RV.⌋ TS.MS. read in **d** *ūrdhvádhanvā;* and MS. has a very  
 different **b**, *sáṁsṛṣṭāsu yutsv índro gaṇéṣu*. Many of the mss. (as  
 often in such words) read in **b** *sáṁsṛṣṭā;* some (as also elsewhere)  
@@ -1742,7 +1742,7 @@ Mit seiner Schar, die Pfeile trägt und Köcher, theilt seine Kämpfe der gewalt
 
 </div>
 
-###### 04 बृहस्पते परि - त्रिष्टुप्
+**04 बृहस्पते परि - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -1752,9 +1752,9 @@ Mit seiner Schar, die Pfeile trägt und Köcher, theilt seine Kämpfe der gewalt
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/04_bRhaspate_pari.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/04_bRhaspate_pari.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 बृ᳓हस्+++(=वाचस्)+++पते प᳓रि **दीया**+++(=द्रव)+++ र᳓थेन  
 रक्षो-हा᳓ ऽमि᳓त्राँ **अपबा᳓धमानः**।  
@@ -1765,9 +1765,9 @@ Mit seiner Schar, die Pfeile trägt und Köcher, theilt seine Kämpfe der gewalt
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/04_bRhaspate_pari.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/04_bRhaspate_pari.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : बृहस्पतिः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -2215,7 +2215,7 @@ Brihaspati, flieg' her mit deinem Wagen, Gespenster tödtend, jeden Feind verjag
 
 </div>
 
-###### 05 गोत्रभिदं गोविदम् - त्रिष्टुप्
+**05 गोत्रभिदं गोविदम् - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2225,9 +2225,9 @@ Brihaspati, flieg' her mit deinem Wagen, Gespenster tödtend, jeden Feind verjag
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/06_gotrabhidaM_govidaM.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/06_gotrabhidaM_govidaM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 गोत्र-भि᳓दं गो-वि᳓दं व᳓ज्र-बाहुं  
 ज᳓यन्तम् अ᳓ज्म+++(म्)+++ प्रमृण᳓न्तम् ओ᳓जसा।  
@@ -2238,9 +2238,9 @@ Brihaspati, flieg' her mit deinem Wagen, Gespenster tödtend, jeden Feind verjag
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/06_gotrabhidaM_govidaM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/06_gotrabhidaM_govidaM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -2680,7 +2680,7 @@ Der blitzbewehrt den Stall erschliesst, die Kühe erringt und Bahn sich bricht m
 
 </div>
 
-###### 06 बलविज्ञाय स्थविरः - त्रिष्टुप्
+**06 बलविज्ञाय स्थविरः - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -2690,9 +2690,9 @@ Der blitzbewehrt den Stall erschliesst, die Kühe erringt und Bahn sich bricht m
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/05_balavijnAyaH_sthaviraH.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/05_balavijnAyaH_sthaviraH.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 बलविज्ञायः᳓ स्थ᳓विरः प्र᳓वीरः  
 स᳓हस्वान् वाजी᳓ स᳓हमान उग्रः᳓।  
@@ -2703,9 +2703,9 @@ Der blitzbewehrt den Stall erschliesst, die Kühe erringt und Bahn sich bricht m
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/05_balavijnAyaH_sthaviraH.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/05_balavijnAyaH_sthaviraH.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -3248,13 +3248,13 @@ An seiner Stärke zu erkennen, standfest, ein hervorragender Held, überlegen, s
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 5. To be known by his strength, stout, foremost hero, powerful, vigorous  
 (*vājín*), overpowering, formidable, excelling heroes, excelling  
 warriors, conquering with power—mount, O Indra, the victorious  
 kine-winning chariot.
 
-##### Notes
+**Notes**
   
   
   
@@ -3315,7 +3315,7 @@ Durch Stärke kenntlich, fest, der Helden kühnster, siegreich, gewaltig, stark 
 
 </div>
 
-###### 07 अभि गोत्राणि - त्रिष्टुप्
+**07 अभि गोत्राणि - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -3325,9 +3325,9 @@ Durch Stärke kenntlich, fest, der Helden kühnster, siegreich, gewaltig, stark 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/07_abhi_gotrANi.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/07_abhi_gotrANi.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अभि᳓गोत्रा᳓णि स᳓हसा **गा᳓हमानो**  
 ऽदायो᳓ वीर᳓श् शत᳓-मन्युर् इ᳓न्द्रः।  
@@ -3338,9 +3338,9 @@ Durch Stärke kenntlich, fest, der Helden kühnster, siegreich, gewaltig, stark 
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/07_abhi_gotrANi.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/07_abhi_gotrANi.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -3788,12 +3788,12 @@ Der mit Gewalt in die Kuhställe eindringt, ohne Erbarmen, der Held Indra mit hu
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 7. Plunging with power into the cow-stalls, Indra, pitiless, formidable,  
 of hundred-fold fury, immovable, overpowering fighters, invincible—let  
 him favor our armies in the fights.
 
-##### Notes
+**Notes**
 The stalls, namely, in which the kine are shut up by the Asuras. All the  
 *saṁhitā*-mss. read *‘dāyá ugráḥ* at beginning of **b**, but all the  
 *pada*-mss. (except one of SPP's) give *adayáḥ*, and one of ours puts  
@@ -3845,11 +3845,11 @@ Der mit Gewalt sich in die Ställe eintaucht, Held Indra ohne Mitleid vielfach z
 
 </div>
 
-###### 08 इन्द्र आसाम् - त्रिष्टुप्
+**08 इन्द्र आसाम् - त्रिष्टुप्**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/08_indra_AsAM.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/08_indra_AsAM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 इ᳓न्द्र आसां नेता᳓, बृ᳓हस्प᳓तिर्  
 द᳓क्षिणा, यज्ञः᳓ पुर᳓ **एतु** सो᳓मः।  
@@ -3860,9 +3860,9 @@ Der mit Gewalt sich in die Ställe eintaucht, Held Indra ohne Mitleid vielfach z
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/08_indra_AsAM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/08_indra_AsAM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -4332,12 +4332,12 @@ Indra soll als deren Anführer, Brihaspati, die Daksina, das Opfer und Soma vora
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 9. Indra \[be\] their leader; let Bṛihaspati, the sacrificial gift, the  
 sacrifice, soma, go in front; in the midst of the smashing conquering  
 armies of the gods let the Maruts go.
 
-##### Notes
+**Notes**
 ⌊RV. vs. 8⌋ The text of MS. agrees throughout with ours; the others read  
 *āsām* in **a**, and *ágram* (for *mádhye*) in **d** ⌊but TS. *ágre*⌋.  
 The comm. does here a thing which is hardly paralleled elsewhere in his  
@@ -4397,7 +4397,7 @@ Ihr Führer sei uns Indra und Brihaspati, vor dringe Opfer, Opferlohn und Soma, 
 
 </div>
 
-###### 09 इन्द्रस्य वृष्णो - त्रिष्टुप्
+**09 इन्द्रस्य वृष्णो - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -4407,9 +4407,9 @@ Ihr Führer sei uns Indra und Brihaspati, vor dringe Opfer, Opferlohn und Soma, 
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/09_indrasya_vRShNo.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/09_indrasya_vRShNo.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 इ᳓न्द्रस्य वृ᳓ष्णो, व᳓रुणस्य रा᳓ज्ञ,  
 आदित्या᳓नां मरु᳓ताँ श᳓र्ध उग्र᳓म्।  
@@ -4420,9 +4420,9 @@ Ihr Führer sei uns Indra und Brihaspati, vor dringe Opfer, Opferlohn und Soma, 
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/09_indrasya_vRShNo.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/09_indrasya_vRShNo.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -4874,12 +4874,12 @@ Das Getöse des Bullen Indra, des Königs Varuna, der Aditya´s - der Marut gewa
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 10. Of Indra the bull (*vṛ́ṣan*), of king Varuṇa, of the Ādityas, of the  
 Maruts, the spirit (*śárdhas*) \[is\] formidable; the noise of the  
 great-minded, creation-stirring, conquering gods hath arisen.
 
-##### Notes
+**Notes**
 ⌊RV. vs. 9.⌋ All the other texts agree with ours throughout.
 </details>
 
@@ -4919,11 +4919,11 @@ Des Königs Varuna, des Helden Indra, der Maruts, der Aditja's Schar ist mächti
 
 </div>
 
-###### 10 अस्माकमिन्द्रः समृतेषु - त्रिष्टुप्
+**10 अस्माकमिन्द्रः समृतेषु - त्रिष्टुप्**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/11_asmAkamindraH_samRteShu.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/11_asmAkamindraH_samRteShu.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 अस्का᳓कम् इ᳓न्द्रः स᳓म्-ऋतेषु ध्वजे᳓ष्व्  
 अस्मा᳓कं या᳓ इ᳓षवस् ता᳓ **जयन्तु**।  
@@ -4934,9 +4934,9 @@ Des Königs Varuna, des Helden Indra, der Maruts, der Aditja's Schar ist mächti
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/11_asmAkamindraH_samRteShu.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/11_asmAkamindraH_samRteShu.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -5358,12 +5358,12 @@ Unser sei Indra, wann die Feldzeichen zusammentreffen. Unsere Pfeile, die sollen
 
 <details><summary>Whitney</summary>
 
-##### Translation
+**Translation**
 11. Indra \[is\] ours when the banners meet \[in conflict\]; let the  
 arrows that are ours conquer; let our heroes be superior; us, O gods,  
 aid ye at the invocations.
 
-##### Notes
+**Notes**
 All the other texts read in **d** *asmā́ṅ u devās;* and MS. has the  
 peculiar ending *bháreṣv ā́*. The verse is vs. 11 of the RV. hymn, RV.  
 vs. 10 being omitted in the Atharvan (save as it is found in part as  
@@ -5404,7 +5404,7 @@ Es schirme unsre Kämpf' und Fahnen Indra; es seien unsre Pfeile, die da siegen,
 
 </div>
 
-###### 11 उद्धर्षय मघवन्नायुधान्युत्सत्वनाम् - त्रिष्टुप्
+**11 उद्धर्षय मघवन्नायुधान्युत्सत्वनाम् - त्रिष्टुप्**
 
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -5414,9 +5414,9 @@ Es schirme unsre Kämpf' und Fahnen Indra; es seien unsre Pfeile, die da siegen,
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/10_uddharShaya_maghavannAyudhAnyutsatvanAM.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/103/10_uddharShaya_maghavannAyudhAnyutsatvanAM.md">
 
-<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **उ᳓द्+धर्षय** मघवन्न् आ᳓युधान्य्  
 उ᳓त् स᳓त्वनां+++(=योद्धॄणां)+++ मामका᳓नां म᳓हाँसि।  
@@ -5427,9 +5427,9 @@ Es schirme unsre Kämpf' und Fahnen Indra; es seien unsre Pfeile, die da siegen,
 
 </div>
 
-<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/10_uddharShaya_maghavannAyudhAnyutsatvanAM.md">
+<div class="js_include collapsed" fieldnames="devataa,RShiH,ChandaH" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/103/10_uddharShaya_maghavannAyudhAnyutsatvanAM.md">
 
-<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 devataa : इन्द्रः
 
 RShiH : अप्रतिरथ ऐन्द्रः
@@ -5740,11 +5740,11 @@ Empor, o mächt'ger, richte unsre Waffen, empor die Geister meiner tapfern Helde
 
 </div>
 
-###### 12 उप प्रेत
+**12 उप प्रेत**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/201_upa_preta.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/201_upa_preta.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **उ᳓प प्रे᳓त ज᳓यता** नरस्  
 स्थिरा᳓ वस् **सन्तु** बाह᳓वः ।  
@@ -5755,9 +5755,9 @@ Empor, o mächt'ger, richte unsre Waffen, empor die Geister meiner tapfern Helde
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/201_upa_preta.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/201_upa_preta.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Go ye forward, O heroes; conquer;  
@@ -5835,11 +5835,11 @@ That ye may be unassailable.
 
 </div>
 
-###### 13 अव॑सृष्टा॒ परा॑ पत॒
+**13 अव॑सृष्टा॒ परा॑ पत॒**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/204_avasRShTA_parA.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/204_avasRShTA_parA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 **अ᳓वसृष्टा प᳓रा पत**  
 श᳓रव्ये ब्र᳓ह्म-सँशिता ।  
@@ -5850,9 +5850,9 @@ That ye may be unassailable.
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/204_avasRShTA_parA.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/204_avasRShTA_parA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Let loose, fly forward,  
@@ -5953,11 +5953,11 @@ leave not any of them remaining.
 
 </div>
 
-###### 14 मर्मा॑णि ते॒
+**14 मर्मा॑णि ते॒**
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/207_marmANi_te.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/207_marmANi_te.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary>विश्वास-प्रस्तुतिः …{Loading}…</summary>
 
 म᳓र्माणि ते व᳓र्मभिश् **छादयामि**  
 सो᳓मस् त्वा रा᳓जा ऽमृ᳓तेनाभि᳓ **वस्ताम्** ।  
@@ -5968,9 +5968,9 @@ leave not any of them remaining.
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/207_marmANi_te.md">
+<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/207_marmANi_te.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Thy vital parts I clothe with armour;  
@@ -6033,10 +6033,10 @@ May the gods take delight in thy victory.
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/15_yatra_bANAs_sampatanti.md">
+<div class="js_include" newlevelforh1="b[]" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/15_yatra_bANAs_sampatanti.md">
 </div>
 
-<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/15_yatra_bANAs_sampatanti.md">
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/15_yatra_bANAs_sampatanti.md">
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
