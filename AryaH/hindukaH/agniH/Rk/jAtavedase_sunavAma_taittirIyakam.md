@@ -31,7 +31,7 @@ unicode_script = "devanagari"
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/099/01_jAtavedase_sunavAma.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 जात᳓वेदसे+++(=जातज्ञानाय)+++ **सुनवाम** सो᳓मम्  
 अरातीयतो᳓+++(=शत्रुकामाय)+++ **नि᳓दहाति** वे᳓दः+++(=वेत्तीति)+++।  
@@ -44,7 +44,7 @@ unicode_script = "devanagari"
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/099/01_jAtavedase_sunavAma.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निरग्निर्जातवेदा वा
@@ -427,7 +427,7 @@ Dem Wesenkenner lasst uns Soma brauen, des Bösen Reichthum möge er verbrennen,
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/04_tAm_agnivarNAm.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 ता᳓म् अग्नि᳓वर्णां त᳓पसा ज्व᳓लन्तीं  
 वैरोचनीं᳓ कर्मफले᳓षु जु᳓ष्टाम्।  
@@ -440,7 +440,7 @@ Dem Wesenkenner lasst uns Soma brauen, des Bösen Reichthum möge er verbrennen,
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/04_tAm_agnivarNAm.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>त्रिभुवनः</summary>
 
 I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the austerity, brilliant, standing in the fruits of the works; O good-crossing one, salutation to you, who make across.
@@ -497,7 +497,7 @@ I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the
 
 <div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/189/02_agne_tvaM.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h3>विश्वास-प्रस्तुतिः …{Loading}…</h3></summary>
 
 अ᳓ग्ने त्वं᳓ पारया न᳓व्यो+++(=स्तोतव्यः/ नवः)+++ अस्मा᳓न्त्  
 स्वस्ति᳓भिर् अ᳓ति दुर्गा᳓णि वि᳓श्वा।  
@@ -510,7 +510,7 @@ I obtain the shelter of the goddess Durga, the fire-coloured one, shining by the
 
 <div class="js_include collapsed" newlevelforh1="3" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/189/02_agne_tvaM.md">
 
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h3>सर्वाष् टीकाः …{Loading}…</h3></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -949,7 +949,7 @@ O führ aufs neue Agni uns hinüber durch deinen Segen über alle Leiden; Sei ei
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/004/09_vishvAni_no.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 वि᳓श्वानि नो दुर्ग᳓हा जातवेदः  
 सि᳓न्धुं न᳓ नावा᳓ दुरिता᳓ति पर्षि  
@@ -961,7 +961,7 @@ O führ aufs neue Agni uns hinüber durch deinen Segen über alle Leiden; Sei ei
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/004/09_vishvAni_no.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1391,7 +1391,7 @@ O Wesenkenner fahr uns über alle Gefahr und Noth wie übers Meer mit Schiffen; 
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/09_pRtanAjitaM_sahamAnam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 पृतनाजि᳓तँ स᳓हमानम् उग्र᳓म्  
 अग्निँ᳓ **हुवेम** परमा᳓त् सध᳓स्थात्+++(=सहवासाद् [देशात्])+++।  
@@ -1404,7 +1404,7 @@ O Wesenkenner fahr uns über alle Gefahr und Noth wie übers Meer mit Schiffen; 
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/07/063_duritanAshanam/01_pRtanAjitaM_sahamAnamagnimukthyairhavAmahe.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -1431,10 +1431,10 @@ The verse has no *jagatī* character at all.
 We call with lauds from his most lofty dwelling victorious Agni, conqueror in battles. May he conveyus over all distresses, may the God Agni bear us past our troubles.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-पृ॑तना॒जितं॒ सह॑मानम॒ग्निमु॒क्थ्यैर्ह॑वामहे पर॒मात्स॒धस्था॑त्।  
-स नः॑ पर्ष॒दति॑ दु॒र्गाणि॒ विश्वा॒ क्षाम॑द्दे॒वोऽति॑ दुरि॒तान्य॒ग्निः ॥
+पृतनाजि᳓तं स᳓हमानम् अग्नि᳓म् उक्थ्यै᳓र् हवामहे परमा᳓त् सध᳓स्थात् ।  
+स᳓ नः पर्षद् अ᳓ति दुर्गा᳓णि वि᳓श्वा क्षा᳓मद् देवो᳓ ऽति दुरिता᳓न्य् अग्निः᳓ ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -1599,7 +1599,7 @@ We sacrifice from the high place of seat for the fire, the winner of the armies,
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/12_pratnoShi_kam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 प्रत्नो᳓ऽषि+++(=प्रत्नः असि; भास्कर-सायणौ "प्रतनोषि")+++ कम्+++(=सुखं)+++ ई᳓ड्यो अध्वरे᳓षु  
 सना᳓च्+++(=दातृत्वाच्)+++ च हो᳓ता न᳓व्यश् +++(=स्तुत्यः)+++ च **स᳓त्सि**।  
@@ -1611,7 +1611,7 @@ We sacrifice from the high place of seat for the fire, the winner of the armies,
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/011/10_pratno_hi.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - अग्निः
@@ -1711,10 +1711,10 @@ yajasva ← √yaj- (root)
 स्वां चा॑ग्ने त॒न्वं॑ पि॒प्रय॑स्वा॒स्मभ्यं॑ च॒ सौभ॑ग॒मा य॑जस्व ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्र॒त्नो हि कमीड्यो॑ अध्व॒रेषु॑ स॒नाच्च॒ होता॒ नव्य॑श्च॒ सत्सि॑।  
-स्वां चा॑ग्ने त॒न्वं᳡ पि॒प्राय॑स्वा॒स्मभ्यं॑ च॒ सौभ॑ग॒मा य॑जस्व ॥
+प्रत्नो᳓ हि᳓ कम् ई᳓ड्यो अध्वरे᳓षु सना᳓च् च हो᳓ता न᳓व्यश् च स᳓त्सि ।  
+स्वा᳓म् चाग्ने तन्वं᳙ पिप्रा᳓यस्वास्म᳓भ्यं च सौ᳓भगम् आ᳓ यजस्व ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीयारण्यकम्</summary>
@@ -2015,12 +2015,12 @@ Denn als der ehemalige, bei den Opfern zu berufende Hotri, hast du seit alters d
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Since, an ancient one, to be praised at the sacrifices, thou sittest  
 as *hótar* both of old and recent—do thou, O Agni, both gratify thine  
 own self, and bestow (*ā-yaj*) good fortune on us.
 
-###### Notes
+**Notes**
 The verse is RV. viii. 11. 10 (also TA. x. 1⁶⁹). Our text has several  
 bad readings, which are corrected in the other version: *kám* in **a**  
 should be *kam*, *satsi* should be *sátsi*, and *piprā́yasva* should be  
@@ -2106,7 +2106,7 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/vishvAsa-prastutiH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 गो᳓भिर् जु᳓ष्टम् +++(उद्दिश्य)+++, +++(पापेन)+++ अयु᳓जो, नि᳓षिक्तं +++(चोद्दिश्य)+++  
 त᳓वेन्द्र+++(←स्वरः परिष्कृतः)+++ वि᳓ष्णोर्+++(=व्यापकस्य)+++ अ᳓नु स᳓ञ्चरेम।  
@@ -2119,7 +2119,7 @@ Denn als uralter Priester bei den Festen setz' nieder dich, zu preisen jetzt wie
 
 <div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/06_mahA-nArAyaNopaniShat/01_11_jAtavedase_sunavAma_taittirIyakam/14_gobhir_juShTam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>मूलम्</summary>
 
 गोभि॒र् जुष्ट॑म्, अ॒युजो॒, निषि॑क्तं॒

@@ -33,7 +33,7 @@ may Soma, the lord of wealth, grant wealth;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/15_uduttamaM_varuNa.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द्  
 अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय  
@@ -44,7 +44,7 @@ may Soma, the lord of wealth, grant wealth;
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/15_uduttamaM_varuNa.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -135,12 +135,13 @@ syāma ← √as- 1 (root)
 अथा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तये स्याम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उदु॑त्त॒मं व॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
-अधा॑ व॒यमा॑दित्य व्र॒ते त॒वाना॑गसो॒ अदि॑तये स्याम ॥  
-उदु॑त्त॒मंव॑रुण॒ पाश॑म॒स्मदवा॑ध॒मं वि म॑ध्य॒मं श्र॑थाय।  
-अधा॑ व॒यमा॑दित्य व्र॒ते तवाना॑गसो॒ अदि॑तयेस्याम ॥
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय ।  
+अ᳓धा वय᳓म् आदित्य व्रते᳓ तवा᳓नागसो अ᳓दितये स्याम ॥
+
+उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द् अ᳓वाधमं᳓ श्रथाय ।  
+अ᳓धा वय᳓म् आदित्य व्रते᳓ त᳓वा᳓नागसो अ᳓दितये स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -537,12 +538,12 @@ Löse die oberste Schlinge von uns, o Varuna, löse die unterste ab, löse die m
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down the  
 lowest, off the midmost; then may we, O Āditya, in thy sphere (*vratá*),  
 be guiltless unto Aditi.
 
-###### Notes
+**Notes**
 The verse is RV. i. 24. 15, and found also as VS. xii. 12, and in TS.  
 (i. 5. 11³ et al.), MS. (i. 2. 18 et al.), SV. i. 589 (Nāigeya appendix  
 i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of  
@@ -550,12 +551,12 @@ i. 4), and MB. (i. 7. 10). All agree in reading *áthā* at beginning of
 further put *vayam* after *vraté* in **c**, while SV. accents *anāgásas*  
 in **d**. ⌊Knauer, Index to MGS., p. 148, cites many occurrences of the  
 verse.⌋ ⌊Repeated below as xviii. 4. 69.⌋  
-###### Translation
+**Translation**
 69. Loosen up the uppermost fetter from us, O Varuṇa, \[loosen\] down  
 the lowest, off the midmost; then may we in thy sphere, O Āditya, be  
 guiltless unto Aditi.
 
-###### Notes
+**Notes**
 The verse ⌊which is RV. i. 24. 15, etc.⌋ occurred above as vii. 83. 3  
 ⌊which see⌋; among our mss., only O.R. write it out in full. The comm.  
 notices the repetition, yet goes on to give a full explication. In Kāuś.  
@@ -666,7 +667,7 @@ O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchs
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/1/2_somayAgArambhaH/08_anasi_sthApanam/astabhnAd_dyAm.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 **अ᳓स्तभ्नाद्** द्या᳓म् ऋषभो᳓+++(=वर्षिता)+++ अन्त᳓रिक्षम्   
 **अ᳓मिमीत** वरिमा᳓णम्+++(=उरुत्वम्)+++ पृथिव्याः᳓ +++(सूर्यग्रहणेन?)+++।   
@@ -678,7 +679,7 @@ O Varuna, lös' ab von uns die Stricke, den untersten, den mittelsten und höchs
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/08/042/01_astabhnAddyAmasuro_vishvavedA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -1163,7 +1164,7 @@ One has engendered all beings;
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/089/05_yatkiM_chedaM.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓त् किं᳓ चेदं᳓ वरुण दै᳓व्ये+++(←देव+यञ्)+++ ज᳓ने+++(देवेषु)+++,  
 ऽभिद्रोहं᳓ मनुष्या᳙श् च᳓रामसि।   
@@ -1175,7 +1176,7 @@ One has engendered all beings;
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/089/05_yatkiM_chedaM.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -1271,7 +1272,7 @@ tásmāt ← sá- ~ tá- (pronoun)
 
 <details><summary>मूलम् - शाकलम्</summary>
 
-यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
+यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चरा॑मसि ।  
 अचि॑त्ती॒ यत्तव॒ धर्मा॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
 </details>
 
@@ -1281,10 +1282,10 @@ tásmāt ← sá- ~ tá- (pronoun)
 अ᳓चित्ती य᳓त् त᳓व ध᳓र्मा युयोपिम᳓ मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्किं चे॒दं व॑रुण॒ दैव्ये॒ जने॑ऽभिद्रो॒हं म॑नु॒ष्या॒३॒॑श्चर॑न्ति।  
-अचि॑त्त्या॒ चेत्तव॒ धर्मं॑ युयोपि॒म मा न॒स्तस्मा॒देन॑सो देव रीरिषः ॥
+य᳓त् किं᳓ चेदं᳓ वरुण दै᳓व्ये ज᳓ने ऽभिद्रोहं᳓ मनुष्या᳙३श् च᳓रन्ति ।  
+अ᳓चित्त्या चे᳓त् त᳓व ध᳓र्म युयोपिम᳓ मा᳓ नस् त᳓स्माद् ए᳓नसो देव रीरिषः ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1536,7 +1537,7 @@ _________
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - पदार्थः</summary>
 
-पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
+पदार्थान्वयभाषाः -  (वरुण) हे अति उत्तम परमेश्वर ! (मनुष्याः) मनुष्य (इदम्) यह (यत् किम् च) जो कुछ भी (अभिद्रोहम्) अपकार (दैव्ये) विद्वानों के बीच विद्वान् (जने) मनुष्य पर (चरन्ति) करते हैं। (च) और (इत्) भी (अचित्त्या) अचेतनपन से (तव) तेरे (धर्म्म) धर्म को (युयोपिम) हमने तोड़ा है, (देव) हे प्रकाशमय परमात्मन् ! (नः) हमें (तस्मात्) उस (एनसः) पाप से (मा रीरिषः) मत नष्ट कर ॥३॥
 </details>
 
 <details><summary>पण्डित क्षेमकरणदास त्रिवेदी - भावार्थः</summary>
@@ -1598,12 +1599,12 @@ Was wir Menschen auch als Frevel am göttlichen Volke hier begehen, o Varuna, we
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. Whatever, O Varuṇa, that is hateful to the people of the gods human  
 beings practise here, if without intention we have obstructed thine  
 ordinances (*dhármān*), do not, O god, harm us for that sin.
 
-###### Notes
+**Notes**
 The verse is RV. vii. 89. 5, which, however, reads at end of **b**  
 *cárāmasi*, and at beginning of **c** *ácittī yát táva* etc. TS. (iii.  
 4. 11⁶) and MS. (iv. 12. 6) agree precisely with RV.  
@@ -1655,7 +1656,7 @@ Was wir auch hier, o Varuna, nach Menschen Art für Unrecht üben am Geschlecht 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/05/085/08_kitavAso_yadriripurna.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(ऋत्विजः)+++ कितवा᳓सो य᳓द् रिरिपु᳓र्+++(=लिलिपुः)+++ न᳓ दीवि᳓+++(देवकर्मणि)+++,  
 य᳓द् वा ऽघा सत्य᳓म् उत᳓ य᳓न् न᳓ विद्म᳓ ।  
@@ -1667,7 +1668,7 @@ Was wir auch hier, o Varuna, nach Menschen Art für Unrecht üben am Geschlecht 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/05/085/08_kitavAso_yadriripurna.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -2143,7 +2144,7 @@ through you two may we conquer all battle-hosts!
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/14_ava_te.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 अ᳓व ते **हे᳓ळो**+++(←हेड् अवज्ञायां)+++ वरुण न᳓मोभिर्  
 **अ᳓व** यज्ञे᳓भिर् **ईमहे**+++(→नयामः)+++ हवि᳓र्भिः ।  
@@ -2155,7 +2156,7 @@ through you two may we conquer all battle-hosts!
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/14_ava_te.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः
@@ -2566,7 +2567,7 @@ O Varuna, wir wenden deinen Zorn ab, durch Opfer, durch Gebet, durch Trankesspen
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/01/024/11_tattvA_yAmi.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 त᳓त् त्वा **यामि** ब्र᳓ह्मणा **व᳓न्दमानस्**  
 त᳓द् **आ᳓ शास्ते** य᳓जमानो हवि᳓र्भिः ।  
@@ -2578,7 +2579,7 @@ O Varuna, wir wenden deinen Zorn ab, durch Opfer, durch Gebet, durch Trankesspen
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/01/024/11_tattvA_yAmi.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - वरुणः

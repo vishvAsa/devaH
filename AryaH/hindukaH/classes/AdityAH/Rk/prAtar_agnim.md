@@ -7,7 +7,7 @@ unicode_script: devanagari
 <details open><summary><h5>९ १७ प्रातर् अग्निम् ...{Loading}...</h5></summary>
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/01_prAtaragniM_prAtarindraM.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 प्रात᳓र् अग्नि᳓म् प्रात᳓र् इ᳓न्द्रं **हवामहे**  
 प्रात᳓र् मित्रा᳓व᳓रुणा प्रात᳓र् अश्वि᳓ना  
 प्रात᳓र् भ᳓गम् पूष᳓णम् ब्र᳓ह्मणस् प᳓तिम्  
@@ -17,7 +17,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/01_prAtaragniM_prAtarindraM.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - लिङ्गोक्तदेवताः
@@ -111,10 +111,10 @@ utá ← utá (invariable)
 प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं हु॑वेम ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॒तर॒ग्निं प्रा॒तरिन्द्रं॑ हवामहे प्रा॒तर्मि॒त्रावरु॑णा प्रा॒तर॒श्विना॑।  
-प्रा॒तर्भगं॑ पू॒षणं॒ ब्रह्म॑ण॒स्पतिं॑ प्रा॒तः सोम॑मु॒त रु॒द्रं ह॑वामहे ॥
+प्रात᳓र् अग्निं᳓ प्रात᳓र् इ᳓न्द्रम् हवामहे प्रात᳓र् मित्रा᳓व᳓रुणा प्रात᳓र् अश्वि᳓ना ।  
+प्रात᳓र् भ᳓गं पूष᳓णं ब्र᳓ह्मणस् प᳓तिं प्रातः᳓ सो᳓मम् उत᳓ रुद्रं᳓ हवामहे ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -437,12 +437,12 @@ Am Morgen rufen wir Agni, am Morgen Indra, am Morgen Mitra und Varuna, am Morgen
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. Early (*prātár*) do we call Agni, early Indra, early  
 Mitra-and-Varuṇa, early the (two) Aśvins, early Bhaga, Pūshan,  
 Brahmaṇaspati, early Soma and Rudra do we call.
 
-###### Notes
+**Notes**
 The other texts, and Ppp. with them, read at the end of **d** *huvema*.
 </details>
 
@@ -516,7 +516,7 @@ Frühmorgens laden Agni wir und Indra ein, frühmorgens Mitra-Varuna, die Ritter
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/02_prAtarjitaM_bhagamugraM.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 प्रातर्-जि᳓तं +++(=जयशीलं)+++ भ᳓गम् उग्रं᳓ **हुवेम**  
 वयं᳓ पुत्र᳓म् अ᳓दितेर् यो᳓ विधर्ता᳓।  
 आध्र᳓श् +++(=दरिद्रश्)+++ चिद् यं᳓ म᳓न्यमानस् तुर᳓श्+++(=त्वरमाणो)+++-चिद्   
@@ -526,7 +526,7 @@ Frühmorgens laden Agni wir und Indra ein, frühmorgens Mitra-Varuna, die Ritter
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/02_prAtarjitaM_bhagamugraM.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -635,10 +635,10 @@ yám ← yá- (pronoun)
 आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द् राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥३५ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-प्रा॑त॒र्जितं॒ भग॑मु॒ग्रं ह॑वामहे व॒यं पु॒त्रमदि॑ते॒र्यो वि॑ध॒र्ता।  
-आ॒ध्रश्चि॒द्यं मन्य॑मानस्तु॒रश्चि॒द्राजा॑ चि॒द्यं भगं॑ भ॒क्षीत्याह॑ ॥
+प्रातर्जि᳓तं भ᳓गम् उग्र᳓म् हवामहे वयं᳓ पुत्र᳓म् अ᳓दितेर् यो᳓ विधर्ता᳓ ।  
+आध्र᳓श् चिद् यं᳓ म᳓न्यमानस् तुर᳓श् चिद् रा᳓जा चिद् यं᳓ भ᳓गं भक्षी᳓त्य् आ᳓ह ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -676,6 +676,11 @@ yám ← yá- (pronoun)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 प्रा॒त॒र्जित॒मिति॑ प्रातः॒ऽजित॑म्। भग॑म्। उ॒ग्रम्। हु॒वे॒म॒। व॒यम्। पु॒त्रम्। अदि॑तेः। यः। वि॒ध॒र्त्तेति॑ विऽध॒र्त्ता। आ॒ध्रः। चि॒त्। यम्। मन्य॑मानः। तु॒रः। चि॒त्। राजा॑। चि॒त्। यम्। भग॑म्। भ॒क्षि॒। इति॑। आह॑। ३५।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- वि-धर्त्ता᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (तृच् प्रत्ययस्वरः पा॰ ३.१.३))
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -1042,13 +1047,13 @@ Bhaga, den mächtigen Sieger am Morgen, wollen wir rufen, der Aditi Sohn, der de
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. The early-conquering formidable Bhaga do we call, the son of Aditi  
 who is disposer (*vidhartár*), to whom every one that thinks himself  
 weak \[or\] strong, ⌊to whom even the king⌋ says: "apportion \[me\] a  
 portion."
 
-###### Notes
+**Notes**
 *Bhakṣi* in **d** might also be 1st sing. mid. of the *s*-aorist, 'may I  
 obtain' (so Weber, etc.); the comm. explains it both ways. Again all the  
 other texts, including Ppp., have *huvema* for *havāmahe* in **a**; the  
@@ -1131,7 +1136,7 @@ Wir wollen den, der früh gewinnt und austheilt, den mächt'gen Bhaga, den Aditj
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/03_bhaga_praNetarbhaga.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 भ᳓ग प्र᳓णेतर्, भ᳓ग स᳓त्य-राधो!  
 भ᳓गेमां᳓ धि᳓यम् **उ᳓दवा** +++(=रक्ष)+++ द᳓दन् नः ।  
 भ᳓ग प्र᳓ णो **जनय** गो᳓भिर् अ᳓श्वैर्  
@@ -1141,7 +1146,7 @@ Wir wollen den, der früh gewinnt und austheilt, den mächt'gen Bhaga, den Aditj
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/03_bhaga_praNetarbhaga.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -1258,10 +1263,10 @@ syāma ← √as- 1 (root)
 भग॒ प्र नृभि॑र्नृ॒वन्त॑स्स्याम ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॒ प्रणे॑त॒र्भग॒ सत्य॑राधो॒ भगे॒मां धिय॒मुद॑वा॒ दद॑न्नः।  
-भग॒ प्र णो॑ जनय॒ गोभि॒रश्वै॒र्भग॒ प्र नृभि॑र्नृ॒वन्तः॑ स्याम ॥
+भ᳓ग प्र᳓णेतर् भ᳓ग स᳓त्यराधो भ᳓गेमां᳓ धि᳓यम् उ᳓द् अवा द᳓दन् नः ।  
+भ᳓ग प्र᳓ णो जनय गो᳓भिर् अ᳓श्वैर् भ᳓ग प्र᳓ नृ᳓भिर् नृव᳓न्तः स्याम ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -1592,7 +1597,7 @@ Bhaga, propagate us with cows and horses; Bhaga, might we, possessed  of superio
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
-<details><summary><h2>03-05 ...{Loading}...</h2></summary>
+<details><summary><h6>03-05 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -1615,12 +1620,12 @@ Bhaga, du Führer, Bhaga, du wahrhaft Belohnender, Bhaga, nimm dieses Gebet gut 
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 3. O Bhaga, conductor, Bhaga, thou of true bestowal, Bhaga, help upward  
 this prayer (*dhī́*), giving to us; O Bhaga, cause us to multiply with  
 kine, with horses, O Bhaga, with men,—rich in men may we be.
 
-###### Notes
+**Notes**
 In this verse AV. and RV. agree throughout; TB. reads *ava* with  
 unlengthened final in **b**, and VS. no with unlingualized nasal in  
 **c**.
@@ -1704,7 +1709,7 @@ O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/04_utedAnIM_bhagavantaH.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 उते᳓दा᳓नीं **भ᳓गवन्तः स्याम**+  
 +उत᳓ प्रपित्व᳓ +++(=सायङ्काले)+++ उत᳓ म᳓ध्ये अ᳓ह्नाम् ।  
 उतो᳓दिता मघ-वन्त्! सू᳓र्यस्य  
@@ -1714,7 +1719,7 @@ O Bhaga, Führer, Bhaga, wahrhaft reicher, begünst'ge, Bhaga, dieses Lied, uns 
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/04_utedAnIM_bhagavantaH.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -1802,10 +1807,10 @@ vayám ← ahám (pronoun)
 उ॒तोदि॑ता मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-उ॒तेदानीं॒ भग॑वन्तः स्यामो॒त प्र॑पि॒त्व उ॒त मध्ये॒ अह्ना॑म्।  
-उ॒तोदि॑तौ मघव॒न्त्सूर्य॑स्य व॒यं दे॒वानां॑ सुम॒तौ स्या॑म ॥
+उते᳓दा᳓नीं भ᳓गवन्तः स्यामोत᳓ प्रपित्व᳓ उत᳓ म᳓ध्ये अ᳓ह्नाम् ।  
+उतो᳓दितौ मघवन्त् सू᳓र्यस्य वयं᳓ देवा᳓नां सुमतौ᳓ स्याम ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -1866,7 +1871,6 @@ vayám ← ahám (pronoun)
 
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
-- मघवन्नि᳓ति मघ-वन्
 - सू᳓र्य्यस्य
 </details>
 
@@ -2139,7 +2143,7 @@ and at the rising of the sun, o bounteous one, might we be in the good  grace of
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
-<details><summary><h2>03-05 ...{Loading}...</h2></summary>
+<details><summary><h6>03-05 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -2162,12 +2166,12 @@ Und zu dieser Stunde möchten wir glücklich sein und im Vorrücken der Sonne un
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 4. Both now may we be fortunate (*bhágavant*), and in the advance (?  
 *prapitvá*) and in the middle of the days; and, O bounteous one, at the  
 up-going of the sun, may we be in the favor of the gods.
 
-###### Notes
+**Notes**
 As to the difficult word *prapitvá*, see Bloomfield, JAOS. xvi. 24 ff.;  
 "up-going" is probably here 'out-going, disappearance'; the comm.  
 renders *prapitvé* by *sāyāhne;* his understanding of *úditāu* is lost  
@@ -2240,7 +2244,7 @@ Auch jetzt versorge uns mit reichem Antheil beim Tages Anbruch und in Tages Mitt
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_15/05_bhaga_eva.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 भ᳓ग एव᳓ भ᳓ग-वाँ अस्तु देवास्  
 ते᳓न वयं᳓ **भ᳓गवन्तः स्याम** ।  
@@ -2252,7 +2256,7 @@ Auch jetzt versorge uns mit reichem Antheil beim Tages Anbruch und in Tages Mitt
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/05_bhaga_eva.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -2372,10 +2376,10 @@ sá ← sá- ~ tá- (pronoun)
 तन्त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-भग॑ ए॒व भग॑वाँ अस्तु दे॒वस्तेना॑ व॒यं भग॑वन्तः स्याम।  
-तं त्वा॑ भग॒ सर्व॒ इज्जो॑हवीमि॒ स नो॑ भग पुरए॒ता भ॑वे॒ह ॥
+भ᳓ग एव᳓ भ᳓गवाँ अस्तु देव᳓स् ते᳓ना वयं᳓ भ᳓गवन्तः स्याम ।  
+तं᳓ त्वा भग स᳓र्व इ᳓ज् जोहवीमि स᳓ नो भग पुरएता᳓ भवेह᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2737,7 +2741,7 @@ Each and every one constantly calls on you, Bhaga. Become our guide  here, Bhaga
 </details>
 
 <div class="js_include" includetitle="true" newlevelforh1="6" unfilled="" url="/vedAH_Rk/shAkalam/saMhitA/jamison_brereton_notes/07/041/03-05.md">
-<details><summary><h2>03-05 ...{Loading}...</h2></summary>
+<details><summary><h6>03-05 ...{Loading}...</h6></summary>
 
 <details><summary>Jamison Brereton Notes</summary>
 
@@ -2760,12 +2764,12 @@ Bhaga allein muß der Glückbringer sein, ihr Götter. Durch ihn möchten wir gl
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 5. Let the god Bhaga himself be fortunate; through him may we be  
 fortunate; on thee here, Bhaga, do I call entire; do thou, O Bhaga, be  
 our forerunner here.
 
-###### Notes
+**Notes**
 RV. (with VS. and TB.) leaves the final of *téna* unlengthened at  
 beginning of **b**; and RV. and VS. make the sense of **c** better by  
 reading *johavīti;* all the three have at the end of **a** the voc.  
@@ -2851,7 +2855,7 @@ Ja reich an Gaben sei, o Götter, Bhaga, durch ihn auch mögen wir an Gaben reic
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/06_samadhvarAyoShaso_namanta.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 स᳓म् अध्वरा᳓योष᳓सो **नमन्त**,  
 दधिक्रा᳓वेव +++(=pegasus-अश्व इव खे)+++ शु᳓चये पदा᳓य +++(प्रोष्ठ-पदरूपेण खे, आधाने ऽश्वक्रमवद् भुवि)+++।  
 +++(खचक्रे विपरीतदिशि स्वनक्षत्रय् उत्तर-फाल्गुने वर्त्तित्वाद्)+++  
@@ -2863,7 +2867,7 @@ Ja reich an Gaben sei, o Götter, Bhaga, durch ihn auch mögen wir an Gaben reic
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/06_samadhvarAyoShaso_namanta.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - भगः
@@ -2954,10 +2958,10 @@ vājínaḥ ← vājín- (nominal stem)
 अ॒र्वा॒ची॒नं व॑सु॒विदं॒ भगं॑ नो॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-सम॑ध्व॒रायो॒षसो॑ नमन्त दधि॒क्रावे॑व॒ शुच॑ये प॒दाय॑।  
-अ॑र्वाची॒नं व॑सु॒विदं॒ भगं॑ मे॒ रथ॑मि॒वाश्वा॑ वा॒जिन॒ आ व॑हन्तु ॥
+स᳓म् अध्वरा᳓योष᳓सो नमन्त दधिक्रा᳓वेव शु᳓चये पदा᳓य ।  
+अर्वाचीनं᳓ वसुवि᳓दं भ᳓गं मे र᳓थम् इवा᳓श्वा वाजि᳓न आ᳓ वहन्तु ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -2989,6 +2993,11 @@ vājínaḥ ← vājín- (nominal stem)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 सम्। अ॒ध्व॒राय॑। उ॒षसः॑। न॒म॒न्त॒। द॒धि॒क्रावे॒वेति॑ दधि॒ऽक्रावा॑ऽइव। शुच॑ये। प॒दाय॑। अ॒र्वा॒ची॒नम्। व॒सु॒विद॒मिति॑ वसु॒ऽविद॑म्। भग॑म्। नः॒। रथ॑मि॒वेति॒ रथ॑म्ऽइव। अश्वाः॑। वाजिनः॑। आ। व॒ह॒न्तु॒। ३९।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- दधि-क्रा᳓वा-इव
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -3281,13 +3290,13 @@ Dem Opfer sollen die Morgenröten geneigt sein, wie Dadhikravan der reinen Opfer
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 6. The dawns submit themselves (? *sam-nam*) to the sacrifice  
 (*adhvará*), as Dadhikrāvan to the bright place; hitherward let them  
 convey for me Bhaga, acquirer of good things, as vigorous (*vājín*)  
 horses a chariot.
 
-###### Notes
+**Notes**
 All the other texts, including Ppp., read *nas* instead of *me* at end  
 of **c**. The comm. renders *sáṁ namanta* by *saṁ gacchantām*, calls  
 *dadhikrāvan* a horse's name, and explains the action of the obscure  
@@ -3365,7 +3374,7 @@ Zum Opfer mögen sich die Morgenröthen, wie Dadhikra zum hellen Orte wenden; Si
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/07/041/07_ashvAvatIrgomatIrna_uShAso.md">
 
-<details open><summary><h2>विश्वास-प्रस्तुतिः …{Loading}…</h2></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 अ᳓श्वावतीर् गो᳓मतीर् न उषा᳓सो  
 वीर᳓वतीस् **स᳓दम् उच्छन्तु** +++(=प्रभातं कुर्वन्तु)+++ भद्राः᳓ ।   
 घृतं᳓ दु᳓हाना विश्व᳓तः प्र᳓पीना +++(=आप्यायन्त्यः)+++  
@@ -3375,7 +3384,7 @@ Zum Opfer mögen sich die Morgenröthen, wie Dadhikra zum hellen Orte wenden; Si
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/07/041/07_ashvAvatIrgomatIrna_uShAso.md">
-<details><summary><h2>सर्वाष् टीकाः …{Loading}…</h2></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - उषाः

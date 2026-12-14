@@ -18,7 +18,7 @@ unicode_script = "devanagari"
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/02_AtvA.ahArSham.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 आ᳓त्वा ऽहार्षम्, +++(राष्ट्रे)+++ अन्त᳓र् **अभूः**+++(→भूयाः)+++ ।
 ध्रुव᳓स् **तिष्ठा᳓विचाचलिः** ।
@@ -31,7 +31,7 @@ unicode_script = "devanagari"
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -127,10 +127,10 @@ tvát ← tvám (pronoun)
 मा त्वद्रा॒ष्ट्रमधि॑भ्रशत् ।
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-आ त्वा॑हार्षम॒न्तर॑भूर्ध्रु॒वस्ति॒ष्ठावि॑चाचलत्।  
-विश॑स्त्वा॒ सर्वा॑ वाञ्छन्तु॒ मा त्वद्रा॒ष्ट्रमधि॑ भ्रशत् ॥
+आ᳓ त्वाहार्षम् अन्त᳓र् अभूर् ध्रुव᳓स् तिष्ठा᳓विचाचलत् ।  
+वि᳓शस् त्वा स᳓र्वा वाञ्छन्तु मा᳓ त्व᳓द् राष्ट्र᳓म् अ᳓धि भ्रशत् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -544,12 +544,12 @@ Ich habe dich geholt, bleibe unter uns; steh fest ohne zu wanken! Alle Clane sol
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 1. I have taken thee; thou hast become within; stand thou fixed, not  
 unsteady; let all the people (*víśas*) want thee; let not the kingdom  
 fall away from thee.
 
-###### Notes
+**Notes**
 The RV. version has, in **a**, *edhi* for *abhūs;* and RV.TB. (also VS.  
 xii. 11) have *-cācalis* at end of **b**; and so has TS. (iv. 2. 1⁴),  
 though it reads ⌊in **d** *asmín* for *mā́ tvát* and *śraya* for  
@@ -625,7 +625,7 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 ध्रुवा᳓ द्यौ᳓र्, ध्रुवा᳓ पृथिवी᳓ ।
 ध्रुवव्ँ᳓ वि᳓श्वम् इद᳓ञ् ज᳓गत् ।
@@ -638,7 +638,7 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -657,10 +657,10 @@ d**. TB. (ii. 4. 2⁸) and ĀpśS. (xiv. 27. 7) follow our order, but have
 Firm is the sky, firm is the earth, and firm is all this living world; Firm are these mountains on their base, and stedfast is this King of men.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ध्रु॒वा द्यौर्ध्रु॒वा पृ॑थि॒वी ध्रु॒वं विश्व॑मि॒दं जग॑त्।  
-ध्रु॒वासः॒ पर्व॑ता इ॒मे ध्रु॒वो राजा॑ वि॒शाम॒यम् ॥
+ध्रुवा᳓ द्यौ᳓र् ध्रुवा᳓ पृथिवी᳓ ध्रुवं᳓ वि᳓श्वम् इदं᳓ ज᳓गत् ।  
+ध्रुवा᳓सः प᳓र्वता इमे᳓ ध्रुवो᳓ रा᳓जा विशा᳓म् अय᳓म् ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -733,7 +733,7 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 **इहै᳓वै᳓धि** मा᳓ **व्यथिष्ठाः** ॥19॥  
 प᳓र्वत इवा᳓विचाचलिः ।
@@ -746,7 +746,7 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -837,10 +837,10 @@ u ← u (invariable)
 इन्द्र॑ इवे॒ह ध्रु॒वस्ति॑ष्ठे॒ह रा॒ष्ट्रमु॑ धारय ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-इ॒हैवैधि॒ माप॑ च्योष्ठाः॒ पर्व॑त इ॒वावि॑चाचलत्।  
-इन्द्र॑ इवे॒ह ध्रु॒वस्ति॑ष्ठे॒ह रा॒ष्ट्रमु॑ धारय ॥
+इहै᳓वै᳓धि मा᳓प च्योष्ठाः प᳓र्वत इवा᳓विचाचलत् ।  
+इ᳓न्द्र इवेह᳓ ध्रुव᳓स् तिष्ठेह᳓ राष्ट्र᳓म् उ धारय ॥
 </details>
 
 <details><summary>मूलम् - तैत्तिरीय-ब्राह्मणम्</summary>
@@ -881,7 +881,7 @@ u ← u (invariable)
 - तिष्ठ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - इह᳓
 - राष्ट्र᳓म्
-- ऊं᳓
+- ऊं
 - धारय (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
@@ -1117,11 +1117,11 @@ Hier bleibe ich, weiche nicht, wie der Berg nie wankend! Wie Indra bleibe hier f
 
 <details><summary>Whitney</summary>
 
-###### Translation
+**Translation**
 2. Be thou just here; be not moved away; like a mountain, not unsteady;  
 O Indra, stand thou fixed just here; here do thou maintain royalty.
 
-###### Notes
+**Notes**
 RV.TB. have again *-cācalis* at end of **b**, and TB. has *vyathiṣṭhās*  
 for *ápa cyoṣṭhās* in **a**. The metrical contraction *parvate ’va* is  
 not opposed by the Anukr. At beginning of **c**, RV.TB.Āp. have the  
@@ -1176,7 +1176,7 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 **अभि᳓-तिष्ठ** पृतन्यतः᳓ ।  
 अ᳓धरे **सन्तु** श᳓त्रवः ।  
@@ -1189,7 +1189,7 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 and maintain the kingdom here.  
@@ -1224,7 +1224,7 @@ Thoroughly winning (their) deeds and lands.
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 इ᳓न्द्र एणम् **अदीधरत्** ।
 ध्रुव᳓न् ध्रुवे᳓ण हवि᳓षा ।
@@ -1237,7 +1237,7 @@ Thoroughly winning (their) deeds and lands.
 
 <div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
 
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 winning waters and fields.  
