@@ -3540,6 +3540,36 @@ may there be blessing for offspring, blessing for me.
 एनां श्रोणां वयं हविषा यजामः ।  
 कीदृशीम्— महीं महतीं गुणाधिकां देवीं द्योतमानां विष्णुपत्नीं विष्णोः पालयित्रीमजूर्यां ज्वरेण संतापेन रहितां प्रतीचीम् अस्माक- मभिमुखाम् ।
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+श्रृण्वन्ति श्रोणाममृतस्य गोपाम्। पुण्यामस्या उपश्रृणोमि वाचम्।  
+
+SrNvantI SroNAmamrtasya gopAm l
+
+puNyAmasyA upaSruNomi vAcam । 14  
+
+As a mother SHE carefully listens to all our pleas!
+
+SrI bhUmi devi tAyAr - tiruviNNagaram
+
+Meaning:  
+
+As a Mother, she carefully listens to all our appeals for ever and she is the hidden and holy river of nectar; and as a bhaktA, aDiyEn never misses hearing Her words of solace and being comforted by being near Her.
+
+महीं देवीं विष्णुपत्नीमजूर्याम्।  
+प्रतीचीमेना‡हविषा यजामः।  
+त्रेधा विष्णुरुरुगायो विचक्रमे।  
+महीं दिवं पृथिवीमन्तरिक्षम्॥  
+mahIm devIm vishNu-patnImajUryAm ।  
+pratIcImenAgum havisha yajAma: ।  
+tredhA vishNururugAyo vicakrame ।  
+mahIm divam prthivImantariksham । 15  
+Meaning:  
+
+Let us all pray to this Goddess of Earth, the consort of Lord VishNu especially in sacrifices (yaj~na) by offering the oblations of food (havis) which will in turn, come back to us as Her grants. Lord VishNu with the gigantic stature (by incarnating as trivikrama) treaded the three steps (the great strides) and measured the fourteen worlds inclusive of the Earth (mahIm prthivIm) and the sky (divam and antariksham).
+
+</details>
 </details>
 </div>
 
@@ -3594,6 +3624,28 @@ whose desire the Aṣāḍhās pursue,
 पुण्य‍श्लोकं यज॑मानाय कृण्वती, इति ।  
 उरु प्रभूतं यथा भवति तथा गीयते वेदेषु श्रूयत इत्युरुगायस् तादृशो विष्णुर् महीं दिवं महान्तं द्युलोकं पृथिवीम् अन्तरिक्षं चोद्दिश्य त्रेधा विचक्रमे त्रिकारं त्रिविधं क्रमणं कृतवान् पादत्रयेण लोकत्रयं व्याप्नोत्, तत्रिविक्रमरूपं श्रोणा नक्षत्रम् रूपैति मामोति ।
 कीदृशी श्रोणा?— श्रव इच्छमाना कीर्तिमपेक्षमाणा यज- मानाय यजमानार्थं पुण्यं श्लोकं कृण्वत्युत्तमां कीर्तिं कुर्वती ।
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तच्Àोणैति श्रव इच्छमाना।  
+पुण्य‡ श्लोकं यजमानाय कृण्वती॥  
+॥ हरिः ओम्॥  
+tacchroNaiti Srava icchamAnA ।  
+puNyagum Slokam yajamAnAya krNvatI ॥ 16 ॥  
+॥ hari: om ॥  
+Meaning:  
+
+The Goddess of Earth thus is paying utmost attention faithfully to the devotees' prayers with a great care and involved interest sans pains and transfers the holy eulogies to make the Lord, our Master hear and bless us (plays the role of purushakAratvam)
+
+**nigamanam**
+
+In all the above bhUsUkta mantrAs, the underlying current is that Goddess Mother Earth is in tune with every aspect of Lord SrIman nArAyaNa and worshipping Her amounts to (is as good as) worshipping Him directly! Let us pray to Goddess kshamA (with Her attitude of patience/forbearance with us). hari: om!
+
+SrI bhUmi devi sameta SrI SrInivAsa parabrahmaNe nama: SrI bhU varAha perumAL - Kalahalli, Karnataka (Thanks: SrI L Sridhar) SrI RanganAthar’s VimAna PaThakkam Sincere Thanks To: 1. SrI Srinivasan Narayanan for Sanskrit/ITrans texts and proof reading 2. Nedumtheru SrI Mukund Srinivasan, SrI Shreekrishna Akilesh, www.desikan.com, www.exoticindiaart.com, SrI B Senthil Kumar and SrI L Sridhar for the images.
+
+3. Smt Jayashree Muralidharan for eBook assembly and Cover design
+
 </details>
 </details>
 </div>
@@ -4971,10 +5023,10 @@ In greatness bestowed on thee, O new moon,
 Grant us wealth of good heroes, O fortunate one.
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्ते॑ दे॒वा अकृ॑ण्वन्भाग॒धेय॒ममा॑वास्ये सं॒वस॑न्तो महि॒त्वा।  
-तेना॑ नो य॒ज्ञं पि॑पृहि विश्ववारे र॒यिं नो॑ धेहि सुभगे सु॒वीर॑म् ॥
+य᳓त् ते देवा᳓ अ᳓कृण्वन् भागधे᳓यम् अ᳓मावास्ये संव᳓सन्तो महित्वा᳓ ।  
+ते᳓ना नो यज्ञं᳓ पिपृहि विश्ववारे रयिं᳓ नो धेहि सुभगे सुवी᳓रम् ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>

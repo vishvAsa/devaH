@@ -4,6 +4,131 @@ unicode_script: devanagari
 
 ---
 <div class="js_include" includetitle="false" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/puruSha-sUktam">
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En) - भूमिका</summary>
+
+*By Srikrishna Thathachar (`sadagopan.org`, SS073, English).*
+
+**Foreword by HH Sri Rangapriya Swamy**
+
+[[P1]] Ashtanga Vignana Yoga Mandira Bangalore shreeh The booklet, in a clear exposition, gives all-important information about the “puruSHa sUktam (PS)”. It is presented in an analytical manner, in a style that is simple, straight and easily understandable to the modern reader. The translation and explanatory notes are both commendable.
+
+PS is exemplified as, “vEdESHu pauruSHam sUktam” [(the most important hymn) in the vEdas is hymn to the puruSHa]. It is found in all the vEdas (The exposition of the present author follows the kR~SHNa yaJurvEda). The worship of Lord (bhagavad Aradhana) with 16 offerings (upachAras) can be performed with the PS mantras also. It may be expounded that the Lord is not for philosophical speculation only but is also for personal relation, illumination and liberation: “vEdAhamEtam puruSHam mahAntam…..” (I have realized the supreme pu-ru- SHa,…), “tamEvam vidvAnamR~ta iha bhavati….”(Knowing him thus, one will be liberated in this very life..).
+
+The commentary of Koti Sreekrishna is simple and clear, free from Semantic jugglery. nArAyaNa smaraNas July 2005
+
+**Foreword by Dr. N.S. Anantharangachar**
+
+[[P2]] Bangalore I have gone through the monograph on “puruSHa sUktam” prepared by Sri K. Sreekrishna and am glad to state that the translation and the notes therein are quite enlightening and appropriate. The language is direct, simple and eminently readable. One can get a grand idea of this creation hymn. The creation hymn occupies a most celebrated position in the vEdic lore. It is found in all the 4 vEdas. The unqualified term "puruSHa" signifies “shreemannArAyaNa,” the Source of this Universe. There is a hint in this hymn that the puruSHa, being ever unborn, incarnates Himself in this universe in many ways for our upliftment. The terms, "hreeh" and "shreeh" mentioned as consorts of the puruSHa, identifies the cosmic creator as “nArAyaNa,” having “Goddess laxmi” and “Goddess Earth” as His consorts. I congratulate Sri Koti Sreekrishna on his abiding interest in scriptural studies.
+
+saJJana vidhEya July 21, 2005 [[P3]] Preface
+
+CREATION ACCORDING TO HINDUISM  
+
+The creation as revealed in the Bible is one of the hotly debated topics in the US. Some groups are in favor of including the Biblical Creation in the Science curriculum. Occasionally, instructors have taken the risk of teaching the Biblical Creation in their Science classes and have faced all sorts of disciplinary action from the management. More recently, many are advocating that “intelligent design” be taught in US schools, side by side with “Darwin’s theory of evolution.” It is noteworthy that the Hindus, have never treated 'Creation' with the same fervor, although the topic does intrigue us at times, especially when so much noise is made in the media about “Intelligent design (read Biblical creation).” The Sanskrit word for creation is "sR~SHTi," which means, "pouring forth." The Hindu scriptures contain many creation texts with "oneness" as the common underlying theme. The variety of creation texts caters to human minds at different stages of spiritual development. The multiplicity of creation texts is also well in accordance with the plurality and plasticity of the Hinduism. One other very important function the multiple texts serve is that they are informing us to pay attention to the underlying message. If we had just one version, we tend to take it word for word, which would frustrate us and worse yet we will miss the real message. Summary of select creation texts from the foremost Hindu scriptures (vEdas) and the later (post-vEdic) scriptures: nAsadeeya Hymn (R~g vEda, 10.129): This Hymn is conceptually extremely provocative and is popular among scientists and thinkers such as Carl Sagan.
+
+“There was darkness everywhere. There was neither existence nor non-existence. There was neither death nor immortality. All this was water.
+
+There was That One that breathed, windless, by its own impulse. Desire came upon That one. That was the first seed of the mind.
+
+There was bond between existence and non-existence. That bond extended across. There were seed placers. There were powers. There was impulse beneath. There was giving-forth above. When and how this creation has arisen? Perhaps it formed itself or perhaps it did not. The gods came afterwards.
+
+Who really knows? The One who looks down on it from the highest heaven knows or perhaps He does not know.”
+
+[[P4]] hiraNyagarbha (the Golden Embryo) Hymn (R~g vEda 10.121)
+
+This Hymn is semi-speculative and introduces two terms for the creator, hiraNyagarbha and praJApati (the progenitor).
+
+In the beginning the Golden Embryo arose.
+
+When the high waters came pregnant with the embryo that is everything, bringing forth fire. He arose from that as the one life's breath of the gods. Once He was born, He was the lord of creation. Who is the God to whom we should pay oblations to?
+
+This hymn also describes some of the attributes of God as follows: He who gives life and strength, His command all gods obey, He is lord of both immortality, and death, He is one king of the world by His greatness and power, the quarters of the sky are His two arms, He made this awesome sky and earth firm, He propped up the dome of the sky, He created the water and Sun, His laws are true, and He fathered the earth and the sky. puruSHa sUktam or The Hymn of Cosmic Man (R~g vEda 10.90): In this Hymn, the world arises from dismembering the Purusha, the primeval person through a vEdic yagn^ya (a sacred fire ceremony). The creation process here uses the a yagn^ya metaphor. This is one of the magnificent and famous of the vEdic Hymns. It is recited partly or wholly during worship as well as in various rites from cradle to grave and beyond. This hymn appears in all the four vEdas. A detailed study of this hymn as found in kR~SHNa yaJurvEda is the subject matter of this book. Creation in the upanishads (concluding part of the vEdas): The puruSHa becomes the Self in a creation text that appears in the bR~hadAraNyaka upanishad.
+
+In the beginning, this universe was nothing but the Self in the form of a man. It looked around and saw that there was nothing but itself, and it said "I." Then he was afraid, but he considered "since there is no one here but myself, what is there to fear?" Then the fear departed. However, he lacked delight and desired a second. He was exactly as large as a man and woman embracing. This Self then divided itself in two parts and with that, there was a man and a woman. Thus, the sage yagn^yavalkya declares, this body is like half of a split pea. And that is why, indeed, a woman fills this place.
+
+The male embraced the female, and from that the human race arose. She, however reflected: "How can he unite with me, I was produced from himself? Well then, let me hide!" She became a cow, he a bull and united with her; and from that cattle arose. She became a mare, he a stallion [[P5]] from that horse arose; she became a goat, he a buck; she a sheep, he a ram and united with her and from that goat and sheep arose. Thus he poured forth all pairing things, down to the ants. Then he realized, "I, actually, am creator; for I have poured forth all this." Anyone understanding this becomes, truly, himself a creator in this creation. Elsewhere in the upanishads and other contemporary philosophical texts, the vEdic puruSHa is construed as brahman, nArayaNa, supreme Self, primeval sound Om, That, It, One, and so on. We see here the mantrAs like "everything is brahman," "In the beginning it was all Om," "I am brahma," “One nArayaNa, with none like Him,” “you are That and so on. The inner meanings of creation, evolution, and dissolution also appear.
+
+One of the profound statements in the kEna upanishad is foretelling our “limitation” in understanding the “limitless,” thus often we are satisfied with imitation!
+
+vign^yAtam aviJAnatAm । “He who thinks he knows does not know  
+avign^yAtam viJAnatAm । “He who thinks he does not know, knows!”  
+
+This is something we should keep in our mind, especially in debating issues like which came first, seed or the tree?
+
+Creation in the purANas, Epics and other texts: Here we see an extension of the one became everything theme of the vEdas and the upanishads. The terms hiraNyagarbha, puruSHa, praJApati, vishvakarma to represent the Supreme are retained as well as replaced by "brahma” (distinct from the upanishadic brahman) of the upanishads)," "vishNu," "shiva," "dEvi" or “shakti.” The purANas discuss creation, evolution and dissolution as a cyclic process in great details. They also introduce the terms "brahmANDa" (brahma's egg) for the universe and "yuga" to describe the time scale of the events. The beginning is set at trillions of years in the great past, eventually concluding that it is “without beginning (actually expansion, evolution and transformation).” At places the Puranic creation reads like the scientific theory of evolution of life forms. My summary of these creation texts here is an oversimplification and perhaps we should study them in their own right. So what does this mean to us? How does the Hindu view of creation differ from the Biblical creation? Why should we bother?
+
+The common theme of the Hindu view of creation is "one became everything." It is not so much that God created everything, but it is more as God is everything. This universe is a part of the Divine. There is no clear separation between the Creator and the Creations. We do entertain "dualism" (separation- the Creator and creations are separate) and everything in-between dualism and non-dualism, but that is not the distinguishing feature of Hinduism. Even the strongest of dualists consider it more as a "transient dualism." Like wise, the avid proponents of "advaita" or "non-dualism" (oneness- no separation between the Creator and the Creations) [[P6]] behave like dualists, perhaps more as a means to end in “It Self”. Hinduism also clearly states that this universe has been around for trillions of years and will go on for many more. In the Biblical creation, there is a clear separation between the Creator and man and man and nature. The Bible does not specify when exactly the creation happened. The five thousand and odd years that some Christians assign for the age of our earth is a calculated figure from the Biblical genealogy up to the point of Jesus Christ [interestingly, this figure is close to the age of the present “kali yuga” which is believed to have started in 3102 BCE (5108 years ago) as per the Hindu tradition].
+
+I think the way in which a religion deals with the subject of creation greatly affects the psyche (principle of life) of the followers of that faith. Respect for life forms, nature worship, blending with nature, respect and tolerance for views and faith of others, a gentle and universal out look of the world, a sense of the vastness of time and the universe, spiritualism, systematic indifference (reasoned disregard) towards transient things, inner strength, peaceful retreat from restlessness, a great vocabulary on the inner life - all these come naturally to any true Hindu. Perhaps the following narration sums it up better: Stanley Jones, an American Christian missionary who spent decades in the early part of this century in India comments thus: ......It is easy to talk with a Hindu about spiritual things. It makes you feel that he is a spiritualized being. He is. Spiritual ideas are on tap at once, and he talks about them fluently, easily, naturally. They are the breath of his life. And not only the breath of his life, but also the strength of his life....... dAsa dAsOham Kotikanyadanam Sreekrishna Tatachar [[P8]] Note to transliteration The ~ sign used in transliteration is a neutral vowel. It distinguishes the abruptly ending consonant (e.g., the "n" or "m" sounds in "abadhnan puruSHam pashum") from the non-abrupt consonant ending (e.g., "... sahasrapAt~" or "sheer~SHA"). sva-ra Notation Standard notation: rO-ma-nA-ga-ri notation: sa-ha-srA-xah sa-ha-srA-xah
+
+।  
+
+bhU- mim bhU-mim
+
+॥  
+
+pA-dO-sya pA-dO-O-sya [[P9]] pu-ru-SHa sU-ktam Also known as “nArAyaNOpasthAna mantrAh”
+
+kR~ SHNa yaJurvEda taittireeya araNyaka prashnah (3)
+
+anuvAkah (32 - 41)
+
+[R~SHi (Seer): nArAyaNa, cHandas (Poetic Meter): anuSHTHup (mantras 1-15, 22 and 23)
+
+triSHTup (mantras 16-21)
+
+dEvata (Deity): puruSHa]
+
+[[P10]] shAnti mantra for taittireeya araNyaka prashnah 3 is recited at he beginning and conclusion of the puruSHa sUktam Om ta-ch-cHam yO-rA-vR~
+
+-Nee-ma-hE ।  
+
+(Note: ch-cHam is Pronounced as ch-cHaiN^)
+
+gA-tum ya-gn^yA-ya
+
+।  
+
+gA-tum ya-gn^ya-pa
+
+-ta-yE ।  
+
+dai-vee-ee sva-sti-ras
+
+-tu-na-ha । sva-stir-mA-nu  
+-SHE-bhya-ha ।  
+
+Ur-dh-vam Ji
+
+-gA-tu bhE-SHa-Jam ।  
+Shan nO as-tu dvi-pa-dE-E । shan cha-tu-SHpa-dE ।  
+
+Om shAn-tih shAn-tih shAn-ti-hi
+
+॥  
+
+Om (The all encompassing sacred sound).
+
+We salute the congregation.
+
+May the yagn^ya ( sacrificial spirit) flourish.
+
+May the performer of yagn^ya (one with spirit of sacrifice) flourish. The divine grace be upon us. The divine grace be upon mankind. May plants grow upwards (bountiful).
+
+Auspiciousness be to the two footed animals.
+
+Auspiciousness be to the four footed (animals).
+
+Om (The all encompassing sacred sound).
+
+(May) three fold peace (prevail).
+
+Peace-(from natural calamities, acts of god, a-dhi-dai-vik), peace-(from physical ailments, a-dhi-bhau-tik),
+
+peace- (within, a-dhyAt-mik) ॥
+
+</details>
+
 <div class="js_include" includetitle="false" newlevelforh1="b[]" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/sarva-prastutiH/03_chAturhotra-chayanAdi/12_sahasra-shIrShA/">
 <details><summary>सर्वा अवतारिकाः</summary>
 
@@ -668,6 +793,125 @@ Tausendköpfig war der Urmensch, tausendäugig, tausendfüssig; nachdem er die E
 
 पदार्थान्वयभाषाः -  (पुरुषः) विश्वस्मिन् जगति पूरणः परमात्मा (सहस्रशीर्षा) असंख्यातशिरस्कोऽनन्तज्ञानशक्तिमान् (सहस्राक्षः) असंख्यात-चक्षुष्मान्-अनन्तदर्शनशक्तिमान् (सहस्रपात्) असंख्यातगतिको विभुगतिमान् (सः) स खलु (भूमिं-विश्वतः-वृत्वा) भुवनं ब्रह्माण्डं सर्वतो व्याप्य (दशाङ्गुलम्-अत्यतिष्ठत्) दशभिरङ्गुलिभिर्मातव्यं स्थूलसूक्ष्मभूतदशकान्वितं यद्वा पादमात्रदशाङ्गुलपरिमितं ब्रह्माण्डं यथोक्तम्−“पादोऽस्य विश्वा भूतानि” तदतिक्रम्यातिष्ठद् वर्तमानोऽस्ति ॥१॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+हरिः ओं।  
+सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात्।  
+स भूमिं विश्वतो वृत्वा। अत्यतिष्ठद्दशाङ्गुलम्॥ १॥  
+hari: om ।  
+sahasraSIrshA purushaH sahasrAkshaH sahasrapAt ।  
+sa bhUmim viSvato vrtvA । atyatishThat daSAngulam ॥ 1 ॥  
+
+Word by word Meaning: sahasra‐SIrshAH ‐ Parama purushar has thousands of Heads.
+
+sahsrAkashaH ‐ Parama Purushar has thousands of Eyes.
+
+sahasrapAt ‐ He has thousands of Feet.
+
+saH bhUmim viSvata: vrtvA ‐ He pervades (vrtvA) the Earth (bhUmi) everywhere (viSvato) and daSAngulam atyatishThat ‐ He manifests and stands as One who is beyond the arithmetic of calculating with ten fingers.
+
+Comments: sahasra SIrshAH purushaH ‐ The MahA Purushan is visualized by Arjuna in the form of ViSvarUpa darSanam described in SrImat Bhagavad GitA in the 16th Slokam of the 11th chapter:
+
+अनेकबाहूदरवक्त्रनेत्रं  
+पश्यामि त्वां सरवतोऽनन्तरूपम्।  
+नान्तं न मध्यं न पुनस्तवादिं  
+पश्यामि विश्वेश्वर विश्वरूप॥  
+
+aneka‐bAhu udara‐vaktra‐netram
+
+paSyAmi tvAm saravato‐anantarUpam ।  
+
+nAntam na madhyam na punas‐tavAdim
+
+paSyAmi viSveSvara viSvarUpa ॥  
+
+Oh Lord of the Universe! Oh Thou who art of the Universal Form! “With manifold arms, stomachs, mouths and eyes, I Behold Your infinite form on all sides. I see no end, no middle nor the beginning too of You!" Arjuna goes on to say:
+
+सनातनस्त्वं पुरुषो मतो मे sanAtanastvam purusho mato me  
+
+I know You are the Supreme Person, who is everlasting.
+
+द्यावापृथिव्योरिदमन्तरं हि व्याप्तं त्वयैकेन दिशश्च सर्वाः  
+
+dyAvA‐prthivyoridamantaram hi vyAptam tvayaikena diSaSca sarvAH describes Arjuna now.
+
+The frightened Arjuna says here: “Oh MahAtman! You alone have pervaded the interspace between heaven and earth, and all the quarters”. sahasra‐SIrshA purusha ‐ SaayaNa bhAshyam explains the tattvam behind this VirAD Purushan: sarva prANi‐samashTi‐rUpo‐brahmANDa‐deho‐virADAkhyo yaH purushaH so'ayam sahasra SIrshAH .... daSAngulam ityupalakshaNam, brahmANDAt‐bahirapi sarvato vyApya avastitaH ityarthaH atyatishtaThat daSAngulam ‐ A passage from Padma PurANam is cited here to remind us that this VirAD Purushan is beyond the rules of counting taught to us by the arithmetics. daSa‐damSnAnantayoH akhila koTi yojanayoH, prapancat‐Urdhvam ananta yojanAn atItya atitishThatyuktam
+
+bhavati । yojanAnAm anantvAt daSAngulam idam vidhuH ।  
+
+The immensity of this Universal Form of the Supreme Purushan is indicated here as being under the control of any ordinary counting methods.
+
+purushaH ‐ Who is this Purushan? He is the one inside the SarIram (body) known as puram is one explanation. This Purushan appears in two forms (mahatvena, aNutvena), immense form and minute forms. In Purusha sUktam, the immense form is celebrated (aNutvena mahatvena dvitA tishThati keSavaH, atra paurusha sUktena tanmahatvam prapancitam). In the chAndogyam’s dahara vidyA section, the aNutvam of the Lord is addressed. The ViraD Purushan beyond all changes is saluted by the Vedams: “On Him the worlds do rest; and no one goes beyond Him (kaushitika Upanishat: V.8). SrI bhAshyam 4.4.19 (vikAravarti ca tathA hi sthitimAha) salutes this Supreme Brahman, who is changeless, who is opposed to all evel and is the only abode of all auspicious attributes and is Bliss Absolute. In the 15th chapter of SrImad Bhagavat GitA, GeetAcAryan Himself reveals the identity of the Supreme Purushan (Purushottaman):
+
+उत्तमः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः।  
+यो लोकत्रयमाविश्य बिभर्त्यव्यय ईश्वरः॥  
+uttamaH purushastvanyaH paramAtmetyudAhrtaH ।  
+yo lokatrayamAviSya bibhartyavyaya ISvaraH ॥ ‐‐‐ GitA 15.17  
+Meaning:  
+
+There is the Supreme Person other than these (kshara and akshara ‐ bound and liberated Self). He is named the Supreme Self (Permanent) in all the VedAs. He, who, as the Immutable One and Lord (ISvaran), entering the threefold world, supports it. "mAdhva bhAshyam of brahmasUtrams" salutes this Purushottaman as: “pUraNAt sadanAcchiva tato'sau purushottamaH”. 'sadanam' means here a place of residence. VishNu sahasra nAmam salutes this Purushottaman (24th nAmA) as “avikArAya SuddhAya” (Changeless and Pure), “paraH parANAm paramaH” (The Supreme, the greatest among the Great). The etymological definition for the word “purushA” from ashTAdyAyI is “puru bahu sanoti”. “puru” means plenty, and “sanoti”, the verb signifies the act of giving. He is the grantor of all Bliss and His attributes and vaibhavam are beyond the range of words and minds.
+
+We will cover the second mantram next.
+
+In the first mantram, it was stated that the ParamAtmA, the Supreme Purushan pervades everywhere and He is beyond the Mathematical rules of counting on ten fingers.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**PART I: The Lord manifests the universe**
+
+[[P11]] UNLIMITED MANIFESTATIONS (anantam)
+
+Om sa-has-ra -shee-r~-SHA pu-ru
+
+-SHa-ha ।  
+
+sa-has-rA-xahs-sa-has-ra
+
+pAt~ ।  
+
+sa bhU-mim vish-va-tO
+
+vR~-tvA ।  
+
+at-ya
+
+-tiSH-Thad-da-shAn-gu-lam ॥1॥  
+
+sa-has-ra (thousand)
+
+shee-r-SHAh (heads)
+
+pu-ru-SHa-ha (puruSHa)।  
+
+sa-has-ra (thousand)
+
+a-xah (eyes)
+
+sa-has-ra (thousand)
+
+pAt [pronounced as pAt~] (feet)।  
+
+sah (he)
+
+bhU-mim (Earth)
+
+vish-va-tah (entirety)
+
+vR~ -tvA (pervades) ।  
+
+at-ya-tiSH-That (extends)
+
+da-shAn-gu-lam (ten inches) ॥1॥  
+
+With countless number of heads, eyes, and feet, the puruSHa pervades the Earth and extends far beyond.
+
+[Note: puruSHa is the all encompassing spirit or the life principle. And since everything emanates from puruSHa (as we shall see), all heads are his heads, all eyes are his eyes, all feet are his feet]
+
+(Mantra 1)
+
+</details>
 </details>
 
 </div>
@@ -1156,6 +1400,82 @@ Der Urmensch ist alles dies, was gewesen ist, und was sein wird; er gebietet üb
 
 पदार्थान्वयभाषाः -  (पुरुषः-एव) परमपुरुषः परमात्मैव (अमृतत्वस्य-ईशानः) मोक्षस्य स्वामी तथाऽधिष्ठाताऽस्ति “अमृतत्वस्यापि मोक्षस्यापि-ईशानः” [यजुः उव्वटः] (उत) अपि च (इदं सर्वं यत्-भूतं यत्-च भव्यम्) एतत् सर्वं यद् भूतं गतं यच्च भवितव्यं जगत् तथा (यत्-अन्नेन-अतिरोहति) यच्च भोजनेन वर्धते “जीवजातमन्नेनातिरोहति-उत्पद्यते तस्य सर्वस्य चैवेशानः” [यजु० महीधरः] तस्यापि परमपुरुषः परमात्मा स्वामी ह्यस्ति ॥२॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+पुरुष एवेद~ सर्वम्। यद्भƒतं यच्च भव्यम्।  
+उतामृतत्वस्येशानः। यदन्नेनातिरोहति॥ २॥  
+purusha evedagum sarvam । yat bhutam yacca bhavyam ।  
+utAmrtatvasyeSAnaH । yadannenAtirohati ॥ 2 ॥  
+
+Word by word meaning: yat bhUtam ‐ What was there before yaccha bhavyam ‐ whatever that is going to appear in the future idam ‐ whatever is seen currently sarvam purusha eva ca ‐ All of these are indeed this Parama Purushan! uta ‐ further, amrtatvasya ‐ For the state of being eternal, for being in a state of not encountering death ever, ISAnaH ‐ He, the Parama Purushan is indeed the Lord of that immortal state. yat annena atirohati (saH purusha eva) ‐ That which manifests itself from behind in this annamaya prapancam is also the same Parama Purushan!
+
+Comments: “amrtatvasya” ‐ Here, the word 'amrtam' refers to moksham. The learned ones comprehend amrtam as the everlasting, deathless state of existence (mokshe nitye amrte daive kIrtitam tvamrtam budaiH). 'amrtatvam' is linked to 'devatvam'.
+
+annena ‐ prANinAm bhogyenAnnena ‐ In this world that is filled with delectable annam (annamaya prapancam)
+
+(yadannena) atirohati ‐ Sruti states: annAt bhUtAni jAyante Out of annam are born the bhUtams (beings). The kArya prapancam grows beyond the kAraNam through the annam says SrI RanganAtha Muni.
+
+SaayaNar says in this context: “bhogyAnnena svakIya kAraNAvastAm atikramya paridrSyamAnAm jagadavastAm prApnoti”
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P12]] OMNIPRESENCE (vishvamayam)
+
+pu-ru -SHa E-vE-da-gm~ sar-vam-m~
+
+।  
+
+yad-bhU-taN^ yach-cha bha-vyam-m~
+
+।  
+
+u-tAm-R~
+
+-ta-tvas-yE-shA-na-ha ।  
+
+ya-dan-nE-nA-ti-rO-ha
+
+-ti ॥2॥  
+
+pu-ru-SHa (puruSHa)
+
+E-va (this)
+
+i-dam (is)
+
+sar-vam (all) ।  
+
+yat (that)
+
+bhU-tam [pronounced as bhU-taN^] (which was)
+
+yat (that)
+
+cha (and)
+
+bha-vyam (to be) ।  
+
+u-tah (moreover)
+
+am-R~ -ta-tvas-ya (of immortality; of eternity)
+
+ee-shA-na-ha (master or owner) ।  
+
+yat (that)
+
+an-nE-na (through food)
+
+a-ti-rO-ha-ti (shows itself; appears; flourishes) ॥2॥  
+
+Whatever was, and is to be, is all puruSHa. He is the master of eternity. All that flourishes through food is also puruSHa.
+
+[Note: Creation feeds on itself. It requires food to grow, to flourish. What is food but other life? Life feeds on life, be it plant, or animal life. This is why we say the world grows on food; the world is full of food (a-n-na-ma-yam Ja-ga-t)]
+
+(Mantra 2)
+
+</details>
 </details>
 
 </div>
@@ -1274,10 +1594,10 @@ tripā́t ← tripád- (nominal stem)
 पादो॑ऽस्य॒ विश्वा॑ भू॒तानि॑ त्रि॒पाद॑स्या॒मृतं॑ दि॒वि ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-ताव॑न्तो अस्य महि॒मान॒स्ततो॒ ज्यायां॑श्च॒ पूरु॑षः।  
-पादो॑ऽस्य॒ विश्वा॑ भू॒तानि॑ त्रि॒पाद॑स्या॒मृतं॑ दि॒वि ॥
+ता᳓वन्तो अस्य महिमा᳓नस् त᳓तो ज्या᳓यांश् च पू᳓रुषः ।  
+पा᳓दो ऽस्य वि᳓श्वा भूता᳓नि त्रिपा᳓द् अस्यामृ᳓तं दिवि᳓ ॥
 </details>
 
 <details><summary>मूलम् - पैप्पलादम् (GR)</summary>
@@ -1711,6 +2031,90 @@ So bedeutend ist seine Grösse, und noch grösser ist der Urmensch; ein Viertel 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  (एतावान्-महिमा-अस्य) एतावान् जडजङ्गमरूपः प्रसारः संसारो वाऽस्य परमपुरुषस्य परमात्मनो महिमा महत्त्वसूचको व्यापारः (अतः-ज्यायान् पूरुषः) अस्माज्ज्येष्ठः स परमात्मा (विश्वा-भूतानि-अस्य पादः) सर्वाणि भूतानि जडजङ्गमानि वस्तूनि खल्वस्य पाद एव (अस्य त्रिपात्-दिवि-अमृतम्) अस्य परमात्मनस्त्रिपाद्रूपं द्योतनात्मके स्वरूपेऽमृतं विद्यते ॥३॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+एतावानस्य महिमा। अतो ज्याया~श्च पूरुषः।  
+पादोऽस्य विश्वा भूतानि। त्रिपादस्यामृतं दिवि॥ ३॥  
+etAvAnasya mahimA । ato jyAyAgumSca pUrushaH ।  
+pAdo'sya viSvA bhUtAni । tripAdasyAmrtam divi ॥ 3 ॥  
+
+Word by word meaning: etAvAn ‐ whatever is seen here, asya mahimA ‐ all are His mahAtmyam/Vaibhavam.
+
+ataH purushaSca jyAyAn ‐ Beyond all that is seen, the Purushan is much more. viSvA bhUtAni asya pAdaH ‐ whatever in this world that has been created is one fourth of this Parama Purushan (i.e.), the nAma rUpa prapancam is one fourth in dimension. asya tripAd amrtam divi ‐ The three fourth of this Parama Purushan’s wealth (vibhUti) stays immortal and
+
+changeless in His Supreme abode.The three parts (pAdams) referred to here are sat (सत्), cit (चित् ) and  
+
+Ananadam (sacchidAnanda mayam). sat is comprehended by all. cit is grasped by the viveki alone and Anandam is experienced only by the yogi, who is fully awake and has pUrNa bodham (knolwdge, perception). The passage in the adhyAtma kANDam of Satapata brAhmaNam salutes the vaibhavam and mystery of this Parama Purushan by reconciling the mutually contradictory attributes and displays agaDita gaTanA [[P9]] sAmarthyam (reference is to swAmi NammAzhvAr’s pAsurams on TiruviNNagarappan). He stays both as the gigantic one as well as the atomic sized one in vyApti (yatA ayam nArAyaNAkhyaH purusho mahAn bhavati, tadAnImevANur bhavati); He pervades everywhere as well as limits Himself to a finite, small place/ hrdayAkASam (yatAyam vyApto bhavati tadaiva prAdeSiko bhavati); He occupies the Supreme abode just as He occupies this earth (yadaiva bhUmau tadaiva parame vyomni bhavati); He stays singular and at the same time remains as many (yadAyam eko bhavati, tadAnImeva aneko bhavati); He stays as prakrti made up of panca bhUtams and at the same time displays His state of not being bound by prakrti (yadaiva prAkrti bhavati, tadaiva aprAkrto bhavati); He gets separated from the prapancam while staying united with it (yatA prapancAt bhinno bhavati, tadaiva abhinno bhavati); He stays bound while also staying liberated (yadaiva bandhako bhavati, tadaiva mokshako bhavati); whatever that is of dual and opposing in nature, all of these are completely absorbed in Him (tasmAt yAni viruddha‐svabhAvAni, tAni sarvANi tadAnImeva tasmin lInAni bhavati). Therefore, He is beyond calibration as of this kind or the other and is beyond comprehension, description or meditation (tasmAt ayamIdrSa iti durj~nAno, durvacano, durdhyAnaH). From this we conclude that His superiority/primacy is beyond one’s speech and mind (tasmAdasya jyaishTyam vAngmanasAgocaram).
+
+In the first mantram, it was stated that the ParamAtmA, the Supreme Purushan pervades everywhere and He is beyond the mathematical rules of counting on ten fingers. In the second mantram, it was revealed that all that was seen in the past and those seen now and the ones to be seen in the future are all this eternal Parama Purushan. The annamaya paryAya of taittirIrya samhitA’s Anandavalli passage overlays this insight on the first mantram and extends it to the second mantram. The appropriate passage from Anandavalli section is:
+
+स वा एष पुरुषोऽन्नरसमयः। .... अयमात्मा .... अन्नाद्वै प्रजाः प्रजायन्ते .... अन्न‡ हि भूतानां ज्येष्ठम् ....  
+अन्नाद्भƒतानि जायन्ते.... जातान्यन्नेन वर्धन्ते। अद्यतेऽत्ति च भूतानि। तस्मादन्नं तदुच्यत इति।  
+sa vA esha prusho'nnarasamayaH । .... ayamAtmA .... annAdvai prajAH prajAyante .... annagum hi bhUtAnAm  
+jyeshTham .... annAdbhUtAni jAyante ... jAtAnyannena vardhante । adyate'tti ca bhUtAni । tasmAdannam  
+taducyata iti ।  
+
+Meaning according to Dr. NSA swAmi: That body, such as it is, is the product of the essence of Food ‐‐ This is the Self (chief Part) ‐‐ All people that are on earth are born from food ‐‐ that food is verily the greatest of all creatures ‐‐ Beings are born of Food ‐‐ Those that are born grow by Food. It is eaten and it eats the creatures. Therefore it is called Food. The second Purusha sUkta mantram instructs us: purusha evedam sarvam – utA amrutatvasya ISAnaH, yat annena atirohati ‐in this context celebrating annamaya Purushan.
+
+In the third mantram, the distinctions between nAma rUpa prapancam and the rest of the three fourths of the brahma svarUpam are pointed out.
+
+SaayaNa’s commentary is: “tripAd svarUpam amrtam, vinASa rahitam, sat, divi‐dyotamAnAtmake svaprakASa‐rUpe'vatishThate, jagaditam brahma svarUpApekSayA –atyalpam iti vivakshitayA pAdatvopanyAsaH” [[P10]] The fourth mantram celebrates this Parama Purushan pervading the region above Prapancam and His reoccurence in the Prapancam as His one fourth form. In the fifth mantram, the creation of every thing from from BrahmANDam, Brahmaa, BhUmi and the jIva rAsis from that virAD Purushan are covered.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P13]] LORD'S TRANSCENDENCE (lOkAteetatvam)
+
+E-tA-vA-nas-ya
+
+ma-hi-mA ।  
+
+a -tO JyA-yA-g~ -shcha pU-ru
+
+-SHa-ha ।  
+
+pA-dO-O -sya vish-vA bhU -tA-ni
+
+।  
+
+tri-pA-da -syA-mR~-tan
+
+di-vi ॥3॥  
+
+E-tA-vAn (all that is)
+
+as-ya (His)
+
+ma-hi -mA (greatness; glory) ।  
+
+a-tah (and then)
+
+JyA-yAn (Elder; great)
+
+cha (also)
+
+pU-ru-SHaha (puruSHa) ।  
+
+pA-dah (one quarter)
+
+a-sya (His)
+
+vish-vA (in the world)
+
+bhU-tA-ni (entities)।  
+
+tri-pA-dah (three quarters)
+
+as-yA (His)
+
+a-mR~ -tam [pronounced as a-mR~ -tan] (eternal)
+
+di-vi (in heaven) ॥3॥  
+
+All there is, is but His glory. He is more than all of this. All of creation is just a quarter of Him, while three quarters of Him are eternally in heaven. (Mantra 3)
+
 </details>
 </details>
 
@@ -2213,6 +2617,90 @@ Mit drei Vierteln ging der Urmensch oben hinauf, ein Viertel von ihm erschien wi
 
 पदार्थान्वयभाषाः -  (त्रिपात्-पुरुषः) पूर्वोक्तः सोऽमृतरूपपादत्रययुक्तः पुरुषः परमात्मा (ऊर्ध्वः-उदैत्) नश्वर-संसारत उपरि स्थितः (अस्य पादः) अस्य पादः संसाररूपः (इह पुनः-अभवत्) ऐहिकः पुनः पुनः भवति (ततः) पश्चात् (साशनानशने अभि) सभोगं जीवात्मानं तथा खल्वभोगं जडं तदुभयं च (विष्वक्-व्यक्रामत्) विविधतया विविधगुणवत्तया व्याप्नोति ॥४॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+त्रिपादूर्ध्व उदैत्पुरुषः। पादोऽस्येहाऽऽभवात्पुनः।  
+ततो विश्वङœव्यक्रामत्। साशनानशने अभि॥ ४॥  
+tripAdUrdhva udait purushaH । pAdo'syehAbhavAt punaH ।  
+tato vishvang vyakrAmat । sASanAnaSane abhi ॥ 4 ॥  
+
+Word by word meaning: tripAd purushaH ‐ the Parama purushan of the three fourth dimension urdhvaH udait ‐ He shines above the (nAma rUpa) prapancam asya pAdaH ‐ His one fourth portion iha punaH abhavAt (abhavat) ‐ manifests in this prapancam again and again. tataH ‐ from that sASana‐anaSena (vishvak abhi vyakrAmat) ‐ it manifests outwardly in all sentient that live by eating food and the insentient that do not need annam for their sustenance. vishvak abhi vyakrAmat ‐ in all the sentient and the insentient of the nAma rUpa prapancam, it manifests externally.
+
+Comments: pAdo‐asyehAbhavAt punaH ‐ GitA Slokam 10.42 describes this VirAD purushan bearing and sustainining this nAma rUpa prapancam with a small portion of His yoga sakti ‐
+
+विष्टाभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्  
+
+vishTAbhyAhamidam krtsnam ekAmSena sthito jagat Bhagavat RaamAnuja comments on this GitA Slokam this way based on the VishNu PurANa Vacanam (1.9.53 ‐
+
+यस्यायुतायुतांशांशे विश्वशक्तिरियं स्थिता yasyAyutAyutAmSAmSe viSvaSaktiriyam sthitA):  
+इदं चिदचिदात्मकं कृत्स्नं जगत् कार्यावस्थं कारणावस्थं स्थूलं च सूक्ष्मं च स्वरूपसद्भावे स्थितौ प्रवृत्तिभेदे च यथा  
+मत्संकल्पं न अतिवर्तेत तथा मम महिम्नः अयुतांशेन विष्टभ्य अहम् अवस्थितः।  
+
+idam cidacidAtmakam krtsnam jagat kAryAvastham kAraNAvastham sthUlam ca sUkshmam ca svarUpasadbhAve sthitau pravrttibhede ca yathA matsankalpam na ativarteta tathA mama mahimnaH
+
+[[P11]] ayutAmSena vishTabhya aham avasthitaH । ‐‐ SrI RaamAnuja bhAshyam on GitA 10.42  
+Meaning:  
+
+I sustain this universe with an infinitesimal fraction of My power – this universe consisting of sentient and insentient entities, whether in effect or causal condition, whether gross or subtle – in such a manner that it does not violate My will in preserving its proper form, existence and various activities. pancadaSI is authored by the advaitic Scholar VidyAraNya tirthar of Sringeri and he was a contemporary of swAmi Desikan. He comments on ”pAdo'syehAbhavAtpunaH” in pancadaSI 2.55: pAdo'sya sarvA bhUtAni tripAdasti svayamprabhaH, ityekadeSa vrttitvam mAyayA vadati SrtiH Leaving discussions on mAyA aside, the passage means: For the ParamAtmA, all the entities of the Prapancam are one part and the rest of the three parts are self‐ luminous indicating the uniqueness of “mAyA.” The important point here is the one fourth, three fourth division and not so much about the uniqueness of mAyA.
+
+Commentators have referred to the distribution of the Sakti of Parama Purushan as one third in the Prapancam and the three fourth in the region above this prapancam using a cAndogya upanishat passage. The upadeSam is through the four kinds of vAk (speech) and how it originates inside and moves up inside and is heard ultimately outside the body. Speech is recognized as made up of four parts: 1) parA, 2) paSyantI, 3) madhyamA and 4) vaikari In the mUlAdhAra cakram, vAk originates and it rises as paSyantI in svAdishTAna cakram; at the anAhata cakram at the chest level, it climbs up further as madhyamA vAk and at the viSuddhi cakram, it comes out to be heard as vaikari vAk. While the three divisions of vAk are hidden inside the body (trINi padA nihitA guhAsu), the last (one fourth part) alone is heard as external speech. Thus one fourth of the Sakti of the Supreme Purushan is seen as the nAma rUpa prapancam.
+
+SrI RanganAtha Muni eloquently comments on the passage “tripAUrdhva udaitpurusha” in his BhAshyam: "esha tripAdaH purusham UrdhvaH prakrti maNDalAdUrdhvam udait udagacchat; tameva tripAdam purusham durj~nAna‐sakala‐ceshTAmacintya‐vibhavodatim‐ananta Saktim‐sarveSvaram‐adhyanta SUnyam– vrtti‐kshaya‐vivarjita vigraham svAdhIna nikhila ceshTam‐jagadudaya vibhava laya lIlA vilAsinam svAtmArAmam sva‐trptam jyotirmayam aprameyam sarva pramANAgocaram Sesha‐jagadeka kAraNam vAngmanasAdeta vaibhavam stotum aSaktA: srtayaH ‐ “tvameva tvAm vettayo'si so'si, ko attA veda ka iha pravocat, so anga veda yati vA na veda” ityAti vadanti”.
+
+Meaning of the above passage: This “three fourths Purushan” resides above prakrti maNDalam. He is the performer of many incredible deeds. He is an ocean of Vaibhavam/glories that could not be comprehended. He has immeasurable powers. He is the Lord of all. He is full of Bliss. He is knower of every thing (sarvaj~nan). He is the friend/anukuLan for all. He is the foundation/AdhAram for all. He has no beginning or end. He has a body that has no vikArams (growth or diminution). He is the controller/niyantA of all acts. He is in charge of creation, sustenance and dissolution of the nAma rUpa prapancam. He is contented in Himself and is blissful (svAtmArAmam‐ svatrptam). He is of the form of jyoti. He is immeasurable (aprameyam). He cannot be reached by all pramANams since He is beyond them (sarva pramAna agocaran). He is the sole cause of the universe without any claimants for that title (jagadeka kAraNan). He has the glory of not being reached by mind and speech. [[P12]] Oh tripAd purushA! How can anyone think that they can describe you being this way or that way? You alone know clearly Your attribute. Srutis express their incapability and give up and wonder whether even He knows the vastness of His guNAdiSayams”.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P14]] The MANIFEST and the UN MANIFEST (vyaktAvyaktam)
+
+tri-pA -dUr-dhva u-dait-pu-ru
+
+-SHa-ha ।  
+
+pA-dO-O -syE-hA-bha -vAt -pu-na
+
+-ha ।  
+
+ta-tO vi-shvaN^ vya
+
+-krA-ma-t~ ।  
+sA-sha-nA-na-sha-nE a-bhi ॥4॥  
+
+tri-pA-t (three qurters)
+
+Ur-dhva (above)
+
+u-dait (remained)
+
+pu-ru-SHa-ha (puruSHa)।  
+
+pA-dah (one quarter)
+
+a-sya (of His)
+
+i-ha (is here)
+
+a-bha-vAt (manifested)
+
+pu-na-ha (again) ।  
+
+ta-tah (with that)
+
+vi-shvam [pronounced as vi-shvaN^] (different forms; world)
+
+vya-krA-mat (pervaded) ।  
+
+sA-sha-nah (that which eat)
+
+a-na-sha-nah (that which does not eat)
+
+a-bhi (come forth) ॥4॥  
+
+Three parts of him remain above. One part of him has manifested here. He pervades the whole world including the living and the non-living. (Mantra 4)
+
+</details>
 </details>
 
 </div>
@@ -2567,6 +3055,93 @@ Von ihm ward der Allherrscher [virâj] geboren und vom Allherrscher der Urmensch
 
 पदार्थान्वयभाषाः -  (ततः-विराट्-अजायत) ततः-परमात्मनः सकाशात्-विविधपदार्थैः सह राजमानः संसार उत्पन्नः (विराजः-अधि पूरुषः) विविधतया राजमानस्य संसारस्योपरि-अधिष्ठाता पुरुषः परमात्मा “अधि-उपरि अधिष्ठाता” [दयानन्दः] पश्चात् (सः-जगतः) पश्चात् स विराट् प्रकटीभूतः सन् परमात्मनोऽधिष्ठातृत्वे (भूमिम्-अथ पुरः-अति अरिच्यत) भवन्ति भूतानि यस्मिन् तदुत्पत्तिस्थानं लोकमनन्तरं देहपुरश्च व्यक्तीकरोति “रिचिर् विरेचने” [रुधादि०] ॥५॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्विराडजायत। विराजो अधि पूरुषः।  
+स जातो अत्यरिच्यत। पश्चाद्भƒमिमथो पुरः॥ ५॥  
+tasmAdvirADajAyata । virAjo adhi pUrushaH ।  
+sa jAto atyaricyata । paScAdbhUmimatho pura ॥ 5 ॥  
+
+Word by word meaning: tasmAt ‐ from that Adi Purushan virAD ajAyata ‐ the uniquely resplendent brahmANDam arose. virAjo adhi purusha: jAtA ‐ Seeking the support and protection (ASrayaNam) of that brahmANDam, the abhimAna Purushan with the name of BrahmA manifested from there. paSchAt saH bhUmim ‐ After that, BrahmA created this earth (bhUmi) athaH puraH ‐ thereafter, he created SarIram for the jIva rAsis (sentient). Comments: SaayaNar’s definition of 'virAD' is: “vivitam rAjante vastUn iti virAD”. It is that, where all the different entities are shining with unique splendour. He is “the first progeny of Brahman”, the Supreme Purushan.
+
+SaayaNar continues: “tasmAt adhi purushAt virADajAyata brahmANDa deha utpannaH”. From that primordial Purushan, virAD with a gigantic form (body) manifested.
+
+“paScAt purataSca sarvatra atipravrtta kAyo'bhavat”. In front, behind and everywhere this VirAD purushan spread with a gigantic body.
+
+“yo'yam sarva‐vedAnta vedyaH paramAtmA sa eva svakIyayA mAyayA deham brahmANDam srshTvA tatra jIvarUpeNa praviSya virAD brahmANDAbhimAnI devatAtmA jIvo abhavat”. This ParamAtmA known by the Vedams and Upanishats created through His own mAyA, a super‐gigantic body and entered in to it as a jIvan, which became the abhimAni of the brahmANDa deham shining in splendour.
+
+sa jAto atyaricyata ‐ Thus manifested BrahmA seeking the VirAD purushan as his ASrayaNam (protection and succour) created bhUmi and then bodies to the sentient and created the nAma rUpa prapancam. [[P13]] SaayaNar comments on “sa jAto atyaricyata” this way: “virAD vyatirikto deva‐tiryang‐manushyAdi rUpobhUt”. BrahmA created the devAs, animals and humans from that VirAD SarIram. paScAt bhUmimatho puraH ‐ First was the creation of the bhUmi. After that the devAs, animals and humans with SarIrams (puraH) were created by Brahman. "puraH SarIram" is the one characterized by the even dhAtus.
+
+mantrams 6:
+
+यत्पुरुषेण हविषा। देवा यज्ञमतन्वत।  
+वसन्तो अस्यासीदाज्यम्। ग्रीष्म इध्मश्शरद्धविः॥ ६॥  
+yatpurusheNa havishA । devA yaj~namatanvata ।  
+vasanto asyAsIdAjyam । grIshma idhmaH SaraddhaviH ॥ 6 ॥  
+
+Introduction to mantram 6 from Purusha sUkta samhitai in Saakalya BrAhmaNam: ViraD Purushan with a gigantic form stayed inert now (atiprvrttakAyaH san purushas tUshNImAsa). aniruddha nArAyaNan questioned this VirAD Purushan: Oh BrahmA! why are you actionless (brahman! kim tUshNIm bhAvasIti)?
+
+BrahmA answered: It is because of my aj~nAnam (nescience). aniruddha nArAyaNan responded: Please perform a yaj~nam for the purpose of Creation (brahman! srshTartham kancana yaj~nam kuru). By performing that yaj~nam, You will develop the power to create all sentient (tathaH sarvabhUtAni srashTum samartho bhavishyasi). In that Cosmic yaj~nam, make Your indriya devatAs, the priests, transform your SarIram as the offering (havis) and meditate on Me as the enjoyer of that havis, place your mind in Me and enter in to Me, who is in the form of Agni (tatra yaj~ne tavendriyANi devAn rtvijaH krtvA, tvadIyam ca kale param haviH krtvA, mAm ca havirbhujam dhyAtvA, manmanA bhUtvA, mayyagnau niveSaya). Once you come in to contact with My limbs, Your body in the form of the koSams will expand and become gigantic (madhanga‐sparSamAtreNa, jagat koSa bhutas‐tvat kAyo bruhmishyate). From that giant body will arise sentient beings/PrANi vargams of every kind as in the previous act of creation by You and You will become the Creator again (tasmAt bhUtAni prANi jAtAni yatA puram nirmAya srashTA bhavishyasi). One who comprehends the subtelty of this srshTi yAgam becomes liberated even in this life/janmam. Word by word meaning of the sixth mantram: purusheNa ‐ With the havis embodied by VirAD purushan and Him serving as the yaj~na paSu (caturmukhAkhyena paSu havishA)
+
+devAH ‐ devAs staying as the indriyams of the VirAD Purushan performed the yaj~nam (devAH sAdhyAkhyAH tadindriyANi vA dhyAnamayam yaj~nam atanvata)
+
+havishA yat (yaj~nam) atanvata ‐ With that havis, the devAs performed this mAnasa yaj~nam (tasya yaj~nasya) vasantaH Ajyam AsIt ‐ For that yaj~nam, the vasanta rutu became the Ajyam (ghee) [[P14]] (tasya yaj~nasya) grIshmaH idhma AsIt ‐ the summer (grIshma) rtu became the samidh (sacrificial twigs) (tasya yaj~nasya) Sarad haviH AsIt ‐ the autumn (Sarad) kAlam became the offering (havis). SaayaNar describes this mAnasa yaj~nam done by the devAs this way: yat‐purusheNa havishA–bAhya dravyasyApayanishpannatena havirantarA sambhavAt purusha svarUpameva manasA havishtvena sankalpya tena purushAkhyena havishA yat yadA mAnasam yaj~nm akurvaka Padma purANa vacanam provides context to this mantram: During the winter season, the grass is shriveled / burnt down and during the spring, the grass is green and healthy. The cows graze the grass during the spring and yield lot of milk. During the summer, the sages assemble palaSa samidhs and are ready for performing year long satra yAgams.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P15]] PRE CREATION (pUrva sR~ SHTi)
+
+ta-smA-Ad -vi-rA-Da
+
+-JA-ya-ta ।  
+
+vi-rA-JO a-dhi pU-ru
+
+-SHa-ha ।  
+
+sa JA-tO at-ya
+
+-rich-ya-ta ।  
+
+pash-chAd-bhU-mi-ma-thO
+
+pu-ra-ha ॥5॥  
+
+ta-smAt (from that)
+
+vi-rAt (variety)
+
+a-JA-ya-ta (come forth) ।  
+
+vi -rA-Jah (Variations)
+
+a-dhi (from within)
+
+pU-ru-SHa-ha (puruSHa)।  
+
+sah (He)
+
+JA-tah (was born)
+
+ati (very)
+
+a-rich-ya-ta (grew large)।  
+
+pash-chAt (from behind)
+
+bhU-mih(of the Earth)
+
+a-thah (and then)
+
+pu-ra-ha (in front) ॥5॥  
+
+Variations came forth from puruSHa. Thus, from within He assumed multiple forms. He grew immensely fathoming the entire cosmos (brahmANDa). [Note: From pu-ru-SHa came forth the universe. His creative aspect, namely bra-h-ma, came forth, and grew to include everything within himself. This is why the universe is called brah-mANDa (the egg or sphere of brah-ma). brahmANDa is also an adjective indicating great dimension]
+
+(Mantra 5)
+
+</details>
 </details>
 
 </div>
@@ -2682,10 +3257,10 @@ idhmáḥ ← idhmá- (nominal stem)
 व॒स॒न्तो अ॑स्यासी॒दाज्यं॑ ग्री॒ष्म इ॒ध्मः श॒रद्ध॒विः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पुरु॑षेण ह॒विषा॑ दे॒वा य॒ज्ञमत॑न्वत।  
-व॑स॒न्तो अ॑स्यासी॒दाज्यं॑ ग्री॒ष्म इ॒ध्मः श॒रद्ध॒विः ॥
+य᳓त् पु᳓रुषेण हवि᳓षा देवा᳓ यज्ञ᳓म् अ᳓तन्वत ।  
+वसन्तो᳓ अस्यासीद् आ᳓ज्यं ग्रीष्म᳓ इध्मः᳓ शर᳓द् धविः᳓ ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -3061,6 +3636,62 @@ Als die Götter ihr Opfer mit dem Urmenschen als dem Opfertrank kunstvoll bereit
 
 पदार्थान्वयभाषाः -  (यत्) यदा (देवाः) सृष्टेरारम्भे वेदप्रकाशकाः परमर्षयोऽग्निप्रभृतयः (पुरुषेण हविषा यज्ञम्-अतन्वत) निजात्मनि धारयितुं योग्येन परमात्मना मानसं यज्ञमन्वतिष्ठन् (अस्य) एतस्य यज्ञस्य (वसन्तः-आज्यम्-आसीत्) वसन्तर्तुर्धृतमासीत्-वसन्ते खल्वोषधय उत्पद्यन्तेऽतोऽध्यात्मयज्ञं प्रबोधयन्ति (ग्रीष्मः-इध्मः) ग्रीष्मर्तुरिन्धनमासीत्-यतो ग्रीष्मे वनस्पतयो वर्धन्ते (शरत्-हविः) शरदृतुर्हव्यद्रव्यमासीत्-शरदि वनस्पतयः समृध्यन्ते तस्मादध्यात्म-यज्ञस्य समृद्धिकारणं भवति शरत् ॥६॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**PART II: The Sacrifice of the puruSHa**
+
+[[P16]] POST CREATION (uttara sR~ SHTi)
+
+yat-pu-ru -SHE-Na
+
+ha-vi-SHA-A ।  
+
+dE-vA ya-gn^ya-ma-tan
+
+-va-ta ।  
+
+va-san-tO a -syA-see-dA-Jyam-m~
+
+।  
+
+gree-sh-ma
+
+i-dh-ma-shsha-rad-dha-vi-hi ॥ 6॥  
+
+yat (That)
+
+pu-ru-SHE-Na (with puruSHa)
+
+ha-vi-SHAh (as havis; oblation)।  
+
+dE-vAh (celestials)
+
+ya-gn^yam (yagn^ya)
+
+a-tan-va-ta (performed)।  
+
+va-san-tah (Spring)
+
+a-sya (its)
+
+A-seet (became)
+
+A- Jyam (ghee)।  
+
+gree-SH-ma (Summer)
+
+i-dh-mah (fuel sticks, fire wood)
+
+sha -radah (Autumn)
+
+ha-vi-hi (burnt offering, oblation) ॥6॥  
+
+The dEvAs (celestials) performed a Yagn^ya using puruSHa as the offering, in which Spring was the ghee, Summer the fire wood and Autumn the oblation.
+
+[Note: Ghee is poured on the fire to make it burn brighter. Fire speeds towards heaven carrying with it the offerings. Spring brightens creation as the ghee brightens fire. Twigs of samit (palASH, “flame of the forest”) are fed to the fire, to make it hotter (summer). Autumn with its brilliant hues was offered into the fire as the offering (havis). Every offering is concluded with the phrase: “idam na ma-ma”, meaning “this is not mine” thus imbibing the spirit of letting go gracefully just as the trees shed their leaves gracefully in autumn] [Note: Milk is plentiful in the spring season (best time to prepare ghee for later use as well), trees are strong and lush in Summer (best time to harvest fire wood), and Autumn is time for harvest (best time for giving)] (Mantra 6)
+
+</details>
 </details>
 
 </div>
@@ -3179,10 +3810,10 @@ yé ← yá- (pronoun)
 दे॒वा यद्य॒ज्ञं त॑न्वा॒ना अब॑ध्न॒न्पुरु॑षं प॒शुम् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-स॒प्तास्या॑सन्परि॒धय॒स्त्रिः स॒प्त स॒मिधः॑ कृ॒ताः।  
-दे॒वा यद्य॒ज्ञं त॑न्वा॒ना अब॑ध्न॒न्पुरु॑षं प॒शुम् ॥
+सप्ता᳓स्यासन् परिध᳓यस् त्रिः᳓ सप्त᳓ समि᳓धः कृताः᳓ ।  
+देवा᳓ य᳓द् यज्ञं᳓ तन्वाना᳓ अ᳓बध्नन् पु᳓रुषं पशु᳓म् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -3230,11 +3861,6 @@ yé ← yá- (pronoun)
 <details><summary>पदपाठः - दयानन्दादि</summary>
 
 स॒प्त। अ॒स्य॒। आ॒स॒न्। प॒रि॒धय॒। इति॑ परि॒ऽधयः॑। त्रिः। स॒प्त। स॒मिध॒ इति॑ स॒म्ऽइधः॑। कृ॒ताः। दे॒वाः। यत्। य॒ज्ञम्। त॒न्वा॒नाः। अब॑ध्नन्। पुरु॑षम्। प॒शुम्। १५।
-</details>
-
-<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
-
-- परिध᳓य
 </details>
 
 <details><summary>पदपाठः - काण्वः</summary>
@@ -3553,6 +4179,70 @@ Diesen zuerst geborenen Urmenschen benetzten sie als ihr Opfer auf der heiligen 
 <details><summary>ब्रह्ममुनि - पदार्थः</summary>
 
 पदार्थान्वयभाषाः -  (अग्रतः-जातं तं यज्ञं पुरुषम्) पूर्वतः प्रसिद्धं तं यजनीयं सङ्गमनीयं परमात्मानं (बर्हिषि-प्र औक्षन्) हृदयाकाशे-“बर्हिः-अन्तरिक्षनाम” [निघं० १।३] आर्द्रभावनाभिः सिञ्चन्ति-प्रसादयन्ति (च) तथा (तेन) पुरुषेण परमात्मना-तं लक्षयित्वा (देवाः) अन्यविद्वांसः (ये) ये खलु (साध्याः-ऋषयः) साधनापरायणाः-मन्त्रद्रष्टारः (अयजन्त) अध्यात्मयज्ञं कृतवन्तः ॥७॥
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+सप्तास्यासन्परिधयः। त्रिः सप्त समिधः कृताः।  
+देवा यद्यज्ञं तन्वानाः। अबध्नन्पुरुषं पशुम्॥ ७॥  
+saptAsyAsan paridhayaH । trissapta samidhaH krtAH ।  
+devA yadyaj~nam tanvAnAH । abaghnan purusham paSum ॥ 7 ॥  
+
+Word by word meaning: saptAsyAsan paridhayaH ‐ For this srshTi yaj~nam, the seven chandas like GaayatrI serve as paridhayaH. Because they are placed around the agni, they are named 'paridhi‐s". The Satapata BrahmaNam describes what these seven paridhis are: There are three in uttara vedhi; three more are around the AhavanIyAgni. Adityan is the seventh paridhi. In MaitrAyaNi upanishat, the seven paridhi‐s are: 1) prthvI, 2) appu, 3) teyu, 4) vAyu, 5) AkASam, 6) ahankAram, and 7) buddhi triH sapta ‐ The twenty one samidhs are identified in Paingi BrahmaNam as panca bhUtams, five tanmAtrais, five j~nAnedriyams, five karmendriyams and antaH karaNam (4x5+1=21). devAH (yadyaj~nam tanvAnaH) ‐ The devAs performed the yaj~nam. The devAs referred to here are those in SrI VaikuNTham. The other name for this group of devAs residing in SrI VaikunTham is 'sAdhyA‐s". SrI RanganAtha Muni identifies another class of devAs, who reside at svargam. sAdhyAs alone are referred to in this mantram by the deva padam.
+
+abaghnan purusham paSum ‐ during the process of performing the yaj~nam, the devAs tied up the Purushan described as BrahmA as the homa PaSu.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P17]] YAGNYA METAPHOR (yagn^ya rUpakam)
+
+sa-ptAs-yA-san pa-ri -dha-ya
+
+-ha ।  
+
+tri-ssa-pta sa-mi-dhah
+
+kR~-tA-ha ।  
+
+dE-vA yad-ya-gn^yan tan
+
+-vA-nA-ha ।  
+
+a-badh -nan pu-ru
+
+-SHam pa-shum ॥7॥  
+
+sa-ptah (seven)
+
+a-sya (its)
+
+a-san (became)
+
+pa-ri-dha-ya-ha (boundary, borders)।  
+
+trih (thrice)
+
+sa-ptah (seven)
+
+sa-mi-dhah (fuel sticks)
+
+kR~ -tA-ha (made) ।  
+
+dE-vAh (celestials)
+
+yat + ya-gn^yam [pronounced as ya-gn^yan] (for the yagn^ya)
+
+tan-vA-nA-ha (as performers)।  
+
+a-badh-nan (bound)
+
+pu-ru-SHam (puruSHa)
+
+pa-shum [(sacrificial) animal, offering] ॥7॥  
+
+dEvAs (celestials) as performers of yagn^ya bound puruSHa as the offering. For the yagn^ya, a seven sided altar and 21 fuel sticks were assigned. [Note: The 7 sided boundary includes the 5 elements (pancha bhUta), day and night. The 5 ements are: bhUmi (earth), Apa (water), agni (fire), vAyu (wind), and AkAsha (space). The 21 fuel sticks represent 5 sense organs [(gnAnEndriya): Eye, nose, mouth, ear and skin], 5 organs of work [(karmEndriya): Speech, grasping, walking, reproductive, and excretory functions], 5 vital breaths [(pancha prANa): prANa, apAna, vyAna, udAna, and samAna], 4 sub-stratums [(antahkaraNa): manah (mind), buddhih (intellect), chitta (conscience), ahamkAra (ego)], 2 motivations: dharma (right/good) and adharma (wrong/bad). Interestingly, these are the 7 outer & 21 inner limits within which we lead our own life yagn^ya]. (Mantra 7)
+
 </details>
 </details>
 
@@ -3994,6 +4684,65 @@ Aus diesem vollständig dargebrachten Opfer sammelte sich das triefende Opfersch
 
 पदार्थान्वयभाषाः -  (तस्मात् सर्वहुतः-यज्ञात्) तस्मात् सर्वं यस्मिन् हुतं भवति यद्वा सर्वैर्हूयमानो गृह्यमाणः पुरुषः परमात्मा तस्मात् यजनीयात् (पृषदाज्यं सम्भृतम्) अन्नमदनीयमोषधिवनस्पत्यादिकम् “अन्नं हि पृषदाज्यम्” [श० ९।८।४।८] “रस आज्यम्” [श० ३।७।१।१३] निष्पन्नं (तान् पशून् वायव्यान् चक्रे) तान् पशून् गवादीन् तथा पक्षिणश्च स परमात्मा जनयामास (च) तथा (ये-आरण्याः-ग्राम्याः) ये वन्या ग्राम्याः पशुपक्षिणः सन्ति तान् सर्वान् जनयाञ्चकार ॥८॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तं यज्ञं बर्हिषि प्रौक्षन्। पुरुषं जातमग्रतः।  
+तेन देवा अयजन्त। साध्या ऋषयश्च ये॥ ८॥  
+[[P15]] tam yaj~nam barhishi praukshan । purusham jAtamagrataH ।  
+tena devA ayajanta । sAdhyA rshayaSca ye ॥ 8 ॥  
+
+Word by word meaning: agrataH jAtam ‐ of the One that was first born tam purusham ‐ that Purushan, who was appropriate for this srshTi yaj~nam (mAnasa yaj~nam) barhishiH praukshan ‐ the rtviks sprinkled that Purushan with sacred water to consecrate him tena sAdhyAH devAH rshayaH ye ayajanta ‐ by that act of prokshaNam, the sAdhyAs from SrI VaikuNTham, the devAs from svargam and the sages performed the srshTi yaj~nam. The sAdhyAs, the devAs and the mantra drashTA rshis have srshTi‐sAdhana yogyatai (qualifications). After prokshaNa samskAram, the yajn~a was conducted with paSu as havis in that yaj~nam. This yaj~nam is called the sarvahut yaj~nam and the next two mantrams focus on additional details of the sarvahut yaj~nam done for cosmic srshTi.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P18]] taN^ ya-gn^yam ba-r~-hi-SHi prau-xan-n~
+
+।  
+
+pu-ru -SHam JA-ta-ma
+
+-gra-ta-ha ।  
+
+tE-na dE-vA a-ya
+
+-Jan-ta ।  
+sA-dh-yA R~-SHa-yash-cha-yE ॥8॥  
+
+tam [pronounced taN^] (that)
+
+ya-gn^yam (yagn^ya)
+
+ba-r-hi-SHi (kusha or dharbha grass mat)
+
+prau-xann [sprinkled (with water)]।  
+
+pu-ru-SHam (puruSHa)
+
+JA-tam (who was)
+
+a-gra-ta-ha (in the beginning)।  
+
+tE-na (by this means)
+
+dE-vAh (celestials)
+
+a-ya-Jan-ta (performed yagn^ya)।  
+
+sA-dh-yAh (sAdhyAs; achievers)
+
+R~ SHa-yah (seers, sages)
+
+cha (and)
+
+yE (who were)॥8॥  
+
+The primordial puruSHa was sanctified by sAdhyAs, dEvAs (celestials) and other sages by placing him on holy (kusha or darbha) grass and Sprinkling water over him.
+
+[Note: Here the puruSHa himself is bound as the offering for yagn^ya. The offering typically is presented on a bed of sacred straw (kusha or dharbha grass) and sprinkled with holy water. The words barhis and prakR~ti (nature) are synonyms. Nature is the altar and puruSHa the offering, together represent the interplay of Mother Earth (prakR~ti) and Father God (puru-SHa). sAdhyAs are a brand of liberated Sages who are not bound by time]. (Mantra 8)
+
+</details>
 </details>
 
 </div>
@@ -4117,10 +4866,10 @@ yájuḥ ← yájus- (nominal stem)
 आरण्यान् ग्राम्याश् च ये ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द्य॒ज्ञात्स॑र्व॒हुतः॒ संभृ॑तं पृषदा॒ज्य᳡म्।  
-प॒शूंस्तांश्च॑क्रे वाय॒व्या᳡नार॒ण्या ग्रा॒म्याश्च॒ ये ॥
+त᳓स्माद् यज्ञा᳓त् सर्वहु᳓तः सं᳓भृतं पृषदाज्य᳓म् ।  
+पशूं᳓स् तां᳓श् चक्रे वायव्या᳙न् आरण्या᳓ ग्राम्या᳓श् च ये᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -4601,6 +5350,68 @@ Aus diesem vollständig dargebrachten Opfer entsprangen die Hymnen [des Rig-Veda
 
 पदार्थान्वयभाषाः -  (तस्मात् सर्वहुतः-यज्ञात्) तस्मात् पूर्वोक्तात् सर्वहुतः सङ्गमनीयात् परमात्मनः (ऋचः सामानि-जज्ञिरे) ऋग्वेदमन्त्राः-सामवेदमन्त्राः-उत्पन्नाः-प्रादुर्भूताः। (तस्मात्-छन्दांसि जज्ञिरे) तस्मादेव-अथर्ववेदमन्त्राः प्रादुर्भूताः “यदिदं किञ्च ऋचो यजूंषि सामानि-छन्दांसि [बृह० १।२।५] (तस्मात्-यजुः-अजायत) तस्मात् परमात्मनो यजुर्वेदः प्रादुर्भूतः ॥९॥
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्यज्ञात्सर्वहुतः। संभृतं पृषदाज्यम्।  
+पशू‡स्ता~ श्चक्रे वायव्यान्। आरण्यान्ग्राम्याश्च ये॥ ९॥  
+tasmAt yaj~nAt sarvahutaH । sambhrtam prshadAjyam ।  
+paSugumstAgum cakre vAyavyAn । AraNyAn grAmyAmSca ye ॥ 9 ॥  
+
+Word by word meanings and comments: sarvahutaH tasmAt yaj~nAt prshadAjyam sambhrtam ‐ From that sarvahut yaj~nam, arose curd with ghee . tAn paSUn, vAyavyAn, AraNyAan ye grAmyASca, cakre ‐ then, BrahmA created the animals (paSUn), which are fit for the yaj~nam. He created the birds that move in the air (vAyavyAn). He created the animals that live in the forests (AraNyAn). He created also the animals that roam in the villages (grAmyASca ye). srshTi yaj~na prakAram is described here. Here, the word 'yajn~am' refers to the havis that is offered in the yaj~nam. 'barhis' is the term used to refer to prakrti. According to SrI RanganAtha Muni, Yoga Ratnam states that VirAD, barhis and prakrti have the same meaning. The sAdhya devAs place the first born yAga paSu on the prakrti pITham named 'barhis' and perform prokshaNa samskArams. After that, they used the Purusha paSu as havis and performed the dhyAna yaj~nam. The homam was done in the aniruddha nArAyaNa agni. srshTi yaj~na prakAram is thus outlined.
+
+SrI Ranganatha Muni continues commenting on 'sambhrtam prshadAjyam'. The amalgam of curd with ghee used in the homams is generally known as 'prushadAjyam'. What is being referred to here as 'prshadhAjyam' is the "vicitra varNa vIryam” as per Yoga Ratnam text. After the prshadAjyam was assembled, BrahmA created the birds traveling in the air, the lion roaming in the forest and the domesticated cats. sarvahutaH ‐ SaayaNa bhAshyam comments on this srshTi from the mAnasa yAgam this way: sarvAtmakaH purushaH asmin yaj~ne hUyate (worshipped). soyam sarvahutas‐tAdrSAt pUrvoktAta mAnasAt [[P16]] yaj~nAt prshadAjyam ‐‐dadhiSAjyam ca ityevamAdi bhogya jAtam sampAditam ityarthaH; vAyavyAn ‐ vAyudevatAkAn lokaprasiddhAn; AraNyAn paSUn ‐ paSUnAm antarikshadhvArA vAyudevatyatvam (vAyavastetyAha vai paSavaH vAyavaH evainAn paridadhAti
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P19]] ONE THAT BECAME “ONE and ALL” (EkAnEka)
+
+ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha ।  
+
+sam-bhR~
+
+-tam pR~ -SHa-dA- Jyam ।  
+
+pa-shU-g~-stA-g~-shcha -krE vA-ya-vyA -n~
+
+।  
+
+A-raN-yAn grAm-yAsh-cha
+
+yE ॥9॥  
+
+ta-smAt (from that)
+
+ya-gn^yAt (yagn^ya)
+
+sar-va-hu-ta-ha (took every Ahuti or offerings)।  
+
+sam-bhR~-tam (was earned)
+
+pR~-SHa-dA-Jyam (ghee mixed with yogurt) ।  
+
+pa-shUm-sta (beasts)
+
+cha (and, too)
+
+cha-krE (created)
+
+vA-ya –vyAn (of the air) ।  
+
+A-raN-yAn (of the forest )
+
+grAm-yAt (of domestic)
+
+cha (also)
+
+yE (who are) ॥9॥  
+
+After everything was consumed (sarvAhut), butter, curds, birds, forest and domestic animals emerged from that sacred fire ceremony (yagn^ya). [Note: sarvahut is the yagn^ya in which puruSHa, the soul of all, is offered] (Mantra 9)
+
+</details>
 </details>
 
 </div>
@@ -4721,10 +5532,10 @@ tásmāt ← sá- ~ tá- (pronoun)
 छन्दाँ॑सि जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ॥७ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॑द्य॒ज्ञात्स॑र्व॒हुत॒ ऋचः॒ सामा॑नि जज्ञिरे।  
-छन्दो॑ ह जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ॥
+त᳓स्माद् यज्ञा᳓त् सर्वहु᳓त ऋ᳓चः सा᳓मानि जज्ञिरे ।  
+छ᳓न्दो ह जज्ञिरे त᳓स्माद् य᳓जुस् त᳓स्माद् अजायत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5121,6 +5932,63 @@ Aus ihm entsprangen die Rosse und alle mit zwei Zahnreihen versehenen Thiere; au
 - अनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्माद्यज्ञात्सर्वहुतः। ऋचः सामानि जज्ञिरे।  
+छन्दा‡सि जज्ञिरे तस्मात्। यजुस्तस्मादजायत॥ १०॥  
+tasmAt yaj~nAt sarvahutaH । rcaH sAmAni jaj~nire ।  
+chandAgumsi jaj~nire tasmAt । yajustasmAt ajAyata ॥ 10 ॥  
+
+Word by word Meanings: sarvahutaH tasmAt yaj~nAt rcaH sAmAni jaj~nire ‐ from that yaj~nam named 'sarvahut', rg Veda mantrams and sAma Veda mantrams arose.
+
+tasmAt chandAgumsi jaj~nire ‐ out of that sarvahut homam, the chandas like GaayatrI manifested. tasmAt yajuH ajAyata ‐ from that yaj~nam, yajur Vedam came to be.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P20]] ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha ।  
+
+R~-chas-sA-mA-ni
+
+Ja-gn^i-rE ।  
+
+cHan-dA-g~m -si Ja-gn^i -rE
+
+ta-s-mA-A-t~ ।  
+ya-Jus-tas-mA-da-JA-ya-ta ॥10॥  
+
+ta-smAt (from that)
+
+ya-gn^yAt (yagn^ya)
+
+sar-va-hu-ta-ha (took every A-hu-ti or offerings)।  
+
+R~chah (the R~g-vE-da)
+
+sA-mA-ni (sA-ma-vE-da)
+
+Ja-gn^i-rE (come forth)।  
+
+cHan-dA-msi (meters too)
+
+Ja-gn^i -rE (come forth)
+
+tas-mAt (from that)।  
+
+ya-Juh (ya-Jur-vE-da)
+
+tas-mAt (from that)
+
+a-JA- ya-ta (was born) ॥10॥  
+
+After everything was consumed (sarvAhut), R~g, sAma, YaJur and the poetic meters arose from that sacred rite (yagn^ya). [Note: Of the vEdAs, the R~g concerns itself with recited hymns, in praise of nature and its deities, such as agni, indra, the AdityAs, the maruts, and so on. The sAma chants are those of song, the basis of music; yaJur, the vEda of the adhvaryu priests, is that of the methods, and formulas for the rite. Along with these come forth cHa-n-das, the meter or rhythm of hymning. The poetic meters include: gAyatree, triSHTup, bR~hatee, pankti, uSHNuk, anushtup, and Jagatee. The mantras 1-15, and 22-23 of the puruSHa sUktam are in the anushtup meter, whereas the mantras 16-21 are in the triSHTup].
+
+(Mantra 10)
+
+</details>
 </details>
 
 </div>
@@ -5242,10 +6110,10 @@ ucyete ← √vac- (root)
 गावो॑ ह जज्ञिरे॒ तस्मा॒त्तस्मा॑ज्जा॒ता अ॑जा॒वयः॑ ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-तस्मा॒दश्वा॑ अजायन्त॒ ये च॒ के चो॑भ॒याद॑तः।  
-गावो॑ ह जज्ञिरे॒ तस्मा॒त्तस्मा॑ज्जा॒ता अ॑जा॒वयः॑ ॥
+त᳓स्माद् अ᳓श्वा अजायन्त ये᳓ च के᳓ चोभया᳓दतः ।  
+गा᳓वो ह जज्ञिरे त᳓स्मात् त᳓स्माज् जाता᳓ अजाव᳓यः ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -5277,6 +6145,11 @@ ucyete ← √vac- (root)
 तस्मा॑त्। अश्वाः॑। अ॒जा॒य॒न्त॒। ये। के। च॒। उ॒भ॒याद॑तः। उ॒भ॒याद॑त॒ इत्यु॑भ॒यऽद॑तः। गावः॑। ह॒। ज॒ज्ञि॒रे॒। तस्मा॑त्। तस्मा॑त्। जा॒ताः। अ॒जा॒वयः॑। ८।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
+
+- उभय᳓-दतः
+</details>
+
 <details><summary>पदपाठः - काण्वः</summary>
 
 तस्मा॑त्। अश्वाः॑। अ॒जा॒य॒न्त॒। ये। के। च॒। उ॒भ॒याद॑तः। उ॒भ॒याद॑त॒। इत्यु॑भ॒यऽद॑तः। गावः॑। ह॒। ज॒ज्ञि॒रे॒। तस्मा॑त्। तस्मा॑त्। जा॒ताः। अ॒जा॒वयः॑। ८।
@@ -5284,7 +6157,7 @@ ucyete ← √vac- (root)
 
 <details><summary>स्वर-व्युत्पत्तिः - काण्वः</summary>
 
-- उभया᳓दत (यद्वृत्तान्नित्यम् पा॰ ८.१.६६)
+- उभय᳓-दतः
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -5602,6 +6475,101 @@ Als sie den Urmenschen umgestalteten, wie vielfach wandelten sie ihn um? Was war
 - निचृदनुष्टुप्
 - गान्धारः
 </details>
+
+<details><summary>शठकोपः (En)</summary>
+
+तस्मादश्वा अजायन्त। ये के चोभयादतः।  
+गावो ह जज्ञिरे तस्मात्। तस्माज्जाता अजावयः॥ ११॥  
+tasmAtaSvA ajAyanta । ye ke cobhayAdataH ।  
+gAvo ha jaj~nire tasmAt । tasmAjjAtA ajAvayaH ॥ 11 ॥  
+
+Word for word meanings: tasmAt aSvA ajAyanta ‐ from that yajn~am arose horses.
+
+ye ke ca ubhayAdataH jaj~nire ‐ from that Yajn~am arose animals with one row of teeth and the two (upper and lower) rows of teeth emerged.
+
+gAvaH tasmAt jaj~nire ‐ The cows came out of this yajn~am. tasmAt ajAH, AvayaH jAtAH ‐ out of this sarvahut yaj~nam came the goats (ajAH) and sheep (ajAvayaH) veLLADus (ajA) and semmaRiyADus (ajAvayaH) arose from this yaj~nam. The 12th to 15th mantrams:
+
+यत्पुरुषं व्यदधुः। कतिधा व्यकल्पयन्।  
+मुखं किमस्य कौ बाहू। कावूरू पादावुच्येते॥ १२॥  
+[[P17]] yatpurusham vyadadhuH । katidhA vyakalpayan ।  
+mukham kimasya kau bAhU । kAvUrU pAdAvucyate ॥ 12 ॥  
+ब्राह्मणोऽस्य मुखमासीत्। बाहू राजन्यः कृतः।  
+ऊरू तदस्य यद्वैश्यः। पद्भ्या‡ शूद्रो अजायत॥ १३॥  
+brahmaNo'sya mukhamAIt । bAhU rAjanyaH krtaH ।  
+UrU tadasya yadvaiSyaH । padbhyAgum SUdro ajAyata ॥ 13 ॥  
+चन्द्रमा मनसो जातः। चक्षोः सूर्यो अजायत।  
+मुखादिन्द्रश्चाग्निश्च। प्राणाद्वायुरजायत॥ १४॥  
+candramA manaso jAtaH । caksho sUryo ajAyata ।  
+mukhAdindraScAgniSca । prANAt vAyurajAyata ॥ 14 ॥  
+नाभ्या आसीदन्तरिक्षम्। शीर्ष्णो द्यौः समवर्तत।  
+पद्भ्यां भूमिर्दिशः श्रोत्रात्। तथा लोका‡ अकल्पयन्॥ १५॥  
+nAbhyA AsIt antariksham । SIrshNo dyauH samavartata ।  
+padbhyAm bhUmirdiSa: SrotrAt । tathA lokAgum akalpayan ॥ 15 ॥  
+
+Introduction and word by word meanings for mantram 12 to 15: SaayaNa’s overall observation on “yatpurusham vyadadhuH” is in the form of question and answer, the creation of BrahmaNAs and others. The BrahmavAdins experience a doubt here: At what stage (when) did the devAs, who are the prANa rUpam of PrajApati created VirAD Purushan through their sankalpam? (prajApateH praNarUpA devA yat yadA purusham virAD rUpam vyadadhuH? sankalpenotpAtivantaH tadAnIm katidhA gatibhiH prAkArair‐vyakalpayat vividham kalpitavantaH, esha sAmAnya rUpaH praSnaH mukham kimityAdayo viSesha praSnaH”). Word by word meaning of mantram 12 yat ‐ When yat purusham vyadadhuH? ‐ When did the devAs of the form of prANan created the VirAD Purushan through their sankalpam?
+
+(tat) katidhA vyakalpayan? ‐ at that time, what are the forms in which they created Him (His limbs)? asya mukham kim AsIt? ‐ What form did the face of this Purushan take? bAhU kau ucyate? ‐ Who are described as His arms?
+
+UrU pAdau kau ucyate? ‐ Who are His thighs and feet?
+
+[[P18]] Word by word meaning of mantram 13 asya mukham brAhmaNaH AsIt ‐ VirAD Purushan’s (His) face became BrahmaNa jAti bAhU rAjanyaH krtaH ‐ His hands were made to become the Kshatriya jAti asya UrU yat tat vaiSya: ‐ His thighs became the VaiSya jAti padbhyAm SUdrO ajAyata ‐ From His feet arose the SUdra jAti Word by word meaning of mantram 14 manasaH ‐from the mind, candramA jAtaH ‐ the Moon was born.
+
+cakshoH: sUrya ajAyata ‐ from the eyes arose sUryan.
+
+mukhAt indraH agniSca ‐ from the face were born Indran and Agni. prANAt vAyuH ajAyata ‐ from the PrANan (life breath), vAyu manifested. Word by word meaning of mantram 15 nAbhyAH antariksham AsIt ‐ from the navel, interstellar space (antariksham) appeared. SIrshNaH dyau samavartata ‐ from the head, the svarga lokam got established well. padbhyAm bUmiH ‐ from the feet, the earth arose.
+
+SrotrAt diSaH ‐ from the ears of the VirAD Purushan, the directions came to be. tathA lokAn akalpayan ‐ In this manner of mere sanklapam, all the nAma rUpa prapancam were created.
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P21]] tas-mA-da-sh-vA
+
+a-JA-yan-ta ।  
+
+yE kE chO -bha-yA-da
+
+-ta-ha ।  
+
+gA-vO ha Ja-gn^i-rE
+
+tas-mA-A-t~ ।  
+
+ta-smA-A -J-JA-tA a
+
+-JA -va-ya-ha ॥11॥  
+
+tas-mAt (from that)
+
+a-sh-vA (horses)
+
+a-JA-yan-ta (were born)।  
+
+yE kE cha (also those who)
+
+u-bha-yA-da-ta-ha (with two rows of teeth)।  
+
+gA-vah (cattle)
+
+ha (elephant)
+
+Ja-gn^i-rE (come forth)
+
+tas-mAt (from that)।  
+
+tas-mAt (from that)
+
+JA-tA (were born)
+
+a-Jah (goat)
+
+a-va-ya-ha (sheep) ॥11॥  
+
+And from that yagn^ya was born horses, cattle, elephant, goats, sheep, and other animals with two rows of teeth !
+
+(Mantra 11)
+
+</details>
 </details>
 
 </div>
@@ -5722,10 +6690,10 @@ padbhyā́m ← pád- (nominal stem)
 मुखं॒ किम॑स्य॒ कौ बा॒हू का ऊ॒रू पादा॑ उच्येते ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य᳡कल्पयन्।  
-मुखं॒ किम॑स्य॒ किं बा॒हू किमू॒रू पादा॑ उच्यते ॥
+य᳓त् पु᳓रुषं व्य् अ᳓दधुः कतिधा᳓ व्य् अ᳙कल्पयन् ।  
+मु᳓खं कि᳓म् अस्य कि᳓म् बाहू᳓ कि᳓म् ऊरू᳓ पा᳓दा उच्यते ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -5771,6 +6739,7 @@ padbhyā́m ← pád- (nominal stem)
 - कौ᳓
 - ऊरू᳓
 - पा᳓दौ (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
+- उच्येते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
 
 <details><summary>पदपाठः - शौनकः</summary>
@@ -5791,7 +6760,6 @@ padbhyā́m ← pád- (nominal stem)
 <details><summary>स्वर-व्युत्पत्तिः - दयानन्दादि</summary>
 
 - आसीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
-- उच्येते-इ᳓त्युच्येते
 </details>
 
 <details><summary>पद-पाठः (यान्त्रिकः - पैप्पलादम्)</summary>
@@ -6129,6 +7097,62 @@ Sein Mund ward zum Brahmanen, seine Arme zum Rādschanja, seine Schenkel zum Vai
 - नारायणः
 - निचृदनुष्टुप्
 - गान्धारः
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**Part III: The primordial differentiation**
+
+[[P22]] yat-pu-ru -SHam vya
+
+-da-dhu-hu ।  
+
+ka-ti -dhA vya
+
+-kal-pa-yann~ ।  
+
+mu-khan^ ki-mas
+
+-ya kau bA-hU ।  
+
+kA-vU-rU pA-dA
+
+-vu-chyE-tE ॥12॥  
+
+yat (that)
+
+pu-ru-SHam (PuruSHa)
+
+vya-da-dhu-hu (when they divided)।  
+
+ka-ti-dhA (how many ways)
+
+vya-kal-pa-yan (did they imagine) ।  
+
+mu-kham [pronounced as mu-khan^](../../../../../../vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/090Mouth)
+
+kim (what)
+
+as-ya (His)
+
+kau (what are?)
+
+bA-hU (arms)।  
+
+kAh (what)
+
+vU-rU (thighs)
+
+pA-dAh (feet)
+
+u-chyE-tE (call them now) ॥12॥  
+
+How many ways did they envision to dismember (divide) the puruSHa? What came of his mouth? What did the arms become?
+
+What became of His thighs and feet?
+
+(Mantra 12)
+
 </details>
 </details>
 
@@ -6568,6 +7592,62 @@ Aus seinem Geiste entsprang der Mond, aus seinem Auge die Sonne, aus seinem Mund
 
 पदार्थान्वयभाषाः -  (मनसः-चन्द्रमाः-जातः) समष्टिपुरुषस्य मननसामर्थ्याच्चन्द्रमाः जातः (चक्षोः-सूर्यः-अजायत) तस्य ज्योतिर्मयस्वरूपात् सूर्य उत्पन्नः (मुखात्-इन्द्रः-च-अग्निः-च) मुखात् प्रमुखबलात्-खल्विन्द्रो विद्युच्चाग्निश्च जातः (प्राणात्-वायुः-अजायत) प्राणशक्तेर्वायुरुत्पन्नः ॥१३॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P23]] FOUR FOLD CLASSIFICATION OF HUMAN BEINGS (chAtur varNyam)
+
+brAh-ma-NO-O -sya mu-kha
+
+-mA-seet~ ।  
+
+bA-hU rA -Ja -nyah
+
+kR~-ta-ha ।  
+
+U-rU ta-das
+
+-ya yad-vaish-ya-ha ।  
+
+pad-bhyA-g~m shU-drO a
+
+-JA-ya-ta ॥13॥  
+
+brAh-ma-Nah (brAhmins; those ever established in brahman-the ultimate reality) a-sya (His)
+
+mu-kham (mouth or face)
+
+A-seet (became)।  
+
+bA-hU (arms)
+
+rA-Ja-nyah (kings, xatriyas)
+
+kR~ta-ha (were made)।  
+
+U-rU (thighs)
+
+tat (that)
+
+a-sya (His)
+
+yat (that were)
+
+vai-shya-ha (merchants)
+
+pad-bhyAm [prounounced as pad-bhyA-g~m] (from feet)
+
+shU-drah (laborers)
+
+a-JA-ya-ta (born) ॥13॥  
+
+The brAhmanAs (intellectuals) came from his mouth, and from his arms came the warriors. The merchants came from his thighs, and from his feet the laborers (servants) were born.
+
+[Note: Our inherent nature is governed by our genes and how they play-out is influenced by nurture (home and society). We are not clones. Each child is an experiment in life. Its inherent potential can be different from that of parents and other siblings. This biological truth is recognized in this mantra. Down the road, it lost the essence, was even misunderstood (for example, how can anyone be labeled as out-side to these four categories?) and survived in the name of “tradition.” Now, we are manipulated and exploited in the name of “fairness.” A sincerely fair society is one that enables every one to fully develop their inherent potential irrespective of race, color, religion, region, language, minority, majority, caste (out caste!), quotas, or any other consideration].
+
+(Mantra 13)
+
+</details>
 </details>
 
 </div>
@@ -6683,10 +7763,10 @@ táthā ← táthā (invariable)
 मुखा॒दिन्द्र॑श्चा॒ग्निश्च॑ प्रा॒णाद्वा॒युर॑जायत ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-च॒न्द्रमा॒ मन॑सो जा॒तश्चक्षोः॒ सूर्यो॑ अजायत।  
-मुखा॒दिन्द्र॑श्चा॒ग्निश्च॑ प्रा॒णाद्वा॒युर॑जायत ॥
+चन्द्र᳓मा म᳓नसो जात᳓श् च᳓क्षोः सू᳓र्यो अजायत ।  
+मु᳓खाद् इ᳓न्द्रश् चाग्नि᳓श् च प्राणा᳓द् वायु᳓र् अजायत ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -6947,6 +8027,60 @@ Aus seinem Nabel ward die Luft, aus seinem Kopf entstand der Himmel, aus seinen 
 
 पदार्थान्वयभाषाः -  (नाभ्याः-अन्तरिक्षम्-आसीत्) तस्य परमात्मनोऽवकाशसामर्थ्यात् खल्वन्तरिक्षं प्रादुरभवत् अन्तरिक्षं दृष्ट्वा तस्यावकाशप्रदानशक्तिं जानीयात् (शीर्ष्णः-द्यौः-सम् अवर्तत) तस्य शिरोवदुत्कृष्टसामर्थ्यात् द्युलोकः सम्यग्वर्त्तमानो जातः, द्युलोकं दृष्ट्वा तस्योत्कृष्टशक्तिर्विज्ञेया (पद्भ्यां-भूमिः) पादस्थानीयस्थिरत्वसामर्थ्याद्भूमिरुत्पन्ना, भूमिं दृष्ट्वा तस्य स्थिरत्वकारणशक्तिं जानीयात् (श्रोत्रात्-दिशः-तथा लोकान्-अकल्पयन्) तस्यावकाशसामर्थ्यात्-लोकान् दिशश्च मनसि धारितवन्तः, लोकान् दिशश्च दृष्ट्वा तस्य महती व्यापकताऽनुभूता ॥१४॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P24]] FATHOMING OF THE UNIVERSE  
+
+chan-dra-mA ma-na
+
+-sO JA- ta-ha ।  
+
+cha-xOs-sUr-yO
+
+a-JA-ya-ta ।  
+
+mu-khA-dind-rash -chA-gnish-cha
+
+।  
+
+prA-NAd-vA-yu-ra
+
+-JA-ya-ta ॥14॥  
+
+chan-dra-mA (the Moon)
+
+ma-na-sah (from mind)
+
+JA-ta-ha (was born) ।  
+
+cha-xOh (from eyes)
+
+sUr-yah (the Sun)
+
+a-JA-ya-ta (born) ।  
+
+mu-khAt (from mouth)
+
+in-drah (indra)
+
+cha (and)
+
+a-gnih (the fire)
+
+cha (also) ।  
+
+prA-NAt (from vital breath)
+
+vA-yuh (the breeze)
+
+a-JA-ya-ta (was born) ॥14॥  
+
+The moon proceeded from his mind, and from the eyes the Sun arose. in-d-ra and fire came forth from the mouth. The breeze emanated from the vital breath.
+
+(Mantra 14)
+
+</details>
 </details>
 
 </div>
@@ -7065,10 +8199,10 @@ púruṣam ← púruṣa- (nominal stem)
 प॒द्भ्यां भूमि॒र्दिशः॒ श्रोत्रा॒त्तथा॑ लो॒काँ अ॑कल्पयन् ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-नाभ्या॑ आसीद॒न्तरि॑क्षं शी॒र्ष्णो द्यौः सम॑वर्तत।  
-प॒द्भ्यां भूमि॒र्दिशः॒ श्रोत्रा॒त्तथा॑ लो॒काँ अ॑कल्पयन् ॥
+ना᳓भ्या आसीद् अन्त᳓रिक्षं शीर्ष्णो᳓ द्यौः᳓ स᳓म् अवर्तत ।  
+पद्भ्यां᳓ भू᳓मिर् दि᳓शः श्रो᳓त्रात् त᳓था लोकाँ᳓ अकल्पयन् ॥
 </details>
 
 <details><summary>मूलम् - माध्यन्दिनम्</summary>
@@ -7474,6 +8608,53 @@ Sieben Umschlusshölzer waren ihm, dreimal sieben Schichten des Brennholzes wurd
 
 पदार्थान्वयभाषाः -  (अस्य) अस्य मानसयज्ञस्य यद्वा अध्यात्मयज्ञस्य (सप्त परिधयः-आसन्) “भूः भुवः स्वः महः जनः तपः सत्यम्, इति सप्त लोकाः परिधयः सन्ति” “इमे वै लोकाः परिधयः” [तै० ३।८।१८।४] एषां विवेचने यज्ञोऽयं प्रवर्त्तते, एषामन्तरे प्रवेशात्-खलु यजनीयदेवस्य परमात्मनः साक्षात्कारो भवति (त्रिः सप्त समिधः कृताः) त्रिगुणीकृतसप्तसंख्याका-एकविंशतिः कृताः समिधः प्राणादयो दश प्राणाः-इन्द्रियाणि वा दश, “प्राणा वै समिधः” [श० ९।२।३।४९] “प्राणा इन्द्रियाणि” [तां० २।१४।२] मनश्चेत्येकविंशतिः (समिध्यन्ते) हूयन्ते तस्मात् समिधः (यत्) यतः (देवाः-यज्ञं तन्वानाः) विद्वांसोऽध्यात्मयज्ञमनुतिष्ठन्तः (पशुं पुरुषम्-अबध्नन्) सर्वद्रष्टारं परमात्मानं स्वात्मनि बध्नन्ति धारयन्ति “बन्ध बन्धने” [क्र्यादि०] ॥१५॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P25]] nAbh-yA A-see-dan-ta-ri
+
+-xam~ ।  
+
+sheer -SHNO dyaus-sa-ma
+
+-var-ta-ta ।  
+pad-bhyAm bhU-mir-di-sha-sh-shrO-trA-A-t~।  
+
+ta-thA lO-kA-g~m a
+
+-kal-pa-yann~ ॥15॥  
+
+nAbh-yAh (from navel)
+
+A-seet (appear)
+
+a-n-ta-ri-xam (space) ।  
+
+sheer-SH-Nah (from head)
+
+dyauh (heaven)
+
+sa-ma-var-ta-ta (fashioned, put together) ।  
+
+pad-bhyAm (from feet)
+
+bhU-mih (the Earth or ground)
+
+di-shah (the directions)
+
+shrO-trAt (from ears)।  
+
+ta-thA (thus)
+
+lO-kAn [pronounced as lo-kAg~m] (all the realms)
+
+a-kal-pa-yann (established) ॥15॥  
+
+From (the puruSHa’s) navel the space emerged, from his head the heavens arose, the Earth was fashioned from the feet, and the cardinal directions from the ears. Thus all the realms were established.
+
+(Mantra 15)
+
+</details>
 </details>
 
 </div>
@@ -7607,6 +8788,91 @@ Whom the disposer made famous, whom Indra, knowing all the quarters, made famous
 
 इदं यकार-स्वरेण न सङ्गच्छते। यदा इति ह्य् अन्तोदात्तः।
 </details>
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+**Part IV: The Sage's Vision**
+
+[[P26]] SECRET BEHIND NAMES and FORMS (nAma rUpa rahasya darshanam) vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-di-tya-var -Nam ta-ma -sa-stu
+
+pA-rE ।  
+
+sar-vA-Ni rU-pA-Ni vi-chit-ya dhee-ra
+
+-ha ।  
+nA-mA-ni kR~-tvA-bhi-va-dan~, ya-dA-stE-E ॥16॥  
+
+vaE-dAh (know)
+
+a-ham (I)
+
+E-tam (that)
+
+pu-ru-SHam (puruSHa)
+
+ma-hAn-tam (supreme) ।  
+
+A-di-tya-var-Nam (brilliant as Sun)
+
+ta-ma-sah (darkness)
+
+a-stu (who is)
+
+pA-rE (beyond) ।  
+
+sa-r-vA-Ni (all)
+
+rU-pA-Ni (forms)
+
+vi-chit-ya (having designed)
+
+dhee-ra-ha (glorious) ।  
+
+nA-mA-ni (names)
+
+kR~tvA (having made)
+
+a-bhi-va-dan (maintains)
+
+yat (that)
+
+A-stE (who is) ॥16॥  
+
+I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness. All the forms are formulated, categorized and sustained by that wise and glorious being. (Mantra 16)
+
+</details>
+
+<details><summary>शठकोपः (En)</summary>
+
+वेदाहमेतं पुरुषं महान्तम्। आदित्यवर्णं तमसस्तु पारे।  
+सर्वाणि रूपाणि विचित्य धीरः। नामानि कृत्वाऽभिवदन् यदास्ते॥ १६॥  
+vedAhametam purusham mahAntam ।  
+AdityavaraNam tamasastu pAre ।  
+sarvANi rUpANi vicitya dhIraH ।  
+nAmAni krtvAbhivadan yadAste ॥ 16 ॥  
+Introduction:  
+
+vedAhametam ‐ According to SaayaNa, the mantra drashTA, the seer, who visualized this mantram articulates his dhyAna‐janita‐anubhavam (mantradrashtA svakIyam dhyAnAnubhavam prakaTayati). He [[P19]] salutes this radiant and gigantic Purushan beyond all guNams and who has the hue of Adityan and states that he knows this Purushan (etam purusham virAjam mahAntam sarvaguNairadikam Aditya varNam, Adityavat prakASamAnam, vedAham jAnAmi, sarvatA anubhavAmI ityartha:). That Purushan exists on the other side of tamas (i.e.), He is Suddha satvamayan (sa ca purushas‐tamas pAre aj~nAnAt parastAt vardhate). Without the SAstropadeSam from an AcAryan, the ignorant ones are incapable of experiencing this Purushan (ato guru SAstropadeSa‐rahitair‐mUDhaiH anubhavitumaSakhya ityarthaH). tamasastu pAreH dhIraH nAmAni krtvA abhivadan Aste – SrI Ranganatha Muni observes: By the 'tamas' Sabdam, prakrti is invoked. With his intellect/mind, enjoying the the creation of the nAma rUpa prapancam, this heroic One exists (tamaH Sabdena prakrtirucyate; dhiyA ramamANaH san nAmAni krtvA‐abhivadan‐yadAste).
+
+SrImat RaamAyaNam refers to this Parama Purushan, who is Lord Raamacandran at two KaaNDams, once through the word of Sage ViSvAmitrar and next through the words of Mandodari, the wife of RaavaNan:
+
+अहं वेद्मि महात्मानं रामं सत्यपराक्रमम्।  
+वसिष्ठोऽपि महातेजो ये चे इमे तपसि स्थिताः॥  
+aham vedmi mahAtmAnam rAmam satyaparAkramam ।  
+vasishTho'api mahAtejo ye ce me tapasi sthitAH ॥ ‐‐‐Sage ViswAmitrA  
+तमसः परमो धाता शङ्खचक्रगदाधरः।  
+श्रीवत्सवक्ष्ाा नित्यश्रीरजय्यः शाश्वतो ध्रुवः॥  
+tamasaH paramo dhAtA sankha‐cakra gadAdharaH ।  
+SrIvatsavakshA nitya SrIrajayyaH SASvato dhruvaH ॥  
+
+‐‐‐ Queen MaNDodhari Word by word meaning of the mantram: sarvANi rUpANi vicitya ‐ creating all rUpams (forms/rUpa prapancam) nAmAni krtvA abhivadan ‐ and providing them names (nAma prapancam), enters in to them and commands them from with in, yat dhIraH Aste, etam dhIram purusham aham veda ‐ I know that heroic Purushan performing all of the above vyavahArams (abhivadan)
+
+etam dhIram, mahAntam, Aditya varNam tamasastu pAre purusham aham veda ‐ That glorious and heroic Purushan shining like the Adityan and who is beyond the tamo guNam, Him I know.
 </details>
 </details>
 </div>
@@ -7769,6 +9035,66 @@ The gods performed the sacrifice by the sacrifice (sacrificial person); these we
 निघण्टुः इति ।  
 इदं पुरुष-सूक्त-प्रतिपाद्य-पुरुष-ज्ञानं मोक्षोपाय इति ।। १७ ।।
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P27]] dhA-tA pu-ras-tAd-ya-mu -dA-Ja-hA-ra
+
+।  
+
+shak-rah pra-vi-dvAn pra-di-shash-cha-ta
+
+-sra-ha ।  
+
+ta-mE-vam vi-dvA-na-mR~-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA
+
+a- ya-nA-ya vi-dya-tE ॥17॥  
+
+dhA-tA (brahma, praJApati)
+
+pu-ras-tAt (foremost)
+
+yam (whom)
+
+u-dA-Ja-hA-ra (proclaimed, glorified, or praised)।  
+
+shak-rah (indra)
+
+pra-vi-dvAn (knowledgeable, wise)
+
+p-ra-di-shas (cardinal directions)
+
+cha-ta-srah(four, connected with four, four times) ।  
+
+tam (him)
+
+E-vam (thus)
+
+vi-dvAn (knower)
+
+a-mR~ta (immortal)
+
+i-ha (here)
+
+bha-va-ti (becomes) ।  
+
+na (not)
+
+an-yah (any other)
+
+pan-thA (path)
+
+a-ya-nA-ya (for liberation)
+
+vi-dya-tah (exists or know of) ॥17॥  
+
+By knowing Him, whom the brahma proclaimed as the foremost and indra (proclaimed Him) as wise in the four quarters, one will gain immortality right here. There is no other (better) way for liberation. (Mantra 17)
+
+</details>
 </details>
 </div>
 
@@ -7897,10 +9223,10 @@ yátra ← yátra (invariable)
 ते ह॒ नाकं॑ महि॒मानः॑ सचन्त॒ यत्र॒ पूर्वे॑ सा॒ध्याः सन्ति॑ दे॒वाः ॥
 </details>
 
-<details><summary>मूलम् - शौनकम्</summary>
+<details><summary>मूलम् - शौनकम् (Roth & Whitney; Orlandi, Petr & Vavroušek)</summary>
 
-य॒ज्ञेन॑ य॒ज्ञम॑यजन्त दे॒वास्तानि॒ धर्मा॑णि प्रथ॒मान्या॑सन्।  
-ते ह॒ नाकं॑ महि॒मानः॑ सचन्त॒ यत्र॒ पूर्वे॑ सा॒ध्याः सन्ति॑ दे॒वाः ॥
+यज्ञे᳓न यज्ञ᳓म् अयजन्त देवा᳓स् ता᳓नि ध᳓र्माणि प्रथमा᳓न्य् आसन् ।  
+ते᳓ ह ना᳓कं महिमा᳓नः सचन्त य᳓त्र पू᳓र्वे साध्याः᳓ स᳓न्ति देवाः᳓ ॥
 </details>
 
 <details><summary>पद-पाठः</summary>
@@ -8207,6 +9533,68 @@ Durch Opfer opferten die Götter das Opfer; das waren die ersten Bräuche; sie, 
 
 पदार्थान्वयभाषाः -  (देवाः) आदिविद्वांसः परमर्षयः (यज्ञेन-यज्ञम्-अयजन्त) अध्यात्मयज्ञेन यजनीयं सङ्गमनीयं परमात्मानं स्वस्मिन् सङ्गमयन्ति (तानि धर्माणि प्रथमानि-आसन्) तानि ध्यानसमाधिरूपाणि कर्माणि प्राथमिकानि खल्वासन् (ते ह नाकं महिमानः सचन्त) ते जीवन्मुक्तात्मानः नितान्तसुखं मोक्षं सेवन्ते (यत्र साध्याः देवाः सन्ति) यत्र साधनासिद्धा आत्मानः सन्ति ॥१६॥
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P28]] ROOT (BASI©S) of DHARMA (dharmasya mUlam)
+
+ya-gn^yE-na ya-gn^ya-ma
+
+-ya-Jan-ta dE-vA-ha ।  
+
+tA-ni dhar-mA-Ni
+
+pra-tha- mAn-yA-sann~ ।  
+
+tE ha nA-kam ma-hi-mA-nas
+
+-sa-chan-tE ।  
+
+ya-tra pUr-vE sA-dhyAs-san-ti
+
+dE-vA-ha ॥18॥  
+
+ya-gn^yE-na (by yagn^ya)
+
+ya-gn^yam (to yagn^ya)
+
+a-ya-Jan-ta (performed yagn^ya)
+
+dE-vA-ha (celestials) ।  
+
+tA-ni (these)
+
+dhar-mA-Ni (acts of dharma)
+
+pra-tha-mAni (the first)
+
+A-san (became) ।  
+
+tE ha (these very)
+
+nA-kam (heaven, pious abode)
+
+ma-hi-mA-nah (glory of)
+
+sa-chan-tE (attain)।  
+
+ya-tra (where)
+
+pU-rvE (before)
+
+sA-dhyAh (sA-dh-yAs or achievers)
+
+san-ti (are)
+
+dE-vA-ha (celestials) ॥18॥  
+
+dEvAs (celestials) performed yagn^ya, offering the yagn^ya to yagn^ya. Those were the first acts of dharma (right conduct). Thus, they attained heaven just as the sAdhyAs and dEvAs of the lore.
+
+[Note 1: Like pouring water from a river back to the river! Any act of charity is like this. We should be humble and not claim ownership. To claim ownership, we will first have to create this universe!] [Note 2: yagn^ya here is the yagn^ya of creation of this world from the body of the puruSHa, "the one who fulfills or encompasses everything." puruSHa also refers to man. A city is called a pura, because it has many attributes]
+
+[Note 3: sAdhyAs, is perhaps, the root word for: sAdhya (possible); siddhi (accomplishment); sAdhana, (attempt to accomplish, tools for accomplishment); sAdhaka (seeker); sAdhu (the right thing to do, or one who does right things)] [Note 4: This mantra is commonly recited at the conclusion of worship] (Mantra 18)
+
+</details>
 </details>
 
 </div>
@@ -8309,6 +9697,64 @@ He was born of the waters and the elixirs of the earth; he moved round in the ru
 
 योऽयं विराड्रूपो नारायणाख्यः पुरुषः सोऽयमद्भ्यः सम्भूतः सर्वत्र व्याप्तेषु जलेषु क्षीरमध्ये मण्डवद्ब्रह्माण्डगोलकमुत्पन्नम् । न केवलमद्भ्य एव किंतु पृथिव्यै रसाच्च भूम्याः सम्बन्धी योऽयं रसः सारस्तस्मादप्युत्पन्नः । "मण्डस्य योऽयं घनीभावः स पार्थिवः ये च तन्मध्ये द्रवांशास्त आप्याः, यत्कठिनं सा पृथिवी, यद्द्रवं तदापः" इत्यादिश्रुतेः । विश्वकर्मणो जगत्कर्तुः परमेश्वरादधिसमवर्तताऽऽधिक्येन निष्पन्नो योऽयं ब्रह्माण्डाभिमानी चेतनः पुमान्सोऽयमीश्वरांशस्तस्य विराट्पुरुषस्य रूपं चतुर्दशलोकरूपावयवसंस्थानं विदधन्निष्पादयंस्त्वष्टा विश्वकर्मा जगदीश्वरः । एति प्रवर्तते । पुरुषस्य विराडाख्यस्य सम्बन्धि तद्विश्वं प्रसिद्धं देवमनुष्यादिरूपं सर्वं जगदग्रे सृष्ट्यादावाजानं सर्वत उत्पन्नम् ।
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+MASTER BUILDER (vishva karma)
+
+ad-bhyas-sam-bhU-tah pR~-thi-vyai ra-sA-A-chcha ।  
+
+vish-va-kar -ma-Nas-sa -ma -var-ta-tA-dhi
+
+।  
+
+tas-ya tvaSH--TA vi-da-dhad
+
+-rU-pa-mE-ti ।  
+
+tat-pu-ru -SHas-ya
+
+vish-va -mA-JA-na -ma-grE-E ॥19॥  
+
+ad-bhyah (from water)
+
+sam-bhU-tah (produced)
+
+pR~thi-vyaih (Earth)
+
+ra-sAh (elements)
+
+cha (and) ।  
+
+vi sh-va-kar-ma-Nah (cosmic architect)
+
+sa-ma-var-ta-ta (to appear)
+
+a-dhi (more) ।  
+
+ta-sya (his)
+
+tvaSH-TA (carpenter, craftsman)
+
+vi-da-dhat (established, crafted)
+
+rU-pam (form)
+
+E-ti (thus) ।  
+
+tat (that)
+
+pu-ru-SHa-sya (puruSHa's)
+
+vish-vam (all)
+
+A-JA-nam (formed)
+
+a-grE (in the beginning) ॥19॥  
+
+From water, earth, and elements the cosmos was fashioned by the cosmic architect, who is greater than the cosmos. He (who was “all” before all was), as the master carpenter, crafted all the forms early on. (Mantra 19)
+
+</details>
 </details>
 
 </div>
@@ -8373,7 +9819,7 @@ I know this mighty Purusha whose colour is like the Sun, beyond the reach of dar
 - विदित्वा᳓ (क्त्वा पा॰ ३.१.३)
 - अ᳓ति (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - मृत्यु᳓म्
-- आ᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
+- आ (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१)
 - न᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
 - अन्यः᳓
 - प᳓न्थाः (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७)
@@ -8532,6 +9978,70 @@ I know this great Puruṣa of the colour of the sun, out of the darkness; he, wh
 
 भावार्थभाषाः -  माणसे जर इहलोक व परलोकाच्या सुखाच्या इच्छा बाळगतील, तर महान स्वयंप्रकाशी (सूर्याप्रमाणे) आनंदस्वरूप, (अंधःकारापासून) अज्ञानापासून दूर असलेल्या परमेश्वराला जाणूनच मृत्यू वगैरेच्या दुःख सागरातून पृथक होऊ शकतील. हाच (खरा) सुखदायक मार्ग आहे यापेक्षा कोणताही वेगळा असा मुक्तीचा मार्ग नाही.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P30]] SPIRITUAL REALIZATION (tatva sAxAtkAram)
+
+vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-dit-ya-var -Nam ta-ma -sah pa-ra
+
+-stAt~।  
+
+ta-mE-vam vi-dvA-na-mR~-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA vid-ya-tE-ya
+
+-nA-ya ॥20॥  
+
+vE-dAh (know)
+
+a-ham (I)
+
+E-tam (that)
+
+pu-ru-SHam (puruSHa)
+
+ma–hAn-tam (supreme) ।  
+
+A-dit-ya-var-Nam (brilliant as Sun)
+
+ta-ma-sah (darkness)
+
+pa-ra-stAt (transcends) ।  
+
+tam (him)
+
+E-vam (thus)
+
+vi-dvA-n (who knows)
+
+a-mR~ta (immortal)
+
+i-ha (here)
+
+bha-va-ti (becomes) ।  
+
+na (no)
+
+an-yah (other)
+
+pan-thA (way)
+
+vi-dya-tah (know of or exists)
+
+a-ya-nA-ya (for liberation) ॥20॥  
+
+I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness (tamas). Knowing him thus, one will gain immortality in this very life. There is no other (better) way for liberation.
+
+(Mantra 20)
+
+</details>
 </details>
 
 </div>
@@ -8601,6 +10111,62 @@ Prajāpati moves in the womb of the creation; he becomes born in various forms, 
 <details><summary>सायण-टीका</summary>
 
 ब्रह्माण्डरूपे गर्भेऽन्तर्मध्ये प्रजापतिर्विग्रहवान्भूत्वा चरति । स च वास्तवेन रूपेण सत्यं ज्ञानमनन्तं ब्रह्मेत्यादिश्रुत्या प्रतिपादनादजायमान एव तथाऽपि मायिकेन रूपेण बहुधा स्थावरजङ्गमादिबहुप्रकारो विशेषेण जायते । तस्य प्रजापतेर्योनिं जगत्कारणरूपं वास्तवं स्वरूपं धीरा धैर्यवन्तो योगेन निरुद्धेन्द्रिया महात्मानो जानन्ति । वेधसो विधातारः सृष्टिकर्तारस्तमेवोपास्य मरीचीनां मरीच्यत्रिप्रमुखानां(णां) महर्षीणां पदं जगदुत्पादकत्वलक्षणमिच्छन्ति ।
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P31]] The LORD DWELLS WITHIN (antaryAmin)
+
+pra-JA-pa -tish-cha-ra-ti gar-bhE
+
+an-ta-ha ।  
+
+a-JA-ya -mA-nO
+
+ba-hu-dhA vi-JA-ya-tE ।  
+
+tas-ya dhee-rAH pa-ri -JA-nan-ti yO-nim-m~
+
+।  
+
+ma-ree -chee-nAm pa-da-mi -chcHan-ti vE-dha-sa
+
+-ha॥ 21॥  
+
+pra-JA-pa-tih (as procreator)
+
+cha-ra-ti (lives, moves)
+
+gar-bhE (in the womb)
+
+an-ta-ha (inside) ।  
+
+a-JA-ya-mA-nah (unborn)
+
+ba-hu-dhA (in many ways)
+
+vi-JA-ya-tE (appears) ।  
+
+tas-ya (his)
+
+dhee-rAh (wise)
+
+pa-ri-JA-nan-ti (understand)
+
+yO-nim (as the route cause or primary source) ।  
+
+ma-ree-chee-nAm (mareechi and alike)
+
+pa-dam (state or positions)
+
+i-chcHa-nti (desirous)
+
+vE-dha-sa-ha (daxa brahma and other subsequent creators) ॥ 21॥  
+
+He dwells in every womb. Himself unborn, yet giving birth to all. The aspirers of the exalted state of mareechi and other ancient sages realize puruSHa as the source.
+
+(Mantra 21)
+
 </details>
 </details>
 
@@ -8807,6 +10373,56 @@ Salutation to that shining Brahman, who shines for the sake of the gods, who is 
 
 भावार्थभाषाः -  हे माणसांनो ! ज्या ईश्वराने सर्वांच्या हितासाठी अन्न निर्माण व्हावे म्हणून सूर्य उत्पन्न केलेला आहे. त्याच परमेश्वराची उपासना करा.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P32]] SPIRITUAL GLOW (brahma tEJas)
+
+yO dE-vEbh-ya A-ta
+
+-pa-ti ।  
+
+yO dE-vA-nA-Am pu-rO-hi
+
+-ta-ha ।  
+
+pUr-vO yO dE-vEbh-yO
+
+JA-ta-ha ।  
+
+na-mO ru-chA-ya brA-h-ma
+
+-yE ॥22॥  
+
+yah (who)
+
+dE-vEbhyah [among dE-vAs (celestials)]
+
+A-ta-pa-ti (shines)।  
+
+yah (who)
+
+dE-vA-nAm [of dE-vAs (celestials)]
+
+pu-rO-hi-ta-ha (leader, well wisher)।  
+
+pUr-vah (before)
+
+yah (who)
+
+dE-vE- bhyah (god's)
+
+JA-ta-ha (born)।  
+
+na-mah (salutations)
+
+ru-chA-ya (brilliance, essence)
+
+brAh-ma-yE (pa-ra brah-man) ॥22॥  
+
+All salutations to that essence (radiance) of brahman, who shines bright amidst dEvAs (celestials). He is the preeminent master of dEvAs (celestials). (Mantra 22)
+
+</details>
 </details>
 
 </div>
@@ -9007,6 +10623,60 @@ The gods, while producing the lights of the Brahman (consciousness), said in the
 
 भावार्थभाषाः -  विद्वानांचे पहिले कर्तव्य असे आहे की, (त्यांनी लोकांना सांगावे की) जी माणसे ईश्वर, धर्मामध्ये अभिरूची, उपदेश, अध्यापन, धार्मिकता, जितेंद्रियता, शरीर व आत्मशक्ती वाढवितात त्यांना सर्व उत्तम गुण व भोग प्राप्त होतात.
 </details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P33]] REWARD of REALIZATION (brahma gnA-na pha-lam)
+
+ru-cham brA-hman^ Ja-na-yan
+
+-ta-ha ।  
+
+dE-vA a-grE ta-da
+
+-b-ru-vann~ ।  
+
+yas-t-vai-vam brA-Ah
+
+-ma-NO vi-dyAt~ ।  
+
+tas-ya
+
+dE-vA a-san-va-shE-E ॥ 23॥  
+
+ru-cham (essence)
+
+brA-hmam (of knowledge of brahman)
+
+Ja-na-yan-tah (emanates, sends forth) ।  
+
+dE-vAh [dE-vAs (celestials)]
+
+a-grE (in the beginning)
+
+tat (this)
+
+a-b-ru-vann (said)।  
+
+yah-tu (whoever indeed)
+
+E-vam (thus)
+
+brA-hma-Nah (inclination towards brahman)
+
+vi-dyAt (knows) ।  
+
+ta-sya (his)
+
+dE-vAh[dE-vAs (celestials)]
+
+a-san (will be)
+
+va-shE (control) ॥ 23॥  
+
+dEvAs (celestials) that early on tasted the essence of brahman, said this: “Whoever knows the brahman thus, will indeed have mastery over us.” (Mantra 23)
+
+</details>
 </details>
 
 </div>
@@ -9057,6 +10727,120 @@ A Yajus Mantra.
 
 ह्रीर्लज्जाभिमानिनी देवता । लक्ष्मीरैश्वर्याभिमानिनी देवता । हे परमात्मन् ह्रीश्च लक्ष्मीश्च ते तव पत्न्यौ भार्यास्थानीये ।
 </details>
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En)</summary>
+
+[[P34]] WEALTH & HUMILITY (dharma aishvarya samanvayam)
+
+hreesh-cha -tE lax-meesh-cha pa-tnyau-u
+
+।  
+
+a-hO-rAt-rE
+
+pArsh-vE । na-xa  
+-trA-Ni rU-pam ।  
+
+a-shvi-nau vyAt-tam-m~
+
+। i-SHTam ma  
+-ni-SHA-Na ।  
+
+a-mum ma
+
+-ni-SHA-Na । sar-vam  
+ma-ni-SHA-Na ॥24॥  
+
+Om shAn-tih shAn-tih shAn-tihi
+
+॥  
+
+hreeh (dignity, humility)
+
+cha (also)
+
+tE (Your)
+
+lax-meeh (shree, wealth)
+
+cha (also)
+
+pa-tnyau (consorts)।  
+
+a-hO-rA-trE (day and night)
+
+pA-r-shvE (sides) ।  
+
+na-xa-trA-Ni (stars)
+
+rU-pam (form, attributes, beauty spots) ।  
+
+a-shvi-nau (Sky and Earth)
+
+vyA-ttam (wide open mouth) ।  
+
+i –SHTam (desires)
+
+ma- ni-SHA-Na (grant) ।  
+a-mum (happiness) ma-ni-SHA-Na (grant us) ।  
+
+sar-vam (all that is)
+
+ma-ni-SHA-Na (grant us) ॥24॥  
+
+Wealth (shree) & dignity (hree) are Your consorts day & night are Your sides, stars are Your beauty spots sky and earth are the upper and lower jaws of Your wide open mouth. Grant me all that I desire. Grant me happiness. Grant me all there is! Bestow peace in all spheres of existence.
+
+(Mantra 24)
+
+[[P35]] shAnti mantra for taittireeya araNyaka prashnah 3 is recited at he beginning and conclusion of the pu-ru-SHa sU-k-ta Om ta-ch-cHam yO-rA-vR~
+
+-Nee-ma-hE ।  
+
+(Note: ch-cHam is Pronounced as ch-cHaiN^)
+
+gA-tum ya-gn^yA-ya
+
+।  
+
+gA-tum ya-gn^ya-pa
+
+-ta-yE ।  
+
+dai-vee-ee sva-sti-ras
+
+-tu-na-ha । sva-stir-mA-nu  
+-SHE-bhya-ha ।  
+
+Ur-dh-vam Ji
+
+-gA-tu bhE-SHa-Jam ।  
+Shan nO as-tu dvi-pa-dE-E । shan cha-tu-SHpa-dE ।  
+
+Om shAn-tih shAn-tih shAn-ti-hi
+
+॥  
+
+Om (The all encompassing sacred sound).
+
+We salute the congregation.
+
+May the yagn^ya ( sacrificial spirit) flourish.
+
+May the performer of yagn^ya (one with spirit of sacrifice) flourish. The divine grace be upon us. The divine grace be upon mankind. May plants grow upwards (bountiful).
+
+Auspiciousness be to the two footed animals.
+
+Auspiciousness be to the four footed (animals).
+
+Om (The all encompassing sacred sound).
+
+(May) three fold peace (prevail).
+
+Peace-(from natural calamities, acts of god, a-dhi-dai-vik), peace-(from physical ailments, a-dhi-bhau-tik),
+
+peace- (within, a-dhyAt-mik) ॥  
+
+</details>
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः - ०२ अहोरात्रे</summary>
@@ -9233,4 +11017,893 @@ grant all (for me).
 </details>
 </details>
 </div>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En) - उपसंहारः</summary>
+
+[[P36]] Composite Translation of the puruSHasUktam Hymn Invocation: Om (The all encompassing sacred sound): We salute the congregation. May the yagn^ya ( sacrificial spirit) flourish. May the performer of yagn^ya (one with spirit of sacrifice) flourish. The divine grace be upon us. The divine grace be upon mankind. May plants flourish (grow upwards). Auspiciousness be to the two footed (animals). Auspiciousness be to the four footed (animals). Om (The all encompassing sacred sound): (May) three fold (external, physical and mental) peace (prevail). With countless number of heads, eyes, and feet, the puruSHa pervades the Earth and extends far beyond (1). Whatever was, and is to be, is all puruSHa. He is the master of eternity. All that flourishes through food is also puruSHa (2).
+
+[Note: Creation feeds on itself. It requires food to grow, to flourish. What is food but other life? Life feeds on life, be it plant, or animal life. This is why we say the world grows on food; the world is full of food (a-nna-ma-yam Ja-gat)]
+
+All there is, is but His glory. He is more than all of this. All of creation is just a quarter of Him, while three quarters of Him are eternally in heaven (3). Three parts of him remain above. One part of him has manifested here. He pervades the whole world including the living and the non-living (4). Variations came forth from puruSHa. Thus, from within He assumed multiple forms. He grew immensely fathoming the entire cosmos (brahmANDa) (5). The dEvAs (celestials) performed a Yagn^ya using puruSHa as the offering, in which Spring was the ghee, Summer the fire wood and Autumn the oblation (6).
+
+dEvAs (celestials) as performers of yagn^ya bound puruSHa as the offering. For the yagn^ya, a seven sided altar and 21 fuel sticks were assigned (7). [Note: The 7 sided boundary includes the 5 elements (pancha bhUta), day and night. The 5 ements are: bhUmi (earth), Apa (water), agni (fire), vAyu (wind), and AkAsha (space). [[P37]] The 21 fuel sticks represent 5 sense organs [(gnAnEndriya): Eye, nose, mouth, ear and skin], 5 organs of work [(karmEndriya): Speech, grasping, walking, reproductive, and excretory functions], 5 vital breaths [(pancha prANa): prANa, apAna, vyAna, udAna, and samAna], 4 substratums [(antahkaraNa): manah (mind), buddhih (intellect), chitta (conscience), ahamkAra (ego)], 2 motivations: dharma (right, good) and adharma (wrong, bad). Interestingly, these are the 7 outer & 21 inner limits within which we lead our own life yagn^ya]. The primordial puruSHa was sanctified by sAdhyAs, dEvAs (celestials) and other sages by placing him on holy (kusha or darbha) grass and Sprinkling water over him (8).
+
+[Note: Here the puruSHa himself is bound as the offering for yagn^ya. The offering typically is presented on a bed of sacred straw (kusha or dharbha grass) and sprinkled with holy water. The words barhis and prakR~ti (nature) are synonyms. Nature is the altar and puruSHa the offering, together represent the interplay of Mother Earth (prakR~ti) and Father God (puru-SHa). sAdhyAs are a brand of liberated Sages who are not bound by time]. After everything was consumed (sarvAhut), butter, curds, birds, forest and domestic animals emerged from that sacred fire ceremony (yagn^ya) (9). [Note: sarvahut is the yagn^ya in which puruSHa, the soul of all, is offered] After everything was consumed (sarvAhut), R~g, sAma, YaJur and the poetic meters arose from that sacred rite (Yagn^ya) (10).
+
+[Note: Of the vEdAs, the R~g concerns itself with recited hymns, in praise of nature and its deities, such as agni, indra, the AdityAs, the maruts, and so on. The sAma chants are those of song, the basis of music; yaJur, the vEda of the adhvaryu priests, is that of the methods, and formulas for the rite. Along with these come forth cHa-n-das, the meter or rhythm of hymning. The poetic meters include: gAyatree, triSHTup, bR~hatee, pankti, uSHNuk, anushtup, and Jagatee. The mantras 1-15, and 22-23 of the puruSHa sUktam are in the anushtup meter, whereas the mantras 16-21 are in the triSHTup].
+
+And from that yagn^ya was born horses, cattle, elephant, goats, sheep, and other animals with two rows of teeth (11).
+
+How many ways did they envision to dismember (divide) the puruSHa? What came of his mouth? What did the arms become? What became of His thighs and feet? (12).
+
+[[P38]] The brAhmins (intellectuals) came from his mouth, and from his arms came the warriors. The merchants came from his thighs, and from his feet the laborers (servants) were born (13).
+
+[Note: Our inherent aptitudes are governed by birth (our genes) and how they play-out is influenced by nurture (home and society). We are not clones. Each child is an experiment in life.
+
+Its inherent potential can be different from that of parents and other siblings. This biological truth is recognized in this mantra. Down the road, it lost the essence, was even misunderstood (for example, how can anyone be labeled as out-side to these four categories?) and survived strictly in the name of “tradition.” Now, we are manipulated and exploited in the name of “fairness.” A truly fair society is one that enables everyone to reach his or her fullest potential irrespective of race, religion, region, language, minority, majority, caste (out caste!), quotas, or other considerations].
+
+The moon proceeded from his mind, and from the eyes the Sun arose. in-d-ra and fire came forth from the mouth. The breeze emanated from the vital breath (14).
+
+From (the puruSHa’s) navel the space emerged, from his head the heavens arose, the Earth was fashioned from the feet, and the cardinal directions from the ears. Thus all the realms were established (15).
+
+I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness. All the forms are formulated, categorized and sustained by that wise and glorious being (16).
+
+By knowing Him, whom the brahma proclaimed as the foremost and indra (proclaimed Him) as wise in the four quarters, one will gain immortality right here. There is no other (better) way for liberation (17). dEvAs (celestials) performed yagn^ya offering the yagn^ya to yagn^ya. Those were the first acts of dharma (right conduct). Thus, they attained heaven just as the sAdhyAs and dEvAs of the lore (18).
+
+[Note 1: Offer water from a river back to the river and feel blessed (paraphrased from PurandaradAsaru’s “kereya neeranu kerege chelli varava paDedavarante kaaNirO)! Any act of charity is like this. We should be humble and not claim ownership. To claim ownership, we will first have to create this universe!]
+
+[[P39]] [Note 2: yagn^ya here is the yagn^ya of creation of this world from the body of the puruSHa, "the one who fulfills or encompasses everything." puruSHa also refers to man. A city is called a pura, because it has many attributes]
+
+[Note 3: sAdhyAs, is perhaps, the root word for: sAdhya (possible); siddhi (accomplishment); sAdhana, (attempt to accomplish, tools for accomplishment); sAdhaka (seeker); sAdhu (the right thing to do, or one who does right things)] [Note 4: This mantra is commonly recited at the
+
+**conclusion of worship]**
+
+From water, earth, and elements the cosmos was fashioned by the cosmic architect, who is greater than the cosmos. He (who was “all” before all was), as the master carpenter, crafted all the forms early on (19). I have realized the supreme puruSHa, brilliant as the solar hue and beyond the veil of darkness (tamas). Knowing him thus, one will be liberated in this very life. There is no other way (for liberation) indeed (20). He dwells in every womb. Himself unborn, yet giving birth to all. The aspirers of the exalted state of mareechi and other ancient sages realize puruSHa as the source (21).
+
+All salutations to that essence (radiance) of brahman, who shines bright amidst dEvAs (celestials). He is the preeminent master of dEvAs (22). dEvAs (celestials) that early on tasted the essence of brahman, said this: “Whoever knows the brahman thus, will have mastery over us” (23). Wealth (shree) & dignity (hree) are Your consorts; day & night are Your sides, stars are Your beauty spots; sky & earth are the upper and lower jaws of Your wide open mouth. Grant me all that I desire. Grant me happiness. Grant me all there is! Bestow peace in all spheres of existence (24).
+
+**Conclusion: Om (The all encompassing sacred sound)**
+
+We salute the congregation. May the yagn^ya ( sacrificial spirit) flourish. May the performer of yagn^ya (one with spirit of sacrifice) flourish. The divine grace be upon us. The divine grace be upon mankind. May plants flourish (grow upwards). Auspiciousness be to the two footed (animals). Auspiciousness be to the four footed (animals). Om (The all encompassing sacred sound): (May) three fold (external, physical and mental)
+
+peace (prevail).
+
+[[P40]] SUMMARY  
+
+In summary, pu-ru-SHa sU-k-ta teaches us to have respect for the world, life, and Dharma (law and order), which are essentially the basic sustaining elements of a society. We see here unity in apparent diversity, because this world is nothing but a projection of the pu-ru-SHa. Seen this way, every life form, every spot of earth, every mountain, every river becomes holy. “When we look at a mountain or a setting Sun and say ah, that is a participation in the divinity” (Joseph Campbell). There is no saying NO to WORLD or LIFE in puruSHa sUktam. Rather it calls for joyful participation in this world with whatever abilities that we have, just as a mother would like her child to prosper.
+
+An underlying theme of the Hindu view of creation is, "it is not creation" at all. It is sR~SHTi, meaning out pouring. It is expansion and transformation. "One became everything." It is not that God created everything, but God is everything. To the question "God is or is not?" The answer is ONLY God is. This universe is a part of the Divine (not the other way!). There is no clear separation between the Creator and the creations. We do entertain "dualism" (separation- the Creator and creations are separate), and everything in-between (non-dualism and dualism). Om tat sat sarvam shree kR~SHNArpaNamastu [[P41]] References: 1. Dr. D.V. Gundappa (A commentary on puruSHa sUkta in Kannada) (1985) 2. Joseph Campbell and the Power of Myth with Bill Moyers(1988) 3. E. Stanley Jones in Along the Indian Road (Abingdon-Cokesbury Press, New York- Nashville) (1939)
+
+4. A Vedic Hymn to the Lord- Swami Tadatmananda (Arsha Vidya Gurukulam, Saylorsburg, PA) (1999)
+
+5. Ibid – Foreword by Swami Dayananda (founder of Arsha Vidya Gurukulam) 6. The Universal Person [PURUSHA SOOKTAM] by Swami Chinmayananda, Pub. By Central Chinmaya Mission Trust, Sandeepany Sadhanalaya, Bombay (1991). 7. Translation of the pu-ru-SHa sU-k-tam by V. Sundar on Srivaishnava net. (1995) 8. Phan Ku the Creator. The space of the universe was in the shape of a hen's egg. ... It was not yet developed, and it was called Phan Ku. ...
+
+(home.earthlink.net/~jcorbally/eng203/rphanku.html)
+
+9. Odin the chief divinity of the Norse pantheon, Wednesday is named after him (www.pantheon.org/articles/o/odin.html)
+
+Credits: 1. R.V. Prasad (Los Gatos, California) for transliteration of puruSHa sUktam hymn. 2. H.R. Sridhar (Bangalore, India) for teaching me how to chant puruSHa sUktam (1985) 3. K. Srinivasa (Bangalore, India) for directing me to Reference No. 1 above and also for review of the manuscript.
+
+4. H.R. Krishna Swamy (Bangalore, India) for his guidance and review of the manuscript. 5. sa-sva-ra vEda mantrAh, [Edited by swami chidAnanda, pub: Sri Ramakrishna Ashrama, Bangalore,(1985)] was the source of text for transliteration. 6. A. Krishnan of Srirangam (vedchant@hotmail.com; (Veda Prasar Samiti); (WWW.Vedchant.com) for making available the authentic audio of puruSHasUktam from R~g, yaJur (kR~SHNa and shukla), sAma and atharvaNa vEdas.
+
+7. P. Sriram Ramanujam and Vijaya Raghavan (both of Cincinnati, Ohio) for compiling audio CD of the PS.
+
+8. M, Vasan (Wesrt Chester, Ohio) for editorial comments and suggestions. 9. V. Sadaopan (Scarborough, New York) for comments and suggestions. 10. Vijaya Raghavan (Cincinnati, Ohio)for the audio recording of author’s articulation of PS mantras to go along with the text.
+
+11. Shreedhar Murthy (Cincinnati, Ohio) for coordination in publication of this booklet. 12. G. Vasudevan (Gopi of Bartlesville, Oklahoma) for his input on yagn^ya. 13. A.S. Gopalakrishnan (Houston, Texas) for his feedback on creation (1997). 14. Hari Ravikumar (Bangalore, India) for his input.
+
+</details>
+
+<details><summary>श्रीकृष्ण-तत्त्वाचार्यः (En) - परिशिष्टः</summary>
+
+[[P42]] i Appendix: puruSHa sUktam (kR~SHNa yaJurvEda) text in kannaDa [courtesy: R.V. Prasad (Los Gatos, California)] www.geocities.com [[P43]] ii [[P44]] iii The ~ sign is a neutral vowel. This distinguishes the abruptly ending consonant (e.g., the "n" or "m" sounds in "abadhnan puruSHam pashum") from the non-abrupt consonant ending (e.g., "... sahasrapAt~" or "sheer~SHA"). [[P45]] iv puruSHa sUktam (kR~SHNa yaJurvEda) text in dEvanAgari [courtesy: R.V. Prasad (Los Gatos, California)] www.geocities.com [[P46]] v [[P47]] vi [[P48]] vii The ~ sign is a neutral vowel. This distinguishes the abruptly ending consonant (e.g., the "n" or "m" sounds in "abadhnan puruSHam pashum") from the non-abrupt consonant ending (e.g., "... sahasrapAt~" or "sheer~SHA"). [[P49]] viii puruSHa sUktam from kR~SHNa yaJur vEda (taittireeya araNyaka) (Follow along text to audio)
+
+Om sa-has-ra -shee-r~-SHA pu-ru
+
+-SHa-ha । sa-has-rA-xahs-sa-has-ra  
+pAt~ ।  
+
+sa bhU-mim vish-va-tO
+
+vR~-tvA । at-ya  
+-tiSH-Thad-da-shAn-gu-lam ॥1॥  
+
+pu-ru -SHa E-vE-da-gm~ sar-vam-m~
+
+। yad-bhU-taN^  
+
+yach-cha bha-vyam-m~
+
+।  
+
+u-tAm-R~
+
+-ta-tvas-yE-shA-na-ha । ya-dan-nE-nA-ti-rO-ha  
+-ti ॥2॥  
+
+E-tA-vA-nas-ya
+
+ma-hi-mA । a -tO  
+
+JyA-yA-g~ -shcha pU-ru
+
+-SHa-ha ।  
+
+pA-dO-O -sya vish-vA bhU -tA-ni
+
+। tri-pA-da  
+
+-syA-mR~-tan
+
+di-vi ॥3॥  
+
+tri-pA -dUr-dhva u-dait-pu-ru
+
+-SHa-ha । pA-dO-O  
+
+-syE-hA-bha -vAt -pu-na
+
+-ha ।  
+
+ta-tO vi-shvaN^ vya
+
+-krA-ma-t~। sA-sha-nA-na-sha-nE a-bhi ॥4॥  
+
+ta-smA-Ad -vi-rA-Da
+
+-JA-ya-ta । vi-rA-JO  
+
+a-dhi pU-ru
+
+-SHa-ha ।  
+
+sa JA-tO at-ya
+
+-rich-ya-ta । pash-chAd-bhU-mi-ma-thO  
+pu-ra-ha ॥5॥  
+
+yat-pu-ru -SHE-Na
+
+ha-vi-SHA-A । dE-vA  
+
+ya-gn^ya-ma-tan
+
+-va-ta ।  
+
+va-san-tO a -syA-see-dA-Jyam-m~
+
+। gree-sh-ma i-dh-ma-shsha-rad-dha-vi-hi ॥ 6॥  
+
+[[P50]] ix sa-ptAs-yA-san pa-ri -dha-ya
+
+-ha । tri-ssa-pta sa-mi-dhah  
+kR~-tA-ha ।  
+
+dE-vA yad-ya-gn^yan tan
+
+-vA-nA-ha । a-badh  
+
+-nan pu-ru
+
+-SHam pa-shum ॥7॥  
+
+taN^ ya-gn^yam ba-r~-hi-SHi prau-xan-n~
+
+। pu-ru  
+
+-SHam JA-ta-ma
+
+-gra-ta-ha ।  
+
+tE-na dE-vA a-ya
+
+-Jan-ta । sA-dh-yA R~-SHa-yash-cha-yE ॥8॥  
+
+ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha । sam-bhR~  
+-tam pR~ -SHa-dA- Jyam ।  
+
+pa-shU-g~-stA-g~-shcha -krE vA-ya-vyA -n~
+
+। A-raN-yAn  
+
+grAm-yAsh-cha
+
+yE ॥9॥  
+
+ta-smA-Ad -ya-gn^yAth-sar -va- hu-ta
+
+-ha । R~-chas-sA-mA-ni  
+Ja-gn^i-rE ।  
+
+cHan-dA-g~m -si Ja-gn^i -rE
+
+ta-s-mA-A-t~ । ya-Jus-tas-mA-da-JA-ya-ta ॥10॥  
+
+tas-mA-da-sh-vA
+
+a-JA-yan-ta । yE kE chO  
+
+-bha-yA-da
+
+-ta-ha ।  
+
+gA-vO ha Ja-gn^i-rE
+
+tas-mA-A-t~ । ta-smA-A  
+
+-J-JA-tA a
+
+-JA -va-ya-ha ॥11॥  
+
+yat-pu-ru -SHam vya
+
+-da-dhu-hu । ka-ti -dhA vya  
+-kal-pa-yann~ ।  
+
+mu-khan^ ki-mas
+
+-ya kau bA-hU । kA-vU-rU pA-dA  
+-vu-chyE-tE ॥12॥  
+
+brAh-ma-NO-O -sya mu-kha
+
+-mA-seet~ । bA-hU rA  
+
+-Ja -nyah
+
+kR~-ta-ha ।  
+
+U-rU ta-das
+
+-ya yad-vaish-ya-ha । pad-bhyA-g~m shU-drO  
+
+a
+
+-JA-ya-ta ॥13॥  
+
+chan-dra-mA ma-na
+
+-sO JA- ta-ha । cha-xOs-sUr-yO  
+a-JA-ya-ta ।  
+
+mu-khA-dind-rash -chA-gnish-cha
+
+। prA-NAd-vA-yu-ra  
+-JA-ya-ta ॥14॥  
+
+[[P51]] x nAbh-yA A-see-dan-ta-ri
+
+-xam~ । sheer -SHNO dyaus-sa-ma  
+-var-ta-ta ।  
+pad-bhyAm bhU-mir-di-sha-sh-shrO-trA-A-t~। ta-thA  
+
+lO-kA-g~m a
+
+-kal-pa-yann~ ॥15॥  
+
+vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-di-tya-var -Nam ta-ma -sa-stu
+
+pA-rE ।  
+
+sar-vA-Ni rU-pA-Ni vi-chit-ya dhee-ra
+
+-ha ।  
+nA-mA-ni kR~-tvA-bhi-va-dan~, ya-dA-stE-E ॥16॥  
+
+dhA-tA pu-ras-tAd-ya-mu -dA-Ja-hA-ra
+
+।  
+
+shak-rah pra-vi-dvAn pra-di-shash-cha-ta
+
+-sra-ha ।  
+
+ta-mE-vam vi-dvA-na-mR~-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA
+
+a- ya-nA-ya vi-dya-tE ॥17॥  
+
+ya-gn^yE-na ya-gn^ya-ma
+
+-ya-Jan-ta dE-vA-ha ।  
+
+tA-ni dhar-mA-Ni
+
+pra-tha- mAn-yA-sann~ ।  
+
+tE ha nA-kam ma-hi-mA-nas
+
+-sa-chan-tE ।  
+
+ya-tra pUr-vE sA-dhyAs-san-ti
+
+dE-vA-ha ॥18॥  
+ad-bhyas-sam-bhU-tah pR~-thi-vyai ra-sA-A-chcha ।  
+
+vish-va-kar -ma-Nas-sa -ma -var-ta-tA-dhi
+
+।  
+
+tas-ya tvaSH--TA vi-da-dhad
+
+-rU-pa-mE-ti ।  
+
+tat-pu-ru -SHas-ya
+
+vish-va -mA-JA-na -ma-grE-E ॥19॥  
+
+[[P52]] xi vE-dA-ha-mE -tam pu-ru -SHam ma-hAn-tam-m~
+
+।  
+
+A-dit-ya-var -Nam ta-ma -sah pa-ra
+
+-stAt~।  
+
+ta-mE-vam vi-dvA-na-mRe-ta i-ha bha
+
+-va-ti ।  
+
+nAn-yah pan-thA vid-ya-tE-ya
+
+-nA-ya ॥20॥  
+
+pra-JA-pa -tish-cha-ra-ti gar-bhE
+
+an-ta-ha ।  
+
+a-JA-ya -mA-nO
+
+ba-hu-dhA vi-JA-ya-tE ।  
+
+tas-ya dhee-rAH pa-ri -JA-nan-ti yO-nim-m~
+
+।  
+
+ma-ree -chee-nAm pa-da-mi -chcHan-ti vE-dha-sa
+
+-ha॥ 21॥  
+
+yO dE-vEbh-ya A-ta
+
+-pa-ti । yO dE-vA-nA-Am  
+
+pu-rO-hi
+
+-ta-ha ।  
+
+pUr-vO yO dE-vEbh-yO
+
+JA-ta-ha । na-mO  
+
+ru-chA-ya brA-h-ma
+
+-yE ॥22॥  
+
+ru-cham brA-hman^ Ja-na-yan
+
+-ta-ha । dE-vA  
+
+a-grE ta-da
+
+-b-ru-vann~ ।  
+
+yas-t-vai-vam brA-Ah
+
+-ma-NO vi-dyAt~ । tas-ya  
+dE-vA a-san-va-shE-E ॥ 23॥  
+
+hreesh-cha -tE lax-meesh-cha pa-tnyau-u
+
+।a-hO-rAt-rE  
+pArsh-vE ।  
+
+na-xa
+
+-trA-Ni rU-pam । a-shvi-nau  
+
+vyAt-tam-m~
+
+। i-SHTam ma  
+-ni-SHA-Na ।  
+
+a-mum ma
+
+-ni-SHA-Na । sar-vam  
+ma-ni-SHA-Na ॥24॥  
+
+[Source: sa-sva-ra vE-da man-trAh, edited by swAmi ChidAnanda (pub: Sri Ramakrishnashrama, Bangalore) 1985 in combination with taittireeya samhita kR~SHNa yaJur vEda audio, Veda Prasar Samiti (www.vedchant.com), vedchant@hotmail.com]
+
+[[P53]] xii puruSHa sUktam from R~g vEda (Follow along text to audio)
+
+shAkala samhita manDala 10 aSHTakam 8 sUktam 90 [R~SHi (Seer): nArAyaNa, cHandas (Poetic Meter): anuSHTHup (mantras 1-15)
+
+triSHTup (mantra 16)
+
+dEvata (Deity): puruSHa]
+
+Om
+
+sa-ha-srA-sheer-SHA pu-rU-SHah sa-ha-srA-xah sa-ha-srA-pAt~ ।  
+
+sa bhU-mim-m~ vi-shva-tO-O
+
+vR~ -tvA-atyA-tiSHTHa-dda-shA-N^gu-lam ॥1॥  
+
+pu-rU-SHa E-vE-dam sar-vam yad-bhU-tam yach-cha bha-vyam-m~
+
+।  
+
+u-tA-mR~
+
+-ta-tva-syE-shA-A-nO ya-da-nnE-E-nA-ti-rO-hA-ti ॥2॥  
+
+E-tA-vA-A-na-sya ma-hi-mA-tO-JyA-yA-AN^
+
+-shcha pU-rU-SHah ।  
+
+pA-dO-O -sya vi-shvA-A -bhU-tA-ni tri-pA-da -syA-mR~ tam-m~
+
+di-vi ॥3॥  
+
+tri-pA-dU-rdhva u-dai -tpu-rU -SHah pA-dO-O -syE-hA bhA -va-tpu-nAha
+
+।  
+
+ta-tO vi-shva
+
+-N^vyA-krA-ma-tsA-sha-nA-na-sha-nE a-bhi ॥4॥  
+
+[[P54]] xiii ta-smA-A
+
+-dvi-rA-LA-JA-ya-ta vi-rA-JO a-dhi pU-rU-SHaha ।  
+
+sa JA-tO a-tyA-ri-chya-ta pa-shchA-dbhU-mi-ma-thO-O
+
+pu-rah ॥5॥  
+
+ya-tpu-rU-SHE-Na ha-vi-SHA-A dE-vA ya-gn^ya-ma-tan-n~
+
+-va-ta ।  
+
+va-san-tO a -syA-see-dA-Jyam-m~
+
+-gree-SHma-i-dhmah sha-ra-ddha-vi-hi ॥6॥  
+
+tam ya-gn^yam ba-rhi-SHi prau-xa-npu-rU-SHam JA-ta-ma
+
+-gra-taha ।  
+
+tE-nA
+
+dE-vA A-ya-Jan-ta sA-dhyA R~ -SHA-ya-shcha yE ॥7॥  
+
+ta-smA-A -dya-gn^yA-tsar
+
+-va-hu-tah sam-bhR~-tam pR~ SHa-dA-Jyam ।  
+
+pa-shU-ntAm-shcha
+
+-krE vA-ya-vyA-A-nA-ra-NyAn-grA-myA-shcha yE ॥8॥  
+
+ta-smA-A -dya-gn^yA-tsar
+
+-va-hu-ta R~chah sA-mA-A-ni Ja-gn^i-rE ।  
+
+cHa-ndA-Am
+
+-si Ja-gn^i-rE ta-smA-dya-Ju-sta-smA-A-da-JA-ya-ta ॥9॥  
+
+ta-smA-da-shvA-A a-JA-yan-ta yE kE chO-O
+
+-bha-yA-dA-taha ।  
+
+gA-vO-O ha Ja-gn^i-rE ta-smA-tta-smA-A -JJA-tA A -JA-va-yAha
+
+॥10॥  
+
+ya-tpu-rU -SHam vya-da
+
+-dhuhu ka-ti-dhA vyA-ka-lpa-yann~ ।  
+
+mu-kham ki-ma
+
+-sya kau bA-hU kA U-rU pA-dA-A u-chyE-tE ॥11॥  
+
+[[P55]] xiv brA-hma-NO-O -sya mu-khA-mA-se-dbA-hU rA-A -Ja -nyah
+
+kR~ ta-ha ।  
+
+U-rU ta-da -sya ya-dvai-shyah
+
+pa-dbhyAm shU-drO A-JA-ya-ta ॥12॥  
+
+cha-ndra-mA ma-nA-sO JA-ta-shcha-xOh
+
+sU-ryO-O a-JA-ya-ta ।  
+
+mu-khA-din-dra -shchA-gni-shcha
+
+prA-NA-dvA-yu-rA-JA-ya-ta ॥13॥  
+
+nA-bhyA-A A-see-da-nta-ri
+
+-xam shee-rSHNO dyauh sa-mA-va-rta-ta ।  
+
+pa-dbhyAm bhU-mi-rdi-shah shrO-trA-tta-thA-A
+
+lO-kAN^ A-ka-lpa-yann~ ॥14॥  
+
+sa-ptA-syA-A-san-pa-ri-dha-ya-strih sa-pta sa-mi-dhah
+
+kR~ -tAha ।  
+
+dE-vA ya-dya-gn^yam tann~ -vA-nA a-ba
+
+-dhna-npu-rU-Sham pa-shum ॥15॥  
+
+ya-gn^yE-na ya-gn^ya-mA-ya-Ja-nta dE-vA-stA-ni
+
+dhar-mA-A-Ni pra-tha-mA-nyA-A-sann~ ।  
+
+tE-ha-nA-kam-m~ ma-hi-mA-nah sa-chan-ta ya-tra pU-rvE-E sA-dhyAh san-ti
+
+dE-vAha ॥16॥  
+Om shA-nti-shshA-nti-sshshA-ntih ॥  
+
+[Source: sa-sva-ra vE-da man-trAh, edited by swAmi ChidAnanda (pub: Sri Ramakrishnashrama, Bangalore) 1985 in combination with shAkala samhita R~g vEda audio, Veda Prasar Samiti (www.vedchant.com), vedchant@hotmail.com] [[P56]] xv puruSHa sUktam from sAma vEda (Follow along text to audio)
+
+kouthuma samhita pUrvAchika 617-621
+
+sa2-ha1-sra-sheera-rSHAhra. pu-rU 2, 3 SHAh2 ।  
+sa2-ha-srAra.-xah1 sa2-ha1-srA2, 3 p2At ।  
+sa1 bhraU-mi-gam sa-rva2-tO1ra.-vA 2.3, rtvA2 ।  
+a1-tya-ti-SHTHa-dda2-shA1r.-ngU 2, 3 lA2m ॥1॥  
+u2-hu1-vA-hA2-u । u2-hu1-vA-hA2-u । u-hu1-vAn (a)3 hA2-u । vA(a)3 ।  
+i1T[sthi] i-DA(a)2,31, 41, 51 ॥1॥  
+u2-hu1-vaura-hOra.vA2 । u2-hu1-vaura-hOra.vA2 । u2-hu1-vaura-hOra.vA2 ।  
+tri-pA1ra-dUrra-rdhva u-daira.-tpu-rU2,3 SHAh2 ।  
+pA1ra-dOra-syEra-hAra bha2va1tpU 2,3 nAh2 ।  
+ta1-thAra-vi-ShvaN^-vi2-ya1-krA 2,3 mA2t ।  
+a2-sha-nAra-na-sha-nE1ra. A 2,3 bhee2 ॥  
+u-hu1-vaura-hOra.vA2 । u-hu1-vaura-hOra.vA2 । u-hu1-vaura । hO1 2 । vA3 2,3,4 ।  
+au5ra-hOra-vA । ee3 2,2,4 DA5 । u2-hu1-vaura-hOra. -vA 2 । u2-hu1-vaura-hOra.-vA 2 ।  
+u2-hu1-vau । hO1 2 ।vA3 2,3,4 । au5ra-hOra.-vA । sU3 2,3,4 vAh5 ।  
+u2-hu1-vaura-hOra. -vA 2 । u2-hu1-vaura-hOra.-vA 2 ।  
+u-hu1-vaura । hO1 2 । vA3 2,3,4 । au5ra hOra. vA । U3 31, 41, 51 ॥2॥  
+
+[[P57]] xvi
+
+i1-yaura-hOra.-vA 2 । i1-yaura-hOra.-vA 2 । i1-yaura-hOra.-vA 2 ।  
+pu1-ru-SHa Era-vEra.-da-N^-sA 2, 3 rvA2m ।  
+ya1-dbhUra-tam ya-chcha2 bhA1ra.-vA 2,3 yA2-m ।  
+pA1ra-dOra-sya-sara-rvA bhUra.-tA 2,3 nee2 ।  
+tri-pA1ra-da-syAra.-mR~2-ta1m-dA 2,3 i-vee2 ॥  
+i1-yaura hOra.-vA 2 । i1-yaura hOra.-vA 2 । i1-yaura. । hO 2 । vA3 2,3,4।  
+au5ra-hOra.-vA । ee3 2,3,4 DA5 । i1-yaura-hOra.-vA 2 । । i1-yaura-hOra.-vA 2 ।  
+i1-yaura.। hO 2 । vA3 2,3,4 । Jau5ra-hOra.-vA । JyO3 2,3,4 teeh5 ।  
+i1-yaura-hOra.-vA 2 । i1-yaura-hOra.-vA 2 । i1-yaura.। hO 2 । vA3 2,3,4 ।  
+Jau5ra-hOra.-vA । ee3 2,3,4,5 ॥3॥  
+hA2ra-u hA2ra.-u hA2ra.-u । tA1ra.-vAra.-na2-sya । ma1-hA 2,3 i-mA2 3 ।  
+hA2ra-u hA2ra.-u hA2ra.-u । ta1-tOra JyAra.-yAN^-shcha2 pU1ra.-ru 2,3, SHA2 3h ।  
+hA2ra-u hA2ra.-u hA2ra.-u । u2-tA1ra-mR~-ta-tva-syEra.-shA 2,3 nA2 3 h ।  
+hA2ra-u hA2ra.-u hA2ra.-u । ya1-da-nnEra.-nAra.-ti2-rO1ra.-hA 2,3,tee2 3 ।  
+hA2s-u । vA2 3। i1-T (sthi) i-DA 2 31, 41, 51 ॥4॥  
+
+[[P58]] xvii
+
+hA2s-u-vA । ta1-tOra. Vi2-rA1ra.-Da-JA2ra.-ya-ta । hA2s-u-vA।  
+vi2-rA1ra.-JO2ra. a1-dhi2-pU1ra-ru-SHaha2 । hA2s-u-vA ।  
+sa1-JA2ra.-tO1ra. a-tya-ri2-chya-ta । hA2s-u-vA ।  
+pa2-shchA1ra.-dbhUra.-mi2-ma1-thOra.-pu2-rah1 ।  
+hA2s-u hAs-u hAs-u vA 3। ee3 2,3,4,5 ॥5॥  
+hA2ra.-u hAra-u hAra-u ।  
+a1-smee2-na1-smi2n । a1-smee2-na1-smi2n । a1-smee2-na1-smi2n ।  
+nR~1-mNA2 i-nR~1mNa2-m । nR~1-mNA2 i-nR~1mNa2-m । nR~1-mNA2 i-nR~1mNa2-m ।  
+ni1-dhA-i-mA-hE2 । ni1-dhA-i-mA-hE2 । ni1-dhA-i-mA-hE2 ।  
+ka2-yAra.-na-shchi-tra3 A1-bhU2 1 vA2 t । U2ra-teera-sa-dAra.-U~3-dhAh1 sA21khA 2 ।  
+ka2-yAra.-sha-chi-SHTHa3-yA1-vA21rttA 2.3 । hA2ra.-u hAra-u hAra-u ।  
+a1-smee2-na1-smi2n । a1-smee2-na1-smi2n । a1-smee2-na1-smi2n ।  
+nR~1-mNA2 i-nR~1mNa2-m । nR~1-mNA2 i-nR~1mNa2-m । nR~1-mNA2 i-nR~1mNa2-m ।  
+ni1-dhA-i-mA-hE2 । ni1-dhA-i-mA-hE2 । ni1-dhA 2,3 i । mA1 2 । hA3 2,3,4 ।  
+au5ra-hOra.-vA । su1-va-rJyOra.-tee3 2,31,41,51 h ॥  
+
+[Source: sa-sva-ra vE-da man-trAh, edited by swAmi ChidAnanda (pub: Sri Ramakrishnashrama, Bangalore) 1985 in combination with kauthuma samhita sAma vEda audio, Veda Prasar Samiti (www.vedchant.com), vedchant@hotmail.com] [[P59]] xviii puruSHa sUktam from shu-kla yaJur vEda (Follow along text to audio)
+
+kaNva samhita, Chapter 31 Om
+
+sa-ha-srA-shee-rSHA pu-rU-SHah sa-ha-srA-xah sa-ha-srA-pAt~ ।  
+
+sa bhU-miggE sa-rva-ta spR~ -tvA-tyA
+
+-ti-SHTHa-dda-shA-N^gu-lam ॥1॥  
+
+pu-ru -SHa E-vE-da-ggE sa-rvam ya-dbhU-tam ya-chchA
+
+bhA-vya-mm~ ।  
+
+u-tA-mR~ ta-tva-syE-shA-A
+
+-nO ya-da-nnE-E-nA-ti-rO-hA-tee ॥2॥  
+E-tA-vA-A-na-sya ma-hi-mA-tO JyA-yA-Agga-shcha pU-rU-SHa-ha ।  
+
+pA-dO-O -sya vi-shvA-A bhU-tA-ni tri-pA-da
+
+-syA-mR~ tam-m~ di-vi ॥3॥  
+
+tri-pA-dUr-dhva u-dait-pu-rU-SHa-h pA-dO-O -syE-hA-bhA
+
+-vat pu-nA-ha ।  
+ta-tO-O vi-shvaN^ vya-krA-ma-tsA-sha-nA-na-sha-nE a-bhi ॥4॥  
+
+ta-tO-O vi-rA-Da
+
+-JA-ya-ta vi-rA-JO a-dhi pU-rU-SHa-ha ।  
+
+sa JA-tO a-tya -ri-chya-ta pa-shchA-dbhU-mi-ma-thO-O
+
+pu-ra-ha ॥5॥  
+
+[[P60]] xix ta-smA-Ad -ya-gn^yAt-sa-r~
+
+-va-hu-tah sam-bhR~-tam pR~ -SHa-dA-Jyam ।  
+
+pa-shUg~ -stA-g~ -shcha
+
+-krE vA-ya-vyAA-nA-ra-NyA grA-myA-shcha yE ॥6॥  
+
+ta-smA-Ad -ya-gn^yAt sa
+
+-r~va-hu-ta R~ -chah sA-mA-A-ni Ja-gn^i-rE ।  
+
+cHa-ndAggE-si Ja-gn^i-rE ta-smA-dya-Ju-sta-smA-A-da-JA-ya-ta
+
+॥7॥  
+
+ta-smA-da-shvA-A a-JA-yan-ta yE kE chO-O
+
+-bha-yA-dA-ta-ha ।  
+
+gA-vO ha Ja-gn^i-rE ta-smA-tta-smA -JJA-tA a
+
+-JA-va-yA-ha ॥8॥  
+
+taN^ ya-gn^yam bar~-hi-SHi prau-xa-n pu-ru -SHam JA-ta-ma
+
+-gra-taha ।  
+
+tE-na dE-vA A-ya-Ja-nta sA-dhyA R~ -SHa
+
+-ya-shcha yE ॥9॥  
+
+ya-tpu-ru -SHam vya-da -dhuh ka-ti-dhA vya
+
+-ka-lpa-yann~ ।  
+
+mu-kham ki-ma
+
+-syA-see-t kim bA-hU ki-mU-rU pA-dA-A u-chyE-tE ॥10॥  
+
+brA-hma-NO-asya mu-khA-mA-see-dbA-hU rA-A
+
+-Ja-nyah kR~ ta-ha ।  
+
+U-rU ta-da -sya ya-dvai-sh-ya
+
+-ha pad-bhyAggE -shU-drO A-JA-ya-ta ॥11॥  
+
+[[P61]] xx cha-ndra-mA ma-nA -sO JA-ta-shcha-xOh
+
+sU-ryO-O a-JA-ya-ta ।  
+
+shrO-trA -dvA-yu-sh-cha prA-Na-sh-cha mu-khA-A
+
+-da-gni-rA-JA-ya-ta ॥12॥  
+
+nA-bhyA-A A-see-da-nta-ri
+
+-xaggE sheer-SHNO dyauh sa-mA-var-ta-ta ।  
+
+pa-dbhyAm bhU-mi-rdi-shah shrO-trA-tta-thA-A lO-kAN^(2) a
+
+-ka-lpa-yann~ ॥13॥  
+
+ya-tpu-ru -SHE-Na ha-vi-SHA-A dE-vA ya-gn^ya ma-ta
+
+-nn~va-ta ।  
+
+va-sa-ntO-asyA-see-dA-Jyam-m~
+
+gree-SHma i-dhmah sha-ra-ddha-vi-hi ॥14॥  
+
+sa-ptA-syA-A-san pa-ri-dha-ya-strih sa-pta sa-mi-dhah
+
+kR~ tA-ha ।  
+
+dE-vA ya-dya-gn^yam ta -nn~vA-nA a-ba
+
+-dhna-n pu-rU-SHam pa-shum ॥15॥  
+
+ya-gn^yE-na ya-gn^-ya-mA-ya-Ja-nta dE-vA-stA-ni
+
+dhar-mA-A-Ni pra-tha-mAn-yA-A-sann~ ।  
+
+tE ha nA-kam-m~ ma-hi-mA-nah sa-chan-ta ya-tra pU-rvE-E sA-dhyAh san-ti
+
+dE-vA-ha ॥16॥  
+
+[[P62]] xxi a-dbyah sam-bh-R~ -tah pR~-thi-vyai ra-sA-chcha vi-shva-kar~
+
+-ma-Nah sa-mA-var-ta-tA-grE-E ।  
+
+tas-ya tva-SHTA-A vi-da-dha -drU-pa-mE-E-ti tan-mar-tya-sya
+
+dE-va-tva-mA-JA-na-ma-graE-E ॥17॥  
+
+vE-dA-ha-mE-tam pu-rU-Sham ma-hAn-tA -mA-di-tya-var~ -Nam
+
+ta-mA-sah pa-ra-stA-A t~ ।  
+
+ta-mE-va vi -di-tvA-ti mR~ tyu-mE -ti nA-nya pan-thA-A vi-dya-tE-ya
+
+-nA-ya ॥18॥  
+
+pra-JA-pA-tish-cha-ra-ti ga-rbhE-E a-nta-r~a-JA-A-ya-mA-nO
+
+ba-hu-dhA vi JA-A-ya-tE ।  
+
+tas-ya yO-nim pa-ri pa-shyan-ti dhee-rA-stas-mi -n~ ha tas-thur-bhu-vA
+
+-nA-ni vi-shvA-A ॥19॥  
+
+yO dE-vEbh-yA A-ta-pA -ti yO-dE-vA-nA-Am pu-rO-hee
+
+-ta-ha ।  
+
+pUr-vO yO dE-vE-bh-yO-O JA-tO na-mO-O ru-chA-ya brAh-ma
+
+-yE ॥20॥  
+
+[[P63]] xxii ru-cham brA-hmam Ja-na-ya -n-n~tO dE-vA a-grE ta-da
+
+-bru-vann~ ।  
+
+yas-tvai-vam br-Ahma -NO vi-dyA-ttas-yA
+
+dE-vA A-san va-shE-E ॥21॥  
+
+shreesh-chA tE la-xmeesh-cha pa-tnyA-A-va-hO-rA-trE pA-rshvE na-xa -trA-Ni rU-pa-ma-shvi-nau vyA-ttam-m~
+
+।  
+
+i-SHNan-ni -SHA-NA-mum ma i-SHA-Na sa-rva-lO-kam ma
+
+i-SHA-Na ॥22॥  
+
+[Source: “yaJurveda vEda samhita, mantrAnukramaNyA sahitam” by nArAyaNa simha Ji, nAg prakashak, Delhi, India, 1997 ; ISBN: 81-7081-293-3 (set) in combination with kaNva samhita shukla yaJurvEda audio, Veda Prasar Samiti (www.vedchant.com), vedchant@hotmail.com]
+
+[[P64]] xxiii puruSHa sUktam from atharva vEda (Follow along text to audio)
+
+shaunaka samhita sa-has-ra -bA-huh pu-ru -SHah sa-has-rA-xah sa-has-rA
+
+-pAt~ ।  
+
+sa bhU-mi-m~ vi-shva-to-O vR~-tvA-tya
+
+-ti-SHTHa-dda-shA-N^gu-lam ॥1॥  
+
+tri-bhih pa-dbhi-rdhyA-ma -rO-ha-t pA-da -sYE-hA-bhA -va-tpu-nA
+
+-ha ।  
+ta-thA vya-krA-ma-dvi-SH-va -N^~ -sha-nA-na-sha-nE a-nu ॥2॥  
+tA-va-ntO a-sya ma-hi-mA-na-sta-tO JyA-yAn-shcha pU-rU-SHa-ha ।  
+
+pA-dO-O -sya vish-vA-A bhU-tA-ni tri-pA-da -syA-mR~-tam-m~
+
+di-vi ॥3॥  
+
+pu-rU -SHa E-vE-dam sar-vam yad-bhU-tam ya-ccha
+
+bhA-vyam-m~ ।  
+
+u-tA-mR~ -ta-tvas-yE-E -shva-rO ya-da-nyE-nA-bha
+
+-vat-sa-ha ॥4॥  
+
+yat-pu-ru
+
+-SHam vya-da-dhuh ka-ti-dhA-vya-ka-lpa-yann~ ।  
+
+mu-kham ki-ma
+
+-sya kim bA-hU kim-U-rU pA-dA-A u-chyE-tE ॥5॥  
+
+brA-hma-NO-O-sya mu-kha -mA-seed-bA-hU rA
+
+-Ja-nyO-bha-vat~ ।  
+
+madh-yam ta-da -sya yad-vaish-yah pa-dbhyAm shU-drO a
+
+-JA-ya-ta ॥6॥  
+
+[[P65]] xxiv cha-ndra-mA ma-nA -sO JA-ta-shcha-xOh sUr-yO-O
+
+a-JA-ya-ta ।  
+
+mu-khA-din-dra -shchA-gni-shcha prA-NA-dvA-yu-rA
+
+-JA-ya-ta ॥7।  
+
+nAbh-yA-A A-see-da-nta-ri -xam shee-rSHNO dyauh sa-mA
+
+-var-ta-ta ।  
+
+pa-dbhyAm bhU-mi-rdi-shah shrO-trA-tta-thA lO-kAAN^~ A
+
+-ka-lpa-yan-n ॥8॥  
+
+vi-rA-Da-grE sa-mA -bha-vad vi-rA-JO a-dhi pU-rU
+
+-SHa-ha ।  
+
+sa JA-tO a-tya -ri-chya-ta pa-shchA-dbhU-mi-ma-thO-O
+
+pu-ra-ha ॥9॥  
+
+yat pu-rU -SHE-Na ha-vi-SHA-A dE-vA ya-gn^ya-ma-tan~
+
+-va-ta ।  
+
+va-sa-nthO a-syA-see-dA-Jyam-m
+
+gree-SHma i-dhmah sha-ra-ddha-vi-hi ॥10॥  
+
+tan^ ya-gn^yam prA-vR~-SHA prau-xa-n pu-rU -SHam JA-ta-ma
+
+-grA-ta-ha ।  
+
+tE-na dE-vA A -ya-Ja-nta sA-dhyA va-sA
+
+-va-shcha yE ॥11॥  
+
+tas-mA-dash-vA-A a-JA-yan-ta yE-cha-kE-chO-O -bha-yA-da
+
+-ta-ha ।  
+gA-vO-O ha Ja-gn^i-rE tas-mA-ttas-mA-A-JJA-tA A-JA-va-yA-ha ॥12॥  
+
+tas-mA-d ya-gn^yAt sar
+
+-va-hu-ta R~-chah sA-mA-ni Ja-gn^i-rE ।  
+cHan-dO ha Ja-gn^i-rE tas-mA-d ya-Ju-stas-mA-A-da-JA-ya-ta ॥13॥  
+
+[[P66]] xxv tas-mA-A -d ya-gn^yAt-sar~ -va-hu-tah sam-bR~
+
+-tam pR~-SHa-dA-Jyam ।  
+
+pa-shUN^-stAn-shcha
+
+-krE vA-ya-vyA-nA-ra-NyA grA-myA-shca yE ॥14॥  
+sa-ptAs-yA-A-san-pa-ri-dha-ya-strih sa-pta sa-mi-dhah kR~-tAha ।  
+
+dE-vA yad ya-gn^yam tan~ -vA-nA a-ba -dhna-n pu-rU
+
+-Sham pa-shum ॥15॥  
+
+mU-rdhnO dE-vas-ya bR~-hA-tO am-sha-vah sa-pta sa
+
+-pta-teehi ।  
+rA-gn^yah sO-ma-syA-JA-ya-nta JA-tas-ya pu-rU-SHA-da-dhi ॥16॥  
+
+[Source: “atharva vEda samhita, mantrAnukramaNyA sahitam” by nArAyaNa simha Ji, nAg prakashak, Delhi, India 1994; ISBN: 81-7081-293-3 (set) in combination with shaunaka samhita atharva vEda audio, Veda Prasar Samiti (www.vedchant.com), vedchant@hotmail.com]
+
+</details>
 </div> 
