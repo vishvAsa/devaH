@@ -33,3 +33,9 @@ The ekAnaMshA connection is strengthened by this statement in the kAlikA-pu rega
 मन्त्रम् प्राक् प्रतिपादितम् ॥
 
 Note yoganidrA which is an old name used for ekAnaMshA 
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+कालिकापुराण-वैष्णवांशेषु विस्तारो [ऽन्यत्र](/purANam/content/shAktam/kAlikA-purANam)। 
+</details>
+
