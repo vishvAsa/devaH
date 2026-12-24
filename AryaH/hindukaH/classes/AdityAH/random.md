@@ -9,8 +9,8 @@ unicode_script: devanagari
 <script>
 function getSelectionWeight(url) {
   var cleanedUrl = url.replace("//", "/");
-  let pageParams = module_dir_tree.getPageParams(cleanedUrl);
-  if (!cleanedUrl.startsWith("/hindukaH/AdityaH/") ||  cleanedUrl.includes("/meta/") || pageParams.logicalName == "_index.md") {
+  let pageParams = module_uiLib.default.content.getPageParams(cleanedUrl);
+  if (!cleanedUrl.startsWith("/AryaH/hindukaH/classes/AdityAH/") || cleanedUrl.includes("/meta/") || cleanedUrl.includes("/images/") || pageParams.logicalName == "_index.md" || cleanedUrl.includes("/random/")) {
     return 0;
   }
   if (!pageParams || !pageParams.hasOwnProperty("practice_weight")) {
