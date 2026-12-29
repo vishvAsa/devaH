@@ -21,7 +21,7 @@ unicode_script: devanagari
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/01_shraddhayAgniH_samidhyate.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -299,7 +299,7 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/02_priyaM_shraddhe.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 प्रियं᳓ श्रद्धे द᳓दतः  
 प्रियं᳓ श्रद्धे दि᳓दासतः  
@@ -310,7 +310,7 @@ Durch Glauben wird das Feu'r entflammt, durch Glauben Opferguss geweiht; Auch au
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/02_priyaM_shraddhe.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -587,7 +587,7 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/03_yathA_devA.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 य᳓था देवा᳓ अ᳓सुरेषु  
 श्रद्धा᳓म् उग्रे᳓षु चक्रिरे᳓  
@@ -598,7 +598,7 @@ O Glaube, lieb mach dieses Wort des Spenders, der noch spenden will, Mach lieb e
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/03_yathA_devA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -875,7 +875,7 @@ Wie Götter der Asurenschar, der starken, schenkten ihr Vertraun, So mache du au
 </details>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/04_shraddhAM_devA.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -980,7 +980,18 @@ vindate ← √vid- 1 (root)
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-श्रत्-धा᳓म् । देवाः । य᳓जमानाः । वायु᳓-गोपाः । उ᳓प । आसते । श्रत्-धा᳓म् । हृदय्य᳙या । अ᳓कूत्या । श्रत्-ध᳓या । हूयते । हविः᳓ ।
+- श्रत्-धा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2/5, *RV*-9/17, *TK*-2/13, *AV*-1, *VS-M*-3/5, *VS-K*-3/5, *KS*-1/2, *MS*-5/9)
+- देवाः (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-28, *RV*-72, *TK*-1, *AV*-43, *VS-M*-19, *VS-K*-19, *KS*-14, *MS*-26)
+- य᳓जमानाः (शानच्, शप् पा॰ ३.१.६८, पा॰ ३.१.४, *TS*-18/378, *RV*-3/63, *TK*-0/1, *AV*-2/46, *VS-M*-3/52, *VS-K*-4/55, *KS*-0/35, *MS*-8/336)
+- वायु᳓-गोपाः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *RV*-1)
+- उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-723, *RV*-487, *TK*-39, *AV*-248, *VS-M*-68, *VS-K*-60, *KS*-93, *MS*-468)
+- आसते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-6, *RV*-28, *TK*-1, *AV*-22, *MS*-3)
+- श्रत्-धा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2/5, *RV*-9/17, *TK*-2/13, *AV*-1, *VS-M*-3/5, *VS-K*-3/5, *KS*-1/2, *MS*-5/9)
+- हृदय्य᳙या (यत् तित्स्वरितम् पा॰ ६.१.१८५, *RV*-1)
+- अ᳓कूत्या (नञ्तत्पुरुषे पूर्वपदप्रकृतिस्वरः पा॰ ६.२.२)
+- श्रत्-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-1/5, *RV*-5/17, *TK*-1/13, *AV*-0/1, *VS-M*-1/5, *VS-K*-1/5, *KS*-0/2, *MS*-0/9)
+- हूयते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-6, *KS*-2, *MS*-10)
+- हविः᳓ (*TS*-39/95, *RV*-67/166, *TK*-1/16, *AV*-46/116, *VS-M*-32/86, *VS-K*-25/77, *KS*-16/37, *MS*-79/167)
 </details>
 
 <details><summary>Hellwig Grammar</summary>
@@ -1159,7 +1170,7 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/151/05_shraddhAM_prAtarhavAmahe.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 श्रद्धां᳓ प्रात᳓र् **हवामहे**  
 श्रद्धां᳓ मध्य᳓न्दिनं **प᳓रि** ।  
@@ -1171,7 +1182,7 @@ Den Glauben ehren andachtsvoll die Götter, die der Wind beschirmt; Der Glaube w
 </div>
 
 <div class="js_include collapsed" newlevelforh1="6" unfilled title="सर्वाष् टीकाः" url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/151/05_shraddhAM_prAtarhavAmahe.md">
-<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - श्रद्धा
@@ -1447,7 +1458,7 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="5" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 श्रद्धा᳓ देवा᳓न᳓धि **वस्ते** ।  
 श्रद्धा᳓ वि᳓श्वम् इद᳓ञ् ज᳓गत् ।   
@@ -1458,9 +1469,8 @@ Den Glauben rufen Morgens wir, den Glauben in der Mittagszeit Den Glauben, wenn 
 
 </div>
 
-<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/8_15-20_shraddhayA/07_shraddhA_devAnadhi.md">
+<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 O Faith, inspire faith in me here!  
@@ -1478,12 +1488,28 @@ we magnify with an oblation.
 ह॒विषा॑ वर्धयामसि ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- श्रत्-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2, *RV*-1, *TK*-8, *AV*-1, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-4)
+- देवा᳓न् (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३, *TS*-95/984, *RV*-193/1342, *TK*-3/31, *AV*-48/707, *VS-M*-29/527, *VS-K*-27/490, *KS*-12/200, *MS*-68/1015)
+- अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-118, *RV*-310, *TK*-5, *AV*-242, *VS-M*-56, *VS-K*-53, *KS*-30, *MS*-166)
+- वस्ते (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-2, *RV*-6, *AV*-4, *VS-M*-1, *VS-K*-1, *MS*-2)
+- श्रत्-धा᳓ (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2, *RV*-1, *TK*-8, *AV*-1, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-4)
+- वि᳓श्वम् (उणा॰ १.१४९ क्वन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-24/274, *RV*-140/1116, *TK*-71/123, *AV*-58/352, *VS-M*-29/224, *VS-K*-22/207, *KS*-5/39, *MS*-20/213)
+- इद᳓म् (*TS*-139, *RV*-178, *TK*-34, *AV*-257, *VS-M*-65, *VS-K*-63, *KS*-56, *MS*-210)
+- ज᳓गत् (*TS*-6, *RV*-16, *AV*-7, *VS-M*-7, *VS-K*-5, *KS*-1, *MS*-5)
+- श्रत्-धा᳓म् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२), *TS*-2/5, *RV*-9/17, *TK*-2/13, *AV*-1, *VS-M*-3/5, *VS-K*-3/5, *KS*-1/2, *MS*-5/9)
+- का᳓मस्य (घञ् ञ्नित्यादिर्नित्यम् पा॰ ६.१.१९७, *TS*-0/59, *RV*-2/75, *TK*-0/43, *AV*-4/64, *VS-M*-0/20, *VS-K*-0/18, *KS*-0/39, *MS*-0/74)
+- मात᳓रम् (*TS*-9/44, *RV*-27/165, *TK*-0/2, *AV*-20/77, *VS-M*-9/34, *VS-K*-12/37, *KS*-1/12, *MS*-9/43)
+- हवि᳓षा (*TS*-39/95, *RV*-56/166, *TK*-15/16, *AV*-52/116, *VS-M*-36/86, *VS-K*-39/77, *KS*-8/37, *MS*-33/167)
+- वर्धयामसि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-2, *AV*-1, *VS-M*-1)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 इयं श्रद्धा देवी देवानधिवस्ते देवेष्वधिवसति । विश्वं सर्वमिदं जगत् श्रद्धामयं, इच्छाविश्वासव्यतिरेकेण कस्यापि व्यवहारस्याभावात् । कामस्य मातरं काम्यमानफलस्योत्पादिका श्रद्धां देवीं अनेन हविषा वर्धयामसि अभिवृद्धां संतुष्टां कुर्मः ॥
 </details>
 </details>
-
 </div>
 </details>
 </div> 

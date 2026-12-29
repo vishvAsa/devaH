@@ -5766,9 +5766,8 @@ Empor, o mächt'ger, richte unsre Waffen, empor die Geister meiner tapfern Helde
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/201_upa_preta.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/201_upa_preta.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Go ye forward, O heroes; conquer;  
@@ -5843,7 +5842,6 @@ That ye may be unassailable.
 यथा यूयमनाधृष्या असथ केनाप्यतिरस्कार्या भवय तथाऽयमिन्द्रो वो युष्माकं शर्म यच्छतु सुखं ददातु।
 </details>
 </details>
-
 </div>
 
 **13 अव॑सृष्टा॒ परा॑ पत॒**
@@ -5861,9 +5859,8 @@ That ye may be unassailable.
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/204_avasRShTA_parA.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/204_avasRShTA_parA.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Let loose, fly forward,  
@@ -5907,6 +5904,7 @@ leave not any of them remaining.
 - श᳓रव्ये
 - ब्र᳓ह्म-सँशिता (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१)
 - ग᳓च्छ
+- अमि᳓त्रान्
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - विश (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२)
@@ -5917,7 +5915,19 @@ leave not any of them remaining.
 
 <details><summary>पद-पाठः (यान्त्रिकः - तैत्तिरीय-ब्राह्मणम्)</summary>
 
-अ᳓व-सृष्टः । प᳓रा । पत । शरः᳓ । ब्र᳓ह्म-संशितः । ग᳓च्छा । अमि᳓त्रान् । प्र᳓ । विश । मा᳓ । एषाम् । क᳓ञ्चना । उ᳓च्छिषः ।
+- अ᳓व-सृष्टः (गतिरनन्तरः पा॰ ६.२.४९, *TS*-0/1, *RV*-1, *AV*-0/1, *KS*-0/1)
+- प᳓रा (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-90, *RV*-78, *TK*-4, *AV*-86, *VS-M*-9, *VS-K*-10, *KS*-18, *MS*-91)
+- पत (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-8, *RV*-2, *AV*-11, *VS-M*-7, *VS-K*-7, *MS*-1)
+- शरः᳓ (*TS*-0/5, *RV*-0/3, *AV*-0/6, *VS-K*-0/1, *KS*-4, *MS*-1/2)
+- ब्र᳓ह्म-संशितः (बहुव्रीहौ प्रकृत्या पूर्वपदम् पा॰ ६.२.१, *TS*-2, *RV*-0/1, *AV*-0/4, *VS-M*-0/1, *VS-K*-0/1)
+- ग᳓च्छा (*TS*-0/1, *RV*-2, *AV*-1/2, *VS-M*-0/1, *VS-K*-0/1)
+- अमि᳓त्रान् (*TS*-6/9, *RV*-24/35, *AV*-29/70, *VS-M*-6/7, *VS-K*-2/3, *MS*-1/2)
+- प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-780, *RV*-1193, *TK*-34, *AV*-569, *VS-M*-203, *VS-K*-188, *KS*-142, *MS*-764)
+- विश (आमन्त्रितम् अनुदात्तम्, पा॰ ८.१.१९, *TS*-13, *RV*-18, *AV*-5, *VS-M*-3, *VS-K*-3, *KS*-5, *MS*-4)
+- मा᳓ (निपाता आद्युदात्ताः फि॰ ४.१२, *TS*-205, *RV*-389, *TK*-15, *AV*-415, *VS-M*-146, *VS-K*-109, *KS*-56, *MS*-200)
+- एषाम् (अन्वादेशे अनुदात्तम्, पा॰ २.४.३२, *TS*-37, *RV*-136, *TK*-4, *AV*-65, *VS-M*-21, *VS-K*-8, *KS*-6, *MS*-42)
+- क᳓ञ्चना (धातुस्वरः पा॰ ६.१.१६२)
+- उ᳓च्छिषः (धातुस्वरः पा॰ ६.१.१६२)
 </details>
 
 <details><summary>सायण-टीका</summary>
@@ -5961,7 +5971,6 @@ leave not any of them remaining.
 यो नः पूर्वाग्न्युपस्थानमुपवेषं त्यजेदव ॥ ८ ॥
 </details>
 </details>
-
 </div>
 
 **14 मर्मा॑णि ते॒**
@@ -5979,9 +5988,8 @@ leave not any of them remaining.
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/207_marmANi_te.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/4/6/04_agni-praNayanAngam_apratiratha-sUktam/207_marmANi_te.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Keith</summary>
 
 Thy vital parts I clothe with armour;  
@@ -6033,7 +6041,6 @@ May the gods take delight in thy victory.
 जयन्तं विजयं प्राप्नुवन्तं त्वां देवा अनुप्रदात्वनूकूला भूत्वा हृष्यन्तु।
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>

@@ -105,7 +105,7 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 
 <div class="js_include" newlevelforh1="5" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/vishvAsa-prastutiH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/02_prajApatir_jayAn.md">
 
-<details open><summary><h4>विश्वास-प्रस्तुतिः …{Loading}…</h4></summary>
+<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
 
 प्रजा᳓पतिर् ज᳓यान् इ᳓न्द्राय वृ᳓ष्णे  
 **प्रा᳓यच्छद्** उग्रᳶ᳓ पृतना᳓ज्येषु +++(→गतिकारकोपपदात् कृत्?)+++।  
@@ -124,9 +124,8 @@ Thought and thinking, intent and intention, known and knowledge, mind and power,
 </details>
 </details>
 
-<div class="js_include" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/02_prajApatir_jayAn.md">
-
-<details open><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
+<div class="js_include collapsed" newlevelforh1="5" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/saMhitA/Rk/sarvASh_TIkAH/3/4/04_jayahomamantrAH_tatprashaMsA_cha/02_prajApatir_jayAn.md">
+<details><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
 <details><summary>Keith</summary>
 
 Prajapati bestowed victories on Indra  
@@ -181,7 +180,6 @@ For he waxed dread, worthy of offering.
 यद्वा - यो जयान् जुहोति स खलूग्रो भवति स एब हव्यो यागार्हश्च इज्यश्च बभूव भवति । छान्दसो लिट् ॥
 </details>
 </details>
-
 </div>
 
 ### ब्राह्मणम्
@@ -222,6 +220,7 @@ The gods and the Asuras were in conflict.
 
 <details><summary>स्वर-व्युत्पत्तिः</summary>
 
+- देव-असुराः᳓ (समासस्य पा॰ ६.१.२२३)
 - सं᳓-यत्ताः (गतिरनन्तरः पा॰ ६.२.४९)
 - आसन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -255,10 +254,12 @@ Indra had recourse to Prajapati, to him he gave these victories (offerings)
 
 - सः᳓
 - इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- प्रजा᳓-पतिम् (पत्यावैश्वर्ये पा॰ ६.२.१८)
 - उ᳓प (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अधावत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 - त᳓स्मै
 - एता᳓न् (क्त प्रत्ययस्वरः पा॰ ३.१.३)
+- ज᳓यान्
 - प्र᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३)
 - अयच्छत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
 </details>
@@ -354,6 +355,7 @@ in that they were victorious, that is why (the offerings) are called 'victorious
 - अ᳓जयन् (यद्वृत्तान्नित्यम् पा॰ ८.१.६६; पा॰ ६.४.७१)
 - त᳓त्
 - ज᳓यानाम्
+- जय-त्व᳓म् (त्व प्रत्ययस्वरः पा॰ ३.१.३)
 </details>
 
 <details><summary>भट्टभास्कर-टीका</summary>

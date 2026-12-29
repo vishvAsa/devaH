@@ -3545,9 +3545,8 @@ Was war der Wald, und was war jener Baum doch, aus dem sie Erd' und Himmel schö
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_08-16_nAsadIyam/24_brahma_vanam.md">
-
-<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/8_kAmya-pashavaH/9_08-16_nAsadIyam/24_brahma_vanam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 From which they fashioned heaven and earth.  
@@ -3563,6 +3562,29 @@ Brahman stood over them, sustaining the worlds.
 ब्रह्मा॒ध्यति॑ष्ठ॒द्भुव॑नानि धा॒रय॑न् ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- ब्र᳓ह्म (आमन्त्रितम् आद्युदात्तम्, पा॰ ६.१.१९८, *TS*-70, *RV*-96, *TK*-11, *AV*-133, *VS-M*-28, *VS-K*-23, *KS*-17, *MS*-108)
+- व᳓नम् (*TS*-1/12, *RV*-8/76, *AV*-3/19, *VS-M*-1/13, *VS-K*-1/9, *KS*-1/3, *MS*-1/8)
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-70/155, *RV*-96/237, *TK*-11/38, *AV*-133/266, *VS-M*-28/55, *VS-K*-23/46, *KS*-17/34, *MS*-108/211)
+- सः᳓ (*TS*-766, *RV*-1037, *TK*-78, *AV*-690, *VS-M*-123, *VS-K*-92, *KS*-161, *MS*-740)
+- वृक्षः᳓ (*TS*-1/10, *RV*-4/27, *AV*-1/34, *VS-M*-1/9, *VS-K*-1/8, *KS*-4/10, *MS*-4/8)
+- आसीत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-64, *RV*-38, *TK*-1, *AV*-26, *VS-M*-45, *VS-K*-48, *KS*-7, *MS*-75)
+- य᳓तः (*TS*-16, *RV*-28, *AV*-22, *VS-M*-12, *VS-K*-13, *KS*-3, *MS*-19)
+- द्या᳓वा-पृथिवी᳓ (देवताद्वन्द्वे च पा॰ ६.२.१४१, *TS*-43/52, *RV*-65, *AV*-63/68, *VS-M*-27/36, *VS-K*-25/33, *KS*-9/10, *MS*-54/60)
+- निष्टतक्षुः᳓ (*VS-M*-1, *VS-K*-1, *KS*-1, *MS*-1)
+- म᳓नीषिणः (*TS*-1, *RV*-3, *VS-M*-1, *VS-K*-1, *KS*-1, *MS*-1)
+- म᳓नसा (*TS*-58/139, *RV*-116/238, *TK*-2/17, *AV*-59/161, *VS-M*-30/86, *VS-K*-30/75, *KS*-10/30, *MS*-51/124)
+- वि᳓ (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-379, *RV*-952, *TK*-7, *AV*-458, *VS-M*-142, *VS-K*-122, *KS*-61, *MS*-469)
+- ब्रवीमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-4, *AV*-3, *VS-M*-2, *VS-K*-2, *KS*-2, *MS*-4)
+- वः (अनुदात्तम्, पा॰ ८.१.२१, *TS*-190, *RV*-565, *TK*-6, *AV*-273, *VS-M*-114, *VS-K*-69, *KS*-78, *MS*-182)
+- ब्र᳓ह्म (*TS*-70/155, *RV*-96/237, *TK*-11/38, *AV*-133/266, *VS-M*-28/55, *VS-K*-23/46, *KS*-17/34, *MS*-108/211)
+- अधि (तिङि चोदात्तवति अनुदात्तम्, पा॰ ८.१.७१, *AV*-1, *VS-M*-2, *VS-K*-1, *KS*-4, *MS*-16)
+- अ᳓तिष्ठत् (*TS*-2, *RV*-2, *AV*-1, *KS*-2, *MS*-2)
+- भु᳓वनानि (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-11/38, *RV*-59/144, *TK*-0/6, *AV*-29/65, *VS-M*-18/42, *VS-K*-17/39, *KS*-1/8, *MS*-8/35)
+- धार᳓यन् (*TS*-1, *RV*-2, *AV*-1, *VS-M*-2, *VS-K*-2, *KS*-2, *MS*-3)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 यदुक्तं मनीषिणां प्रश्नत्रयं तस्याचार्य उत्तरं ब्रूते ।  
@@ -3572,7 +3594,6 @@ Brahman stood over them, sustaining the worlds.
 हे मनीषिणः आचार्योऽहं मनसा निश्चित्य वः युष्मभ्यं विब्रवीमि विविधमुत्तरं ब्रवीमि ॥
 </details>
 </details>
-
 </div>
 </details>
 </div> 

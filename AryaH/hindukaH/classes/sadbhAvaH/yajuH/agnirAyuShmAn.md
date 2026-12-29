@@ -15,7 +15,7 @@ unicode_script: devanagari
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(हे यजमान)+++  
 अग्नि᳓र् आ᳓युष्मान् ,   
@@ -26,9 +26,8 @@ unicode_script: devanagari
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/05_agnirAyuShmAn_vanaspatibhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Keith</summary>
 
 Agni is full of life; he is full of life through the trees; with this life I make thee full of life.
@@ -39,17 +38,35 @@ Agni is full of life; he is full of life through the trees; with this life I mak
 अ॒ग्निरायु॑ष्मा॒न्त्स वन॒स्पति॑भि॒रायु॑ष्मा॒न्तेन॒ त्वाऽऽयु॒षाऽऽयु॑ष्मन्तं करोमि॒ ।
 </details>
 
+<details><summary>पद-पाठः</summary>
+
+अ॒ग्निः । आयु॑ष्मान् । सः । वन॒स्पति॑भि॒रिति॒ वन॒स्पति॑-भिः॒ । आयु॑ष्मान् । तेन॑ । त्वा॒ । आयु॑षा । आयु॑ष्मन्तम् । क॒रो॒मि॒ ।
+</details>
+
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- अग्निः᳓ (उणा॰ ४.५० नि, प्रत्ययस्वरः पा॰ ३.१.३)
+- आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- सः᳓
+- व᳓नस्प᳓ति-भिः
+- आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- ते᳓न
+- त्वा (अनुदात्तम्, पा॰ ८.१.२३)
+- आ᳓युषा
+- आ᳓युष्मन्तम्
+- करोमि (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८)
+</details>
+
 <details><summary>हरदत्तः</summary>
 
 दक्षिणे कर्णे जापः - अग्निरायुष्मानिति ॥ पञ्च पर्यायः अग्नेः वनस्पतिभिरायुष्मत्त्वं तदन्नत्वात् । सोमस्य ओषधीभिरायुष्मत्त्वं ओषधिरसरूपामृतात्मकत्वात् । मृतो यज्ञस्त्वदक्षिणः इति वचनात् यज्ञस्य दक्षिणाभिरायुष्मत्त्वम् । ब्रह्म वेदः । ब्राह्मणास्तस्य धारयितारः । तेन तैस्तस्यायुष्मत्त्वम् । देवानाममृतेन आयुष्मत्तेन आयुष्मत्त्वं प्रसिद्धम् । तेन त्वेस्यादि सर्वत्रानुषज्यते शिष्टं स्पष्टम् ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 सो᳓म आ᳓युष्मान् स᳓ ओ᳓षधीभिर् [आ᳓युष्मान् ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
 
@@ -57,9 +74,8 @@ Agni is full of life; he is full of life through the trees; with this life I mak
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/06_soma_AyuShmAn_oShadhIbhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Keith</summary>
 
 Soma is full of life; he is (full) through the plants;
@@ -69,13 +85,26 @@ Soma is full of life; he is (full) through the plants;
 
 सोम॒ आयु॑ष्मा॒न्त्स ओष॑धीभि॒रायु॑ष्मा॒न्तेन॒ …।
 </details>
+
+<details><summary>पद-पाठः</summary>
+
+सोमः॑ । आयु॑ष्मान् । सः । ओष॑धीभि॒रित्योष॑धि-भिः॒ । आयु॑ष्मान् । तेन॑ …।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- सः᳓
+- आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- ते᳓न …
+</details>
+</details>
 </div>
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(हे यजमान)+++ यज्ञ᳓ [आ᳓युष्मान्], स᳓ द᳓क्षिणाभिर् आ᳓युष्मान्, [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
 
@@ -83,9 +112,8 @@ Soma is full of life; he is (full) through the plants;
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/07_yajna_AyuShmAn_dakShiNAbhiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Keith</summary>
 
 the sacrifice is full of life; it is (full) through the sacrificial fees;
@@ -95,13 +123,27 @@ the sacrifice is full of life; it is (full) through the sacrificial fees;
 
 य॒ज्ञ आयु॑ष्मा॒न्त्स दक्षि॑णाभि॒रायु॑ष्मा॒न्तेन॒ …।
 </details>
+
+<details><summary>पद-पाठः</summary>
+
+य॒ज्ञः । आयु॑ष्मान् । सः । दक्षि॑णाभिः । आयु॑ष्मान् । तेन॑ …।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- यज्ञः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
+- आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- सः᳓
+- द᳓क्षिणाभिः (स्वाङ्गशिटामदन्तानाम् फि॰ २.६)
+- आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- ते᳓न …
+</details>
+</details>
 </div>
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(हे यजमान)+++ ब्र᳓ह्मा᳓युष्मत्, त᳓द्ब्राह्मणै᳓रा᳓युष्मत् , [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]
 
@@ -109,9 +151,8 @@ the sacrifice is full of life; it is (full) through the sacrificial fees;
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/08_brahma_AyuShmAn_brAhmaNaiH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Keith</summary>
 
 the Brahman is full of life; that is full of life through the Brahmans;
@@ -122,22 +163,26 @@ the Brahman is full of life; that is full of life through the Brahmans;
 ब्रह्मायु॑ष्मत्तद् ब्रा॑ह्म॒णैरायु॑ष्म॒त्तेन॒ …।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - 1/6 व्यत्यस्त-स्वराः)</summary>
+<details><summary>पद-पाठः</summary>
 
-- ब्र᳓ह्म (*TS*-70/157, *RV*-96/237, *TB*-32/72, *AV*-133/266, *SB-M*-138/203, *VS-M*-22/37)
-- आ᳓युष्म᳓त् → **आ᳓युष्मत्** (*TS*-2/3, *AV*-1/3)
-- त᳓त् (*TS*-687/4763, *RV*-552/3136, *TB*-135/1327, *AV*-391/3163, *SB-M*-47/2303, *VS-M*-1/268)
-- ब्राह्मणैः᳓ (*TS*-1/73, *RV*-0/12, *TB*-0/38, *AV*-1/77, *SB-M*-0/59, *VS-M*-0/5)
-- आ᳓युष्मत् (*TS*-2/3, *AV*-1/3)
-- ते᳓न (*TS*-295/4763, *RV*-62/3136, *TB*-101/1327, *AV*-217/3163, *SB-M*-219/2303, *VS-M*-24/268)
-</details>
+ब्रह्म॑ । आयु॑ष्मत् । तत् । ब्रा॒ह्म॒णैः । आयु॑ष्मत् । तेन॑ …।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- ब्र᳓ह्म (उणा॰ ४.१४५ मनिन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
+- आ᳓युष्मत् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- त᳓त्
+- ब्राह्मणैः᳓
+- आ᳓युष्मत् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
+- ते᳓न …
+</details>
+</details>
 </div>
 
 <div class="js_include" newlevelforh1="6" title="विश्वास-प्रस्तुतिः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_14/09_devA_AyuShmantaH_amRutena.md">
 
-<details open><summary><h5>विश्वास-प्रस्तुतिः …{Loading}…</h5></summary>
+<details open><summary><h6>विश्वास-प्रस्तुतिः …{Loading}…</h6></summary>
 
 +++(हे यजमान)+++ देवा᳓ आ᳓युष्मन्तः।  
 ते᳙ऽमृ᳓तेन [+आ᳓युष्मन्तः]  [ते᳓न त्वा᳓ ऽऽयुषा᳓ ऽऽयुष्मन्तङ् करोमि ।]  
@@ -146,9 +191,8 @@ the Brahman is full of life; that is full of life through the Brahmans;
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/09_devA_AyuShmantaH_amRutena.md">
-
-<details open><summary><h5>सर्वाष् टीकाः …{Loading}…</h5></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarvASh_TIkAH/2_14/09_devA_AyuShmantaH_amRutena.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Keith</summary>
 
 the gods are full of life; they are (full of life) through the ambrosia;
@@ -159,17 +203,21 @@ the gods are full of life; they are (full of life) through the ambrosia;
 दे॒वा आयु॑ष्मन्त॒स्ते॑ऽमृते॒नायु॑ष्मन्त॒स्तेन॒ …।
 </details>
 
-<details><summary>पद-पाठः (यान्त्रिकः - 2/6 व्यत्यस्त-स्वराः)</summary>
+<details><summary>पद-पाठः</summary>
 
-- देवाः᳓ (*TS*-376/1025, *RV*-238/1342, *TB*-38/242, *AV*-283/705, *SB-M*-106/567, *VS-M*-22/257)
-- आ᳓युष्मन्तः (*TS*-6/12, *TB*-0/1, *AV*-4)
-- ते᳓ → **ते** (अनुदात्तम्, पा॰ ८.१.१८, *TS*-541, *RV*-1280)
-- अमृतेन → **अमृ᳓तेन** (नञो जरमरमित्रमृताः पा॰ ६.२.११६ इति अमृ᳓तेन मध्योदात्तम् श्रेयः, *TS*-9, *RV*-1; पादादावामन्त्रिते त्व् अ᳓मृत पा॰ ६.१.१९८)
-- आ᳓युष्मन्तः (*TS*-6/12, *TB*-0/1, *AV*-4)
-- ते᳓न (*TS*-295/4763, *RV*-62/3136, *TB*-101/1327, *AV*-217/3163, *SB-M*-219/2303, *VS-M*-24/268)
-</details>
+दे॒वाः । आयु॑ष्मन्तः । ते । अ॒मृते॑न । आयु॑ष्मन्तः । तेन॑ …।
 </details>
 
+<details><summary>स्वर-व्युत्पत्तिः</summary>
+
+- देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३)
+- आ᳓युष्मन्तः
+- ते᳓
+- अमृ᳓तेन
+- आ᳓युष्मन्तः
+- ते᳓न …
+</details>
+</details>
 </div>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -222,6 +270,7 @@ the Pitrs are full of life; they are full of life through the Svadha-call with t
 - सो᳓मः (उणा॰ १.१३७ मन्, नित् आद्युदात्तम् पा॰ ६.१.१९७)
 - आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - सः᳓
+- ओ᳓षधि-भिः
 - यज्ञः᳓ (नङ् यजयाचयतविच्छप्रच्छरक्षो नङ् पा॰ ३.३.९०, प्रत्ययस्वरः पा॰ ३.१.३)
 - आ᳓युष्मान् (मतुप् पित् अनुदात्तः पा॰ ३.१.४)
 - सः᳓
@@ -238,6 +287,7 @@ the Pitrs are full of life; they are full of life through the Svadha-call with t
 - पित᳓रः
 - आ᳓युष्मन्तः
 - ते᳓
+- स्व-ध᳓या (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (क्विप् / धातोः पा॰ ६.१.१६२))
 - आ᳓युष्मन्तः
 - ते᳓न
 - त्वा (अनुदात्तम्, पा॰ ८.१.२३)

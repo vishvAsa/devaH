@@ -29,9 +29,8 @@ unicode_script = "devanagari"
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
-
-<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/01_A_tvAhArShamantaredhi.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -620,7 +619,6 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 पदार्थान्वयभाषाः -  (त्वा-आहार्षम्) हे राजन् ! अहं पुरोहितो राजसूये यज्ञे त्वां राष्ट्रस्य स्वामित्वाय राजसूयवेद्यामानयम्-आनयामि (अन्तः-एधि) अस्माकं मध्ये स्वामी भव (ध्रुवः-अविचाचलिः-तिष्ठ) ध्रुवराजपदे नियतः प्रतिष्ठितो भव “यद्वै स्थिरं यत्प्रतिष्ठितं तद्ध्रुवम्” [श० ८।२।१।४] भृशमविचलः “चल धातोर्यङ्लुगन्तादौणादिक इ प्रत्ययः” राष्ट्रमधितिष्ठ (सर्वाः-विशः-त्वा वाञ्छन्तु) सर्वाः प्रजास्त्वां कामयन्ते लडर्थे लोट् व्यत्ययेन (त्वत्-राष्ट्रं मा-भ्रशत्) त्वत्तो त्वच्छासनाद्राष्ट्रं न भ्रश्येत-भ्रष्टं न भवतु ॥१॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/05_dhruvA_dyaur.md">
@@ -636,9 +634,8 @@ Ich habe dich hierher gebracht, sei hier, nicht wankend stehe fest; Lieb sollst 
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
-
-<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH/atharva/shaunakam/rUDha-saMhitA/sarvASh_TIkAH/06/088_dhruvo_rAjA/01_dhruvA_dyaurdhruvA.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Whitney</summary>
 
 ###### Translation
@@ -728,7 +725,6 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 21त्रिषु पादेषु दृष्टान्ताः, चतुर्थो दार्ष्टान्तिकः - ध्रुवेत्यादि ॥ द्यौः पृथिवी च ध्रुवा । इदं च विश्वं ध्रुव जगत् आप्रवाहं नित्यं ध्रुवं, बहुकालावस्थायित्वात् । इमे च पर्वताः ध्रुवाः । अयं च विशां मनुष्याणां राजा ध्रुवः । तुल्ययोगोपमैषां, द्युप्रभृतिविषयो राजा भवत्विति यावत् ॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/08_ihaivaidhi_mA.md">
@@ -744,9 +740,8 @@ Firm is the sky, firm is the earth, and firm is all this living world; Firm are 
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
-
-<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_Rk/shAkalam/saMhitA/sarvASh_TIkAH/10/173/02_ihaivaidhi_mApa.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>अधिमन्त्रम् - sa</summary>
 
 - देवता - राज्ञस्तुतिः
@@ -1171,7 +1166,6 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 पदार्थान्वयभाषाः -  (इह-एव-एधि) अस्मिन् राष्ट्रे हि स्वामित्वेन वर्तमानो भव (मा-अपच्योष्ठाः) न त्वं राजपदादपच्युतो भविष्यतीति-आश्वासनम् (पर्वतः-इव-अविचाचलिः) पर्वत इवातिशयेनाविचलो भव-भविष्यति (इन्द्रः-इव-इह ध्रुवः-तिष्ठ) ऐश्वर्यवान् परमेश्वर इवास्मिन् राष्ट्रे ध्रुवः स्थिरो भव (इह राष्ट्रम्-उ धारय) अस्मिन् राजसूयप्रसङ्गे प्रजानां समक्षे राष्ट्रं खलु धारय ॥२॥
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
@@ -1187,9 +1181,8 @@ Sei hier, nicht wende dich hinweg, sei unerschüttert wie ein Berg; Hier stehe f
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
-
-<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/12_abhitiShTha_pRtanyataH.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 and maintain the kingdom here.  
@@ -1206,6 +1199,23 @@ stand like Indra, the slayer of Vṛtra,
 अ॒पः क्षेत्रा॑णि स॒ञ्जय॑न् ।
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- अभि᳓ (अभिः अन्तोदात्तः फि॰ ४.१३, *TS*-345, *RV*-754, *TK*-15, *AV*-270, *VS-M*-97, *VS-K*-108, *KS*-42, *MS*-312)
+- तिष्ठ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-24, *RV*-26, *TK*-1, *AV*-36, *VS-M*-12, *VS-K*-11, *KS*-1, *MS*-15)
+- पृतन्यतः᳓ (*TS*-6, *RV*-9, *AV*-7, *VS-M*-3, *VS-K*-3, *MS*-4)
+- अ᳓धरे (*TS*-0/10, *RV*-0/11, *AV*-5/26, *VS-M*-0/4, *VS-K*-0/3, *KS*-0/1, *MS*-4/11)
+- सन्तु (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-24, *RV*-60, *AV*-62, *VS-M*-23, *VS-K*-21, *KS*-2, *MS*-15)
+- श᳓त्रवः (*TS*-0/15, *RV*-7/82, *AV*-6/57, *VS-M*-0/11, *VS-K*-0/8, *MS*-1/7)
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-179/491, *RV*-564/1345, *TK*-5/8, *AV*-307/607, *VS-M*-97/390, *VS-K*-93/352, *KS*-43/109, *MS*-265/617)
+- इव (अनुदात्तम्, पा॰ ८.१.१८, *TS*-205, *RV*-1, *TK*-3, *AV*-2, *VS-M*-2, *VS-K*-2, *KS*-44, *MS*-203)
+- वृत्र-हा᳓ (समासस्य पा॰ ६.१.२२३, *TS*-10/14, *RV*-57/67, *AV*-22/24, *VS-M*-5/7, *VS-K*-4/6, *MS*-3/5)
+- तिष्ठ (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-24, *RV*-26, *TK*-1, *AV*-36, *VS-M*-12, *VS-K*-11, *KS*-1, *MS*-15)
+- अपः᳓ (ऊडिदम्पदाद्यप्पुम्रैद्युभ्यः पा॰ ६.१.१७१, *TS*-54/55, *RV*-159/163, *TK*-2, *AV*-59/61, *VS-M*-21/22, *VS-K*-19, *KS*-9, *MS*-82/83)
+- क्षे᳓त्राणि (नब्विषयस्यानिसन्तस्य फि॰ २.३, *TS*-4/14, *RV*-1/19, *AV*-2/16, *VS-M*-0/1, *KS*-0/1, *MS*-3/24)
+- सं-ज᳓यन् (गतिकारकोपपदात् कृत् पा॰ ६.२.१३९ (शतृ पा॰ ३.१.४ / ६.१.१९७), *TS*-1, *MS*-1)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 23अभितिष्ठेति । । पृतन्यतः संग्रामं कर्तुमिच्छतः 'कव्यध्वरपृतनस्यर्चि लोपः' 'शतुरनुमः' इति विभक्तेरुदात्तत्वम् । शत्रवोऽधरे त्वत्तो निकृष्टैश्वर्यबलास्सन्तु । **वृत्रहा** वृत्रस्य हन्ता **इन्द्र इव पृतन्यतोऽभितिष्ठ** । यथा **शत्रूणां अपः** कर्माणि **क्षेत्राणि संजयन्** **वृत्रहेव** शत्रूनाक्राम ॥
@@ -1219,7 +1229,6 @@ Stand like Indra vRtra-killer.
 Thoroughly winning (their) deeds and lands.
 </details>
 </details>
-
 </div>
 
 <div class="js_include" title="विश्वास-प्रस्तुतिः" newlevelforh1="6" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/vishvAsa-prastutiH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
@@ -1235,9 +1244,8 @@ Thoroughly winning (their) deeds and lands.
 
 </div>
 
-<div class="js_include" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
-
-<details open><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
+<div class="js_include collapsed" newlevelforh1="6" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/brAhmaNam/Rk/sarvASh_TIkAH/2/4_upahomAdi/2_20-24_A_tvA_hArSham/16_indra_eNam.md">
+<details><summary><h6>सर्वाष् टीकाः …{Loading}…</h6></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 winning waters and fields.  
@@ -1255,6 +1263,23 @@ and this Brahmaṇaspati.
 अ॒यञ्च॒ ब्रह्म॑ण॒स्पतिः॑ ॥20॥
 </details>
 
+<details><summary>पद-पाठः (यान्त्रिकः)</summary>
+
+- इ᳓न्द्रः (उणा॰ २.२९ रन्, नित् आद्युदात्तम् पा॰ ६.१.१९७, *TS*-179/491, *RV*-564/1345, *TK*-5/8, *AV*-307/607, *VS-M*-97/390, *VS-K*-93/352, *KS*-43/109, *MS*-265/617)
+- एणम् (अनुदात्तम्, पा॰ २.४.३४)
+- अदीधरत् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *RV*-1, *AV*-1)
+- ध्रुव᳓म् (*TS*-9/81, *RV*-18/52, *TK*-0/32, *AV*-11/48, *VS-M*-3/47, *VS-K*-1/32, *KS*-3/26, *MS*-7/71)
+- ध्रुवे᳓ण (*TS*-4/81, *RV*-2/52, *TK*-0/32, *AV*-2/48, *VS-M*-3/47, *VS-K*-4/32, *KS*-2/26, *MS*-4/71)
+- हवि᳓षा (*TS*-39/95, *RV*-56/166, *TK*-15/16, *AV*-52/116, *VS-M*-36/86, *VS-K*-39/77, *KS*-8/37, *MS*-33/167)
+- त᳓स्मै (*TS*-128, *RV*-58, *TK*-5, *AV*-84, *VS-M*-33, *VS-K*-31, *KS*-17, *MS*-70)
+- देवाः᳓ (पचाद्यच् पा॰ ३.१.१३४, चितः पा॰ ६.१.१६३, *TS*-376/984, *RV*-238/1342, *TK*-12/31, *AV*-283/707, *VS-M*-108/527, *VS-K*-98/490, *KS*-62/200, *MS*-417/1015)
+- अ᳓धि (उपसर्गाश्चाभिवर्जम् फि॰ ४.१३, *TS*-118, *RV*-310, *TK*-5, *AV*-242, *VS-M*-56, *VS-K*-53, *KS*-30, *MS*-166)
+- ब्रवन् (तिङन्तम् अनुदात्तम्, पा॰ ८.१.२८, *TS*-1)
+- अय᳓म् (*TS*-92/97, *RV*-238/275, *TK*-6, *AV*-184/189, *VS-M*-77/79, *VS-K*-68/70, *KS*-34/35, *MS*-113/124)
+- च (अनुदात्तम्, पा॰ ८.१.१८, *TS*-1411, *RV*-1096, *TK*-145, *AV*-1417, *VS-M*-920, *VS-K*-671, *KS*-658, *MS*-1531)
+- ब्र᳓ह्मणस्-प᳓तिः (*MS*-8/11)
+</details>
+
 <details><summary>सायण-टीका</summary>
 
 24इन्द्र एणमिति ॥ **इन्द्र एनं** राजानं **अदिधरत्** धारयतु । छान्दसं सांहितिकं णत्वम् । **ध्रुवं** अविचलितैश्वर्यं कृत्वा **ध्रुवेण** नित्येन **हविषा** । किं च - **तस्मै** अस्भै **देवाः अधिब्रवन्** अधिब्रुवन्तु उपरिवदन्तु पक्षपातेन वदन्तु । अयं च ब्रह्मणः कर्मणः पतिरिन्द्रश्च अस्मानधिब्रवीतु ॥
@@ -1270,7 +1295,6 @@ Gods speak in his favor!
 Him too, the brahmaNas-pati!
 </details>
 </details>
-
 </div>
 </details>
 </div>
