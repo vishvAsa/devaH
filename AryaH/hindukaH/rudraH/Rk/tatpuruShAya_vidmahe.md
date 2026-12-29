@@ -4,8 +4,8 @@ unicode_script = "devanagari"
 
 +++
 
-<div class="js_include" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
-<details open><summary><h4>सर्वाष् टीकाः ...{Loading}...</h4></summary>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/maitrAyaNIyam/saMhitA/Rk/sarvASh_TIkAH/2/09/01/03_tat_puruShAya_vidmahe.md">
+<details><summary><h4>सर्वाष् टीकाः …{Loading}…</h4></summary>
 <details><summary>Gemini 3.8 Flash</summary>
 
 We know that Puruṣa; we meditate upon Mahādeva;  

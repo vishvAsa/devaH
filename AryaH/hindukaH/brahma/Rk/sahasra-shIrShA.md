@@ -2956,6 +2956,7 @@ _________
 <details><summary>सायण-भाष्यम्</summary>
 
 विष्वङ् व्यक्रामद् इति यदुक्तं तद् एवात्र प्रपञ्च्यते । **तस्मात्** आदिपुरुषात् **विराट्** ब्रह्माण्ड-देहः **अजायत** उत्पन्नः । विविधानि राजन्ते वस्तून्यत्रेति विराट् । **विराजोऽधि** विराड्-देहस्योपरि - तम् एव देहम् अधिकरणं कृत्वा **पुरुषः** तद्देहाभिमानी कश्चित् पुमान् अजायत ।  
+सोऽयं सर्ववेदान्तवेद्यः परमात्मा स्वयम् एव स्वकीयया मायया विराड्-देहं ब्रह्माण्ड-रूपं सृष्ट्वा तत्र जीव-रूपेण प्रविश्य ब्रह्माण्डाभिमानी देवतात्मा जीवोऽभवत् ।+++(4)+++ एतच् चाथर्वणिका उत्तर-तापनीये विस्पष्टम् आमनन्ति---- 
 
 > स वा एष  
 > भूतानीन्द्रियाणि विराजं देवताः कोशांश्च सृष्ट्वा  
@@ -9646,9 +9647,8 @@ Concluding portion of the Puruṣa-Sūkta. (From 1 to 5).
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/02_adbhyaH_sambhUtaH.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>त्रिभुवनः</summary>
 
 He was born of the waters and the elixirs of the earth; he moved round in the rule of Viśvakarman (causer of the world); Tvaṣṭṛ makes the forms of him; I know that (greatness) of the Puruṣa (person) first.
@@ -9756,7 +9756,6 @@ From water, earth, and elements the cosmos was fashioned by the cosmic architect
 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -9780,9 +9779,8 @@ From water, earth, and elements the cosmos was fashioned by the cosmic architect
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/18_vedAhametaM_puruSham.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/18_vedAhametaM_puruSham.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Griffith</summary>
 
 I know this mighty Purusha whose colour is like the Sun, beyond the reach of darkness. He only who knows him leaves Death behind him. There is no path save this alone to travel.
@@ -10043,7 +10041,6 @@ I have realized the supreme puruSHa, brilliant as the solar hue and beyond the v
 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -10067,9 +10064,8 @@ I have realized the supreme puruSHa, brilliant as the solar hue and beyond the v
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/taittirIyam/sArasvata-vibhAgaH/AraNyakam/Rk/sarvASh_TIkAH/03_chAturhotra-chayanAdi/13_adbhyas_sambhUtaH/04_prajApatish_charati.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>त्रिभुवनः</summary>
 
 Prajāpati moves in the womb of the creation; he becomes born in various forms, (though really) being unborn (1). The wise ones know the cause of that; the sages wish the foot of the rays.
@@ -10169,7 +10165,6 @@ He dwells in every womb. Himself unborn, yet giving birth to all. The aspirers o
 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -10198,9 +10193,8 @@ He dwells in every womb. Himself unborn, yet giving birth to all. The aspirers o
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/20_yo_devebhya-Atapati.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/20_yo_devebhya-Atapati.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Griffith</summary>
 
 He who gives light and heat to Gods, first, foremost Agent of the Gods, Born ere the Gods—to him the bright, the holy One, be reverence
@@ -10424,7 +10418,6 @@ All salutations to that essence (radiance) of brahman, who shines bright amidst 
 
 </details>
 </details>
-
 </div>
 
 <details><summary>सर्वा अवतारिकाः</summary>
@@ -10448,9 +10441,8 @@ All salutations to that essence (radiance) of brahman, who shines bright amidst 
 
 </div>
 
-<div class="js_include" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/21_ruchaM_brAhmam.md">
-
-<details open><summary>सर्वाष् टीकाः …{Loading}…</summary>
+<div class="js_include collapsed" newlevelforh1="b[]" title="सर्वाष् टीकाः" unfilled url="/vedAH_yajuH/vAjasaneyam/mAdhyandinam/saMhitA/Rk/sarvASh_TIkAH/31/21_ruchaM_brAhmam.md">
+<details><summary>सर्वाष् टीकाः …{Loading}…</summary>
 <details><summary>Griffith</summary>
 
 Thus spake the Gods at first, as they begat the bright and holy One: The Brahman who may know thee thus shall have the Gods in his control.
@@ -10678,7 +10670,6 @@ dEvAs (celestials) that early on tasted the essence of brahman, said this: “Wh
 
 </details>
 </details>
-
 </div>
 
 **परिपूर्णपुरुषध्यानम्**
